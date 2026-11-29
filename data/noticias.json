@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-11-28T20:54+00:00",
+ "atualizado": "2026-11-29T02:00+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.342,
+   "indice": 0.341,
    "n": 80,
    "alta": 33,
    "baixa": 5,
@@ -289,6 +289,13 @@
      "sinal": 0
     },
     {
+     "t": "IPCA-15 de novembro surpreende, mas inflação segue distante da meta de 3%",
+     "fonte": "Band",
+     "data": "2026-11-26T19:43+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaE5UWm1NdG4xUnlGZEw4X0pxaVFvZ2RFWnBrYVZHUEhIMTdHU0xzTkdoaFBfSmtETThsck9kbWVyQ192aTlnOGRvLXpnYXZwSkhwS05LaU1EUkJtZm1OcjBISnpFaXlVS1VmR3VKQ3JaN05Cbk80bS13bzEzbkx6NGtzSzc2Zlh1VUwzRmRMVlM3am8yZHE4S1lIUThqemhySmc?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Região Metropolitana do Recife tem inflação acima da média nacional em 2026",
      "fonte": "Jamildo",
      "data": "2026-11-26T19:26+00:00",
@@ -560,13 +567,6 @@
      "data": "2026-11-26T14:06+00:00",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRWV0ZzR4aHJqdGpHVFM4b2hER2JmTk82WTA1RjJqNTBBdWZvWXZSODBaUXZEdzA1N0pzaEVWcDdrTy1oNGsxXzA3ZzJ4dFZaWmtoYXYtbWhacmNBN25xZE5kc3hhamVqRm5YalVIUVh6NHhwWk5mS0ltWG53eVl6ZkNKVjh0bURnMmI3UXA4Wnl0MmUtUlNhRC1ncEJJYlA2WERwOUhOUQ?oc=5",
      "sinal": 1
-    },
-    {
-     "t": "IPCA-15 surpreende e derruba taxas do Tesouro Direto hoje; Prefixado 2032 cai abaixo de 15%",
-     "fonte": "Estadão",
-     "data": "2026-11-26T14:06+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWERXeVBrZmZLSUFVZ2hSWXRCYzVBelhKMFJ5ODNlUnd2dWt0eHZQWmpOZW54RHpicDQ5OUIwZDdmRVFWZWZrdUY3eWM5aEhKZDZZM01Kc0F4NDI3X081X3RMUUw3MS0xNzVpUHNHVWYxYlIycEhkaVQxcE82cjRIUFc3bmVlMW5mVHlWUTVKN1lhMmpQYjlfa1p2a2VqcGhIM3hzaW1ydFNmZzBpQk5YdDRxbDdSdUVLaHdKTWg0NERpaWNuRWIwbVc4eTNtblNYZ3VobmhyalhKOHpSZ045cVpB0gHnAUFVX3lxTE4ySURRTG90Tmx3Zkg3RlFmQUNtYlRQTmxxbGpnOWpMYmdNcVI0bzBCcDFfV1h1UHhxMDg2cXZkN3NGcFVYSGpWWW9kVUp2VG1LemYwbXd5MmMteUJwZzhWeV80b2ozMmt3eFlucXZhSzlUQUFWc25ZRjUyMzFPV2kxdzE2Y3lfTERSb2dWN1c4SmZlRlZOemlHSjRQWjBidl84WXdDSndCUzNoTG1ZUWxmWmZNNUw1VERuOUJhbWgtOGExX1BvUjBORzZ0anNzb0VzZm5NcXdjdTY3b1cyd0dJZk5uQXNnNA?oc=5",
-     "sinal": 0
     }
    ]
   },
@@ -651,6 +651,13 @@
      "fonte": "EBC Financial Group",
      "data": "2026-11-27T20:03+00:00",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEZhRjlZSkw3WGhzVUZOT3oxTzN3RHZ3YWFkMFVfNUpLcGt5LUg2RFJXOUNJa3VtenZ0SmpsZkhiYzVRY1daYTVyUUN2b2o2RktSU2JGbHFRMkxtOVBlN3oyOXlUU3EwMkNfVkNqMTQ5UnN6Mm42ZDdTckxnZThwSmFaUUZRd2FVSEww?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Taxas dos DIs fecham com fortes baixas após governo Lula confirmar Trabuco na Fazenda",
+     "fonte": "Notícias Agrícolas",
+     "data": "2026-11-27T19:48+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaGQ2eHNJZktQb2NYNFcxMVl6QVZmbUpsMDF0SmZNSFNvcDJfVEJDejlBbkcwcTNldGMyQzVMcVllVUpuYXRRYVYxbmJnN0lyWl9RUS1UU2xhWmZ6cFBnTGIwSHZ4dWZGNjZRa3QyTGNBNE5wa25TVUhzTU9mVDc3cVpPUmx6YWdDOUNTdnQ4SUo5OHlOMWpqZi1aazlQVjF6Wmh0aHN3bktsbHVlY3hKNE1pS2VNUEZybEVFNW4xWmh3YW4zOVd2VEhzTUxwZHdJYzdfZEpqMUc5NlYzc2dQaFg2cDBYRkV2N3J6RjFtbWdLbWhiYzVCVtIB-AFBVV95cUxPaGQ2eHNJZktQb2NYNFcxMVl6QVZmbUpsMDF0SmZNSFNvcDJfVEJDejlBbkcwcTNldGMyQzVMcVllVUpuYXRRYVYxbmJnN0lyWl9RUS1UU2xhWmZ6cFBnTGIwSHZ4dWZGNjZRa3QyTGNBNE5wa25TVUhzTU9mVDc3cVpPUmx6YWdDOUNTdnQ4SUo5OHlOMWpqZi1aazlQVjF6Wmh0aHN3bktsbHVlY3hKNE1pS2VNUEZybEVFNW4xWmh3YW4zOVd2VEhzTUxwZHdJYzdfZEpqMUc5NlYzc2dQaFg2cDBYRkV2N3J6RjFtbWdLbWhiYzVCVg?oc=5",
      "sinal": 0
     },
     {
@@ -1128,22 +1135,22 @@
      "data": "2026-11-24T05:06+00:00",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LaWhjY2c1X1BsQTVxOWg0Z3JhWkZZa3FaSjVQU0RkZC1jYlZrR1dNbUstb3VIcURjQkhTcGZBSUN0bDZXSG9CSXBMRm9xcDR3a2wzYjdjNE5HV3JUMHh0OTRxbjZwMmMzTlNMdmpR?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Taxas de juros recuam com exterior e após aprovação de pacote fiscal na Câmara",
-     "fonte": "Portal do Holanda",
-     "data": "2026-11-24T04:23+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmxLcjQwOUM0OUhfVjFOQ0lERUFSbE4zQkFBaXUzWkZkZDFaTXJrN0JrS2hjWVpEM0NfMExrRnJWN2VsQ3N6RDczQzdabGpqZ3ZCTHotUjJIS0RHdkRzRk9vdGo1LXVjQ3JYc1ZGVV9WOXoxbm0yMGpEdF8zVndGSlNtV2dXMHRkLVF5RmtWckJNY2o1U3U1d0VaSENMdldvRHY2bW5KZFZETDJkaVQwb1gyTjdKSWVycXl3UlpfN0JQQ3duanc?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": -0.109,
-   "n": 67,
+   "indice": -0.117,
+   "n": 72,
    "alta": 6,
-   "baixa": 16,
+   "baixa": 17,
    "itens": [
+    {
+     "t": "Rio Verde para além do agro: os desafios de uma economia em transformação",
+     "fonte": "Jornal Opção",
+     "data": "2026-11-29T00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUtmRkpOdjVRZGlCOXpBQlpsZTk4NDA2VEtqazhVbGI4V2ZUdmtKbkMzMUhXOFZpWWZGMVdpN05zNXpHUXp0ekJfVzFqOXk0S3FENll3eHJVYl9JSEJkbUttbXRjejkxSzFQOXlqM1VmUExLYklOdkpSbnkzTkNzeXV0WmpMcU42TTJZMWphOFVYWXBoejZSVGNJcHdGRkVWMTVUQkZvdE0tZTRFejNUZ0U1dFA?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Maiores supermercados do Pará faturam R$ 8,2 bilhões e são 8,9% do PIB do estado",
      "fonte": "O Liberal",
@@ -1156,6 +1163,13 @@
      "fonte": "Poder360",
      "data": "2026-11-28T17:03+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdV9uZlFXcjhERXlBVVM0U1VvOGUtSDEwWGtKckQwSWJOekJSYzMtRFhoRFlDRWJ2UkNxaUJQT3BMem1IVU5jaWNPOWNtcjRfTjJwa0tKODkyQWJYRXNCa2Y1ektfdENoVVdwRUdOdWh0SUxwMjBGTmdmVU04QXkxdFJ6TWNlSFVNTTlFOFExN2UybHhYeTFaVTZuN2ROd3ZGQW1UTkxKWFAxQTg?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Crise de inadimplência no agro deve contribuir para enfraquecimento do PIB em 2027",
+     "fonte": "Estadão",
+     "data": "2026-11-27T21:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHhXVUdsRXdXREF6eWxBUHp4d1BRaUszeDd0QzA3MmNzTnlTeDlzNGdSLTJuWHpQWGIwTl9vT0I3T0pvcEFQWW9DelFlUDhSMXJwdDlBRnd2eTRPT2VCbTNqX3JsWmM4MENSdjZGQV9zTHRmUVY1YmxQR0NFMEtUV0JTRWwyM2dFNjNNN3pRTTl3TndTYzR5d0JZbHFfRlJrWUVjbnEwS2NmUW5Ucmh4QTdYa2hIWGQ3YlNHWFNYYVY0cUgzY05YOENSM2jSAdIBQVVfeXFMT1Q4MURleEhNQ2FPelJ1R2xUVUkyblRsNXM3cl9uTzVKVHZUVVNVTFZYekRIMXVwZm5ERmwxZ2N4bDRiODBpbGk2WEhVNU5IMGcwbllYWEVRR2JoZkFjZGFiUGt2cmJSLVRfdVRRWFVIcUVZWGlQOWY4VjJEc3ZNYTFUY2UzTVNzR2NveWVRcV9vMUNOQ0ZRZ2ZLQU5xRndFWGt5Z2ZBT28tRWc0UDNVbHFzYWI0cXJvMHlfdGctOVNscXQ2QjBzZUVMcWpkazc2bEhR?oc=5",
      "sinal": 0
     },
     {
@@ -1250,6 +1264,13 @@
      "sinal": -1
     },
     {
+     "t": "Brasil pode entrar em recessão em 2027, e nem isso garante cortes expressivos na Selic, alerta UBS",
+     "fonte": "Money Times",
+     "data": "2026-11-26T17:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjlyLXVnNWtxT0k2aDV0UFpHdGZfTHZGb2RRWU9uS1d4SVVKQ0dhOEpNVUhnZXRnUDgyYzFNVjBCVlZBSWJxSlpKM1pSd01ROWtqRGpKeHBzWDdYMGlQVnZCcDlSSmFqSjBlZk05VURHak13OHdyUzhHVWZiS2ZLM01USlBEMHdSTVVfZjc0Ymt2b25VeU5JdC0xb09TaG9zZHNJRE1MNnUyWmJrQXRwVVFQZ2IzNFh3bVF6aW8ycWp4aWVFOWc?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "Crescimento do PIB norte-americano para 4,3% no terceiro trimestre pressiona política monetária do Fed",
      "fonte": "Brasil Inovador",
      "data": "2026-11-26T17:00+00:00",
@@ -1325,6 +1346,13 @@
      "data": "2026-11-25T15:17+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjhiNWdVUzdBMm5MSWttOFptcVlMZFNqU0dhMlVOY1V4VDFiMW0xZzN5aVVlYXE5eHF2eWJKZTROakJGYzJlS3Yxd3FES2pkQ05yZjJkV0JpUHIwQThMbjB2c1ZqUlM2c3Y4dG1HSm5qS05lR0tLLWhoOWNfeUNQbDlyUURaTzB1Vnp5OUp1LVBnQWU2Rlk3S3hRSVBScEFyV2l3ZExnbmY?oc=5",
      "sinal": -1
+    },
+    {
+     "t": "Fazenda revisa projeções de PIB e inflação para 2026 e 2027",
+     "fonte": "URB News",
+     "data": "2026-11-25T14:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR2ZOY0RrSkEyY0pTRGQ4WEZybHhsU05fUkIyQUVvSVBibmpPdFpuQkU1VmZ4NjFGc2NwcS1Sa0JNa2JFS3RPN0lUMUREMW5sbDBoX1NhcjJHMVhhTjFPTHJ4NWpMd3hNRXF2V1lhZDdaZ0NIRnA1NVgtM0FwLUVNYnV1YTlYazBWM0Z2SFBMdWVZVG53UmFmeWN3?oc=5",
+     "sinal": 0
     },
     {
      "t": "Itaú vê 50% de risco de recessão em 2027, mas mantém cenário positivo",
@@ -1471,6 +1499,13 @@
      "fonte": "A Crítica de Campo Grande",
      "data": "2026-11-23T21:20+00:00",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRFJzc2RMLTVVcFhBODk4NFNPLXBlc1dTM3lsbHlKbjBYREVDRk5zdzAxRVdIZjR0cUdKVVpSY18xaS1ScGNRX2gyMmZTZWFGa3lFYkZCWTFXa1pzVkRkdm9ST19YOV9JbnpaSVZQTjVJUXVFQm9MQ3NTcE5HSzYtZnlVa3dyMDlqQXhMR2xjUnE1U3phLUExVm5CMUVmYW8?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Economia: Ministério da Fazenda reduz previsão do PIB e eleva inflação para 2027, Boletim Focus trouxe nova perspectiva",
+     "fonte": "aGazeta Bahia",
+     "data": "2026-11-23T21:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVlBUUWp1STU2NTB1enJzNWJ0eFd3cTM3LVRtV21ZUnVBWEhjRGtJcTVaY0U5WHh2WHAxcXQ4akxELTdtc2EzZE5weExGVV9jZmI1YWFNWEhRYmhzcW1JajlJT3QwSWZDdU1Dcjc4U1paOXVCVzFuUHNHRDRIbUVHTmgtN2xkZjk3X3ZDVFNoVUZLZzN0eXdGYndpOWhHbWVqUXJtb29OR2tBOHJtbXhELUFBWVYtZVJKc2hBa01mTWJPV3RJdEFYWUtVY2x5bGVfVTJTR25ybnVCZEVlZTR5NkVMYkV6M1pZdmE4SWg2YWpPVnhs?oc=5",
      "sinal": 0
     },
     {
@@ -2184,11 +2219,18 @@
    ]
   },
   "fiscal": {
-   "indice": -0.23,
+   "indice": -0.154,
    "n": 80,
-   "alta": 7,
-   "baixa": 28,
+   "alta": 9,
+   "baixa": 25,
    "itens": [
+    {
+     "t": "Lula libera milhões para juízes punidos com a aposentadoria",
+     "fonte": "O Republicano",
+     "data": "2026-11-28T17:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdU44X2lXQUVfeTNnTWR1aWF1Z0lZblZtLTdrclB2Z3hwbTZPUGpjYzBBZFJHZ3N1dFVZSjNFb2w5S0gwWFZHeGVsZDVQZmtCcmFKMW5JMlZfYVhDZkdWVml1QzJnMDhXcTdRRFFqbDJTUG81Tm9XQW14dWZweWFHdWg3NnVabWptcHFSSzFBUGpGT3Rvd2hybmZtTE9MNW8ySmhHWk92ZE7SAa4BQVVfeXFMTTVILUVDRTBJZHZjVmQ5LWZMN3p1RzBXcnd3M1UwWDJNd29PZGx1OTBubUFSeUgxWThwZUZqQm5fN1VxVEkzUkJiNGRidVlPNi1FckFNWWo4dTFaYWEwZVNJb2RSbi1rTWZmbVpUMlhYWmdiNm9IQWE4MUZIZW5Qc0pwTUM4aUg3ci05V2ZnazdiSDY5bURIWkFZNzhLZTVBVkxVYU81dXpMZ3JDdFlR?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Governo estende subsídio ao diesel para blindar preços contra volatilidade internacional",
      "fonte": "Plantão Brasil",
@@ -2202,6 +2244,13 @@
      "data": "2026-11-27T21:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWENyM1dicGowWUdLMG44aGRNV2xydkdhcUR4NkZfRUlETkI0RDI2RV9Ea1JKSG41RUxOU3M5ZDNUR281QTNFVUlsSTZsQmdUYkNHZnVvcGh1U20xZjg5Q25JX3ZLUTNVeFR3R2p5TUtuOS1UOWhzT2FFNzNBOGt3LVdmSUFfRXI5dzUzTHJfVGxRZ1o4LTB3YjRCbjNhOXFraGZacnhKQUx2aXBNbmlmVXVDdXRZZ05hQVdOd1F3ZTVJMHRVVGfSAcYBQVVfeXFMT1hDcjNXYnBqMFlHSzBuOGhkTVdscnZHYXFEeDZGX0VJRE5CNEQyNkVfRGtSSkhuNUVMTlNzOWQzVEdvNUEzRVVJbEk2bEJnVGJDR2Z1b3BodVNtMWY4OUNuSV92S1EzVXhUd0dqeU1LbjktVDloc09hRTczQThrdy1XZklBX0VyOXc1M0xyX1RsUWdaOC0wd2I0Qm4zYTlxa2hmWnJ4SkFMdmlwTW5pZlV1Q3V0WWdOYUFXTndRd2U1STB0VVRn?oc=5",
      "sinal": -1
+    },
+    {
+     "t": "Governo libera R$ 3,43 bilhões do Orçamento de 2026, mas eleva previsão de déficit fiscal",
+     "fonte": "BNews RN",
+     "data": "2026-11-27T19:52+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdU1Ra2FUdXpJVHJ4Nk1wT0RPdHdEZG1qYkpHb0xIYXNmUkE0Q2hJOGdOOVpqUS1iZEFNTWE5UzhRbm1EbDBFTWlKYmstLXRObC13Z2c1bUQxb0FRaDJjbFR4YXRpQlpMWGRmcFo5LWR0UF91ejh6VkJFZnk1dFR5S0xrUkxUOTN3YmlHMlVYNVF0RWxaZTU0WjJYRHFDYmlYZjg3REJPUTNybGxJejJQMkVGSEtqSlVTNDI1dWs1SlpURm1kZmtjcjBMV2o2UFdhWTdGS2Fxb9IB1wFBVV95cUxNdU1Ra2FUdXpJVHJ4Nk1wT0RPdHdEZG1qYkpHb0xIYXNmUkE0Q2hJOGdOOVpqUS1iZEFNTWE5UzhRbm1EbDBFTWlKYmstLXRObC13Z2c1bUQxb0FRaDJjbFR4YXRpQlpMWGRmcFo5LWR0UF91ejh6VkJFZnk1dFR5S0xrUkxUOTN3YmlHMlVYNVF0RWxaZTU0WjJYRHFDYmlYZjg3REJPUTNybGxJejJQMkVGSEtqSlVTNDI1dWs1SlpURm1kZmtjcjBMV2o2UFdhWTdGS2Fxbw?oc=5",
+     "sinal": 1
     },
     {
      "t": "Trabuco enfrenta resistência do PT na Fazenda",
@@ -2384,6 +2433,20 @@
      "data": "2026-11-25T13:05+00:00",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaXF0Z0syUG14dEdyX0JzbThJZ29KaEc3WHV3OTc5Vkx0cWE4WU1WM0Q5Z0Q4WWp0bUJfSEw2Y3pYZlYxMnhCcllqTi1TOUdtNmVickotNDhycllhLVhDZVVOZllWQUJlektLX0EzUFVpN2hNS3dTRURWR3E1N0wwQVVKNUI4ZXZISEFrT2hIZi1HcW5vSjFTUVFkZ2hnc3Q4dm1BcWU4TmEta2NyekFkNlJlNk9lb3pPSWRDTjJRbmF2dXVYVG5BdnlNY0UwNTN5?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "PEC do ajuste fiscal mira reduzir supersalários e gastos fora do teto",
+     "fonte": "Itamaraju Notícias",
+     "data": "2026-11-25T11:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOU1DRE02OGxoQ3Rrc0lDV19kNzkwTWR1MWt6V0pBUm9DYTMtaGJJc2o3dlFIb0RYMUgxQ0ZpdzdtZDFkNy1lMi1ZNU1kVkhwLThZVmFUdXd6VExNWWpldjRxTTVFRndjTkVfVzBCSlc5TGhnZVB2bWJtVGdvTWcxQUFtLVU2MTFfV3RRdG9RQmVhbW0wTklJS3JYMEstMG1FSnROS1R0TWdTX2VTRnk2UFpkMA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Governo libera bilhões do Orçamento, mas previsão de déficit aumenta para R$ 77 bi",
+     "fonte": "bra1.com.br",
+     "data": "2026-11-25T11:42+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS2xQNTZWeUJ0OGtWQ2FQckFpSzJlTTY3N1I4OTJ1cUJjaUI5SW1yQWRtTlFaWUdyeGhUMTFHOE1obW8wVUgxa3RzR2xMblk0S0o5RW0yalN5aDl1c2dHWnJ5MUpOdkl5Mi0wSjAwTjJUQTY4VmtZNTFVWWtKRFFzVVNsSDRDeXJuaWVfclROdFNJeGtwTEpvQ3hqUGdzU1JacThmOGFjdzJJVHc4WlctbnI2eTRYOE82d2F0WkZvdklsVkU?oc=5",
+     "sinal": 1
     },
     {
      "t": "Governo reduz contenção de gastos e revisa previsão de déficit em 2026",
@@ -2720,40 +2783,12 @@
      "data": "2026-11-24T09:03+00:00",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXE3Z2V1MUxBRG4xVWJGeEN0em5Rc2ViTVduRmZHRE81Nlp2ZkFCcl9mX1ZMbHRkMWlWZjlzYV95TU1pMS1feEJHMXFPamEwMWhIc1llNTloUWZoWnRVanZveGdRQ1N5dFNvMGcwNDRZWmJlaV9sOUxkc21xMkdVM0pjMi1Rb3N4MUFnc1oxTXROVlBWN0ZGcDVhN2FjdEZtODR2aVRqbHk3NEJFbUNFRnNTWVNHSXc?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Câmara aprova pacote de ajuste fiscal com mudanças em impostos e despesas públicas",
-     "fonte": "Surgiu",
-     "data": "2026-11-24T09:03+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXE3Z2V1MUxBRG4xVWJGeEN0em5Rc2ViTVduRmZHRE81Nlp2ZkFCcl9mX1ZMbHRkMWlWZjlzYV95TU1pMS1feEJHMXFPamEwMWhIc1llNTloUWZoWnRVanZveGdRQ1N5dFNvMGcwNDRZWmJlaV9sOUxkc21xMkdVM0pjMi1Rb3N4MUFnc1oxTXROVlBWN0ZGcDVhN2FjdEZtODR2aVRqbHk3NEJFbUNFRnNTWVNHSXc?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Congresso aprova Plano Moretti por 353 votos na Câmara dos Deputados; ajuste fiscal de Lula prevê impacto de até R$ 56 bilhões em 2027",
-     "fonte": "Jornal Grande Bahia",
-     "data": "2026-11-24T09:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcFRIVnMzVVNWM3BKUDI3eTdBdU1PWVJTNUVmcVExU180Tkx1UW9LYVNHbHY4UFNqRm5zemtZSi1FVjFKR3BLMzhPVHZTUUdYZk5uNUw0T1Q3ekxSdk56TlJkTWVVM0pEY05FM0JkLTkxMl9nQnB6TkNUcWtCMGpoZmI2cGtILUVfT21qZVptSVFaZU1xd3FDWDZub2JWeG5JMTZTSnNDTGlUa3l3V1ZuaGNoTU5UaEhaYi1NWGFrdnJrX0s1bEdwbkNkZmt1YWo5M21LR1VDMkdUSm1KR3JjQmVxb2g4UzVmYVRQQUJjMlNoMUFQMElROHluNXMwcDJlclpjYw?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Lindbergh explica por que se negou a votar a favor do ajuste fiscal",
-     "fonte": "Poder360",
-     "data": "2026-11-24T08:54+00:00",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1RQTkJTS09KVzY1ODAzTExOdzl1VGZfeDB0MVUzbjQ2WmQwdVFUd201a0Z0UjQ3dXlOZS1scThyUFJhc3RiNGJkV01yTmpxdXdpY214N2IzOG5meEgtWU8wUnRKYnM2cHJKRVo0YWZ1ejNrUmw5QV8yQy1kOWkyQkJZeHNMbDVDOXhKWHFmNlhfR0ZlVFF2bzFKdFJNUlp0UXRkY01hNGZ6NlRlRFpmQ2RB?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Dívida pública do Brasil sobe para R$ 8,635 trilhões em 2025",
-     "fonte": "Nord Investimentos",
-     "data": "2026-11-24T05:14+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5vUkdVWmdfeXVLRXJIN3VsWmZEeUhaVVI1NkY1ay1ZbTFZeF9tNWhrR1VDT1JJbkdjdG81QW1aM0Y1SUFsQjBmazJQNF9vWFBGMmg2anBuanBtS2Etc2U5XzV1YzRRNDljblJEWlMwVUowUGRPSVZMdkFSMUPSAYIBQVVfeXFMUFVzcHg3YlJLa2VNWG5tOE1WU3RMYkJZS2JvQnkxM0dHdlY4d2V4VlFURFI4WWt0MlJfVEpVYTlKVHBxSVEyV1J1ci1mbUxWaHdMLTNCbWVpR21fOWZkZlJUMjBCc2FFeDg4aXZjR2RQVnFfUU9ORERPaXRLZWw0SFZEQQ?oc=5",
-     "sinal": 0
     }
    ]
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 40,
+   "n": 41,
    "alta": 0,
    "baixa": 0,
    "itens": [
@@ -2766,6 +2801,13 @@
     },
     {
      "t": "Ibovespa corrige alta e encerra o dia em leve queda; dólar recua mais de 7% na semana",
+     "fonte": "Bloomberg Línea Brasil",
+     "data": "2026-11-27T21:43+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFE2eFR4MHdPN2pDbEk3VWlhU3RRU3VhdlV2X004ZDJudGxUWENkczBlc2hFVHNnblI3cml1RkstVDY4em5leWVqaDBfUUhibzV4cVhzSlpQbXkwUFdHODhVOGtTZEJQa29fMXUyR0dRZGY4R2VFZzFTSXpOQkZyWjA4U21MZHZXUzMyUjBwa1hXZVlIbjExSXZxeGEyWE5QU2E2Z3pVNGxtOU9nV18zWkJ0NEdKOHlpMFdBbFBrYVFfME3SAdcBQVVfeXFMUC1JcDZTVmNVTTFKalNhUlY5cndvQ0ZXTWxrOWFuU0g5VnFoOHF1cXZBVUY0QVh1LU9pa1lZdDFTTEVocVJrNG1qY3lpOW5yWFg5Wng1WmFva1phcVl0UXVDLWh3WS1OUjFFMGQtemdOVHFjSjZMWHNVN2V2NGh0WDg4Q19BR3dSZFl4clJ4c2QtTUpYSWZ5XzV2ZW5QRzg3SWJXczJRc1o5emc5TE0wX2hadzhleGJILWF1R0xsZjRDdjZZRkJROFFGcEhodVF5OEExRUN1cjQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Ibovespa corrige alta e encerra o dia em leve queda; dólar recua 7% na semana",
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-11-27T21:43+00:00",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFE2eFR4MHdPN2pDbEk3VWlhU3RRU3VhdlV2X004ZDJudGxUWENkczBlc2hFVHNnblI3cml1RkstVDY4em5leWVqaDBfUUhibzV4cVhzSlpQbXkwUFdHODhVOGtTZEJQa29fMXUyR0dRZGY4R2VFZzFTSXpOQkZyWjA4U21MZHZXUzMyUjBwa1hXZVlIbjExSXZxeGEyWE5QU2E2Z3pVNGxtOU9nV18zWkJ0NEdKOHlpMFdBbFBrYVFfME3SAdcBQVVfeXFMUC1JcDZTVmNVTTFKalNhUlY5cndvQ0ZXTWxrOWFuU0g5VnFoOHF1cXZBVUY0QVh1LU9pa1lZdDFTTEVocVJrNG1qY3lpOW5yWFg5Wng1WmFva1phcVl0UXVDLWh3WS1OUjFFMGQtemdOVHFjSjZMWHNVN2V2NGh0WDg4Q19BR3dSZFl4clJ4c2QtTUpYSWZ5XzV2ZW5QRzg3SWJXczJRc1o5emc5TE0wX2hadzhleGJILWF1R0xsZjRDdjZZRkJROFFGcEhodVF5OEExRUN1cjQ?oc=5",
