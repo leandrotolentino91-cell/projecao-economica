@@ -1,19 +1,82 @@
 {
- "atualizado": "2026-12-17T12:54+00:00",
+ "atualizado": "2026-12-17T18:23+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.159,
+   "indice": 0.156,
    "n": 80,
-   "alta": 14,
+   "alta": 13,
    "baixa": 0,
    "itens": [
+    {
+     "t": "BC corta projeção do PIB de 2027 à metade e vê inflação de 5,1%",
+     "fonte": "40graus.com.br",
+     "data": "2026-12-17T16:27+00:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTZkM0aFFudlFMeTlkUTdYS1RtZllQajU5S1BCSjJfMzZ2dElhSWpLX3ZuX0dmY05LUGx2NVdLZG9LcVcxcFM1YkdodE8ybXI3MmRXcnIxcy05b2JaZHMtVFh3Xy1Uc0hIdmd5aGp1SEF3Mzg?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Diretor do BC não descarta possibilidade de recessão na economia",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-17T15:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWJZR3ktWkR6clkwTVZEa2hld3JOSVg5TXJyd0tiSi0wdXdkV0IzX01nZTlSdEdTem0wX2JmbWt6YlJZdzROMWVOa2k4a2RkM1FocU1kaG9pX1VTVGNoME9fX0trUEdFekZWVkhqb0ViallyYktYcWtNRVBuY3IwQUpEQ0Vwb1N2bVAwVVlsWExNV0NhOVFhUHlHQm5henc3ME81TklRbnZCaHdRZFhqZ1c2cjFiWjM5QzJVTWs5WVc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "PIB 2027: BC corta projeção para 0,7% e o que esperar",
+     "fonte": "Safra",
+     "data": "2026-12-17T15:57+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa1U2QmI1aGZ2OVhxdUxwZzkwM1RjTVRXaF9KSWRyWkdZYnpxWmJpeUhuelpxUTR0MUQzSUFlTnQyOTBxTTE2MnlPTFpsNkxSa1V2cTN1Z2d0S1paMVFJbWdxajVTUGlkb3RSbHdNS3U5cEYybU5lTTFoaHQtTkJ3c0NWUGdaXy1FUmc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T15:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "Banco Central corta pela metade previsão de crescimento do Brasil em 2027",
+     "fonte": "ISTOÉ Independente",
+     "data": "2026-12-17T14:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMVYzZkxlVWx4SU1UTGZnei05Y21wLUZELTZHTEFJSUlGNENpclRxcDJVckp1Z29Md3JBaWVIQWNSOWJCWWM0WGY1aGVXWmNsaDYyWDAyNjE4Vy1vLW9oTTZDd2htU1dlRHZBV0cxTkRWUFd1UVd0bHdFYTZSS3lGSFdqOA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Nova cesta do IPCA deve ter pouco impacto sobre inflação em 2027",
+     "fonte": "O Dia",
+     "data": "2026-12-17T13:56+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjRQRjdMXzZpT1RuTzM2TU55THA5eEF0WVVzb3pBRDdQdE92dGZSaFplRDNoVlk2enJWcDh5d0kxYTNFZEF1SG9ZX1RweGQzUWtONmpCc3hpYVk0V0p2ZmdtVWlybWRBdm9rT3RxZGxCRkRrQ3FRVXNFSldfYlFmM3BBNzM4TnUzVTB1NlBLRUNMUVd1NkFJZGJLcHg3R1ZPbG9qbVdxR2d4T0xJdE9KWDRGbTIwOXZO0gG-AUFVX3lxTFB5M1I1Q2szYTNSd2RRV1pnRnhIaFZaTnBwWUtjZ0hxcnhhdmxMcUxDaDFKdlNSWlBKQldTTF8xN04wY0U5ejMxTzZaenV3VWRwLS1WUnBURHVqdEpVSzJJTGtFTGFhNTF6bDhiUURmTEtsOVFmSmtFN0RaU1YwYXBxdnBkU2UwZG5uQmFObnl6T3BnVEhOOG8yZzlxcTV3cXJRc0hRWmNlQUpWWlNqRnFITHFDTUlYaWVlb3JYSmc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Nova cesta de referência do IPCA terá pouco efeito na inflação projetada para 2027",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T13:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1puOFNvNDl0UGlrdHk4MGJjR1VhVmNYNTRoNmJvOTkwWVRXbGdqNHp0UUFwaEdJTEw0MjgxTGNZZk9pMEdFR01BeUZ0a2dkVGNGVEdqdWw3VEhzQ2xoa1JKNlRoemhWVXNKMTBUUnFxaEF2WUw5cHgwUTZzcEVnWjVPeXZIYVozOUsyNXpLWl83b1o3MWI2U3lNTVJTbWRSdGhHd1NScnRjandsV1BYMUtTeEtuczJDdHJCaUVn0gHDAUFVX3lxTE9wbTZ5NHhtaC1CYm5yYnZHV0dPOFd0X2liLVBVVUZGZVh3ajJockZ6QjdxT3h1M1JYVlRPT2lhLUgtS3RaODEwdjZmVzFWYkJRQ0RlSXh0T2F5SXJ4TXhUNDFFM3RoMmtVNzF5ZGFBYUF4R1p2elp1c19ockVZeWw2aUJYNHE1Q0RuOGt5ejZvRE9NMzZsbG5QX2hMYkpESjBGaFR3SHJKbWZLVDlRcC0zQ0o3d0d6NTh0TlNLNXoxZmxwSQ?oc=5",
+     "sinal": 0
+    },
     {
      "t": "IPCA em 12 meses deve chegar a 6,05% em fevereiro, prevê BC",
      "fonte": "ISTOÉ DINHEIRO",
      "data": "2026-12-17T12:50+00:00",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JbHNFSlhNVVFmMVJmY1VkNkstTm5ZaDVSQTFYeWVabWpnRTQwVnV6ZF9fM2VKV0VJblpwWDFkTm9JU1EzSVBxZFpUVVRnVzRlUUZKYVVYNC1hQzJUNzhtc0pqOWJCRDNZSEFyS043SUNSQ3UxTlFlRg?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "IPCA deve chegar a 6,05% em 12 meses em fevereiro de 2027, projeta BC",
+     "fonte": "ISTOÉ DINHEIRO",
+     "data": "2026-12-17T12:50+00:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JbHNFSlhNVVFmMVJmY1VkNkstTm5ZaDVSQTFYeWVabWpnRTQwVnV6ZF9fM2VKV0VJblpwWDFkTm9JU1EzSVBxZFpUVVRnVzRlUUZKYVVYNC1hQzJUNzhtc0pqOWJCRDNZSEFyS043SUNSQ3UxTlFlRg?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC vê disparada da inflação e menor crescimento da economia em 2027",
+     "fonte": "Gazeta do Povo",
+     "data": "2026-12-17T12:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTmQ2UEVhT2NvN2RJakItX3RySmNELWJjeWJQam9paTdmUVNpNS0xVlJoUjgxdHB3SGpFV2ZzTTVXZzBpeUFQMFZhUEwzclkzRVVTZE9oeFdnYjd3cXBBNkZiUDh2X191YWxrRnJZNW9aQ1ZKTW1uRVdhbWxuUkF1QUNqN3REbGZhUGFRMkI2VE5wZFQ3TGRDNzNkTQ?oc=5",
+     "sinal": 1
     },
     {
      "t": "SpaceNow ao vivo (17/12): Ibovespa, dólar, bolsas e cripto hoje",
@@ -90,6 +153,13 @@
      "fonte": "CNN Brasil",
      "data": "2026-12-17T11:15+00:00",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSF9yWTVBOXVoVTlpT1N2Q0ZmVTlHTDA3R0w2aTlYMU5yNzJta0NqRDR6MkgzbUQtSy1jWlhRT25ROUlGaVlrWHBSLUNyUUJ2bm1oMEdFZ254Mk53VVI5N1Mwckg5N1E3Z3E4eGQ3UFZEUXdPdTBJSUx5RllSLVczSHhMSmNIVDFwaGN5NXMtRWdlRFBKdTNMbHBCd05EQXBLbWQxZXExRmdvRVN1NnRBSFUxcXFYaFZuQVFuaGhQa3NVNmNzMXUtYg?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Banco Central reduz projeção de crescimento do PIB de 2027 para 0,7%",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-17T11:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3dQSG4yS0ZTVWt1dW02NmdBaVQwNW1QWGsxcFRjYnhxWldIeUlIMXJCX21yeDRmUGpTYTNmSmF4NWtVOWtkZW9SbVBtSkFLLWg0MEFWY0NGWWg4eUJxclprSHB3Mktlb2JlZmtZajZyNTRUMXBTNDd0dnBfRjh1Qjh2X1JLQ0NZVUcxYWxldHg4NnpoblhwZHpFbERoN3NHdlpIUk9WV3VWYjVCMnc3eHVmdW1uaWg5cjVTVk9JbUFiOU0?oc=5",
      "sinal": 0
     },
     {
@@ -223,6 +293,13 @@
      "fonte": "Estadão",
      "data": "2026-12-15T15:57+00:00",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "A economia brasileira deve crescer apenas 0,5% em 2027, segundo projeção divulgada pela Confederação Nacional da Indústria (CNI). Se confirmada, será a menor expansão do PIB em sete anos. A previsão aponta estagnação da indústria e queda de 1,3",
+     "fonte": "Instagram",
+     "data": "2026-12-15T15:36+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LcHdWX3FmRXJCRmxaVXJZVEI2bnNaQUZqVFd4Y0hjMHd0Q0V4TXpYbVlDUTZZa21VOFVmaW91d0YxcDBrVGtMellGdzlIVG4yUkE?oc=5",
      "sinal": 0
     },
     {
@@ -490,92 +567,253 @@
      "data": "2026-12-14T18:47+00:00",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nLU54V0pxU2dUWU4yLWZLdm05bkp3R0RVSmRBSnpJWVF5R0VYOE9VRkNJbExqSUh4X1pGbE9iMDBKX3lla19FVVNVRVhUTUZkaHp4VnUtd1hCVlJ3R0p3bFQ4aHFvWHdGOWphd2w2dTI4bFhvN2hRTA?oc=5",
      "sinal": 1
-    },
-    {
-     "t": "Mercado eleva previsão de inflação para 5,20% em 2026",
-     "fonte": "40graus.com.br",
-     "data": "2026-12-14T18:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XRWdCbEp1SkdmaU5YeEZRQ0NWUmRub2E3MFo3dGRINjFwUkVwa0tHWWVGSkRLODVHSzdya016WkZtaDVvZzRjOHM1UVFjOVM1ZHB4eXgzbEpVdUZMMFVCX1o1RTVJRkV3d0tfRDZ3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Expectativa de inflação sobe para 5,2% e impacta mercados",
-     "fonte": "Diário do Estado",
-     "data": "2026-12-14T18:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlRESEpzVHY0UkVEMTZKVzkzYWE2aFdLbWMtM1B6ZklTRmxwZW93eGJEYThkMEVVQ0piSEdUaGxfWWtqWnhkMWFzSmpRMklwYlc3bmFHZmFRTnl4NDF1aTY1SUdWT3lTYk9rMkltdHRKc3p4N3R2NzdhRllzNFF2ZThfQ0wwRFJDSm1zbG5fNUszdw?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "INPC acumula 4,89% em 12 meses e influencia reajustes salariais",
-     "fonte": "Portal Contabeis",
-     "data": "2026-12-14T17:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2E5T00wUy03OFdRQzd0czFHWmRZZFJOVzI5akFwMVh0QzJnQ3NLQ3hUVTJUSjZCNm1wdDBseXF4NloxVW5qazdvZVlkZWU2MFJCc1ZxQnllcGZlU0M5dWFyUVhzRTVzMHZ6QWE3M3ZRSUV3Slc2MElmaGZ2ZkRpTzFMWldDV1pnMnNHV3VEellUbjRERUVCb0Z4dUZiS3hYSDNoVXJDcWU5cTA?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Focus: mercado eleva projeção de inflação de 2026 para 5,20% e mantém Selic de 13% no fim de 2027",
-     "fonte": "A Crítica de Campo Grande",
-     "data": "2026-12-14T17:28+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9scDZCaG0zVGFxTHZUcEtTeWJla0RhbUhFazliN2VOLTBEekt0OHBodEY4Z2Iyellncmk1X2lCeTlUTG91RFNqQVhNSHFieGJUaXNKeDRnRkJhRzc3clZJQThnekdfVzhoYWFEQkZpcXoxOTBJ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Tempo real: Ibovespa cai 1% com tombo de Vale (VALE3) e NY no vermelho; dólar sobe e fecha a R$ 5,77",
-     "fonte": "Money Times",
-     "data": "2026-12-14T17:03+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGYnp4cl9jNHZWUW13a0ZSRlNad3lVWDZ2MGZybXJiZEthekZ3Ym1mTkMtVElpbUVDeDYtX3VydlVjMkJsWWdsNEphbW1ZV0dwcUtjYzQwOVN0N3V3aVZLRGVhTFBhWHVtVVdNdg?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Empresas reduzem expectativa de crescimento do PIB até 2027, diz BC",
-     "fonte": "Diário do Poder",
-     "data": "2026-12-14T17:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVJfXzd0QmxjUjNGalR3VnZhMVBZdUJDV2tvTHk0MVpfRXJzV2RaX1RMRi1rY0dwZ2ROVU1nNU0tM1JqQkNMXzFqSmxNRG9RVG8zcEtQOEdueVRrcFpBazJZR2I1OFJDY2doMUtGdjBrT25DQWZlZXF5d0k4SDVfRzhEZ24wdUozTTl2MFpaTmszQnhwZWlFN3NudEdxNmw4eElBc0lyN29JanI5dGpLSGtROUhJYmZp0gG-AUFVX3lxTE44UFhDRmlwSmxxaFB5MnVkV1JnUkx6b3A0eVc5dENzYVNENHVlZkE5b0piUTVFWUJoR2o4MG0wT1VHN2thbU1QMkJVWVRwTUs1UzZON0c5dnR3TlVUajRBVENldFhDLWh4YzZNSWRGTk5jb0lSeHIyblc3QUFydG5wbkRwN25mcFY2SVh1ZUJwaUJlMWkydjF1UnlVRzZoeGRFY1NRaU50c1VtT1N6aTVzazZDV3dxb0dQdHNlbVE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Mercado prevê Selic de 13% em 2027 mesmo com economia mais fraca",
-     "fonte": "O Cafezinho",
-     "data": "2026-12-14T16:53+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3p2X3FLSnB3T0dvTzRnUFhaWWpHdFJ2RGN2dnVpYlFQNUxjVGNEZFJNalQycUlRVEM2OG1ydDdrM3RoWVR2ZGhGMFNCSTFNcHR3dGlDSE5DUjVhTkZJbk5wZW1xU0FxZkxab285N1htQlRWR1NOSzdseXdrcW0zM1kyZC16Mkx4MGNCalNPLU05OW10dk5paFVzdG5wVEVTTkNQetIBqgFBVV95cUxPcmVuOVVwaUxJeVBXQUx5b0o0LUxzNUlTLWRqZ2kzVEZFQWp3eHNxY2ctM1FWbTNmNGNCb29veThUUzhDY3NhMko0dGdnQXZ4Q29FaVFEbldtMGNTSllLMW9yVGVrellxV19Nek1CdlhNRFJBZzJPRFhfR0M4aUxzMFJ3VkJCdzZIbG1LT3pOMlppaFFOV3Zvb0FVaXZBQnN6dUI1X08zbmxJUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Mercado financeiro aumenta projeção da inflação para 5,2% em 2026",
-     "fonte": "Portal NN1",
-     "data": "2026-12-14T16:30+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQanQ1bnFfdllrSDY1alBLQjdBWkUzMTMtcVk0c3ZGOC1VTDV4dkhPMThSdTZicEtGejJKczZWWmcyUThKTFJJQ09TblYwa2hzOU5Cam50c0R0dmdEOVZmZmpGdW9XU1ZWWmR1Y2p5QTNPdUU4LS1hamk4UkRmeWFVRExXQzBqek9kYjUzeVlpNnVLNHpEU0Vmcm5R?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Brasil deve sustentar estabilidade do setor de seguros na América Latina em 2027, diz Fitch",
-     "fonte": "Sonho Seguro",
-     "data": "2026-12-14T16:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVNIZTJGN0w4NlE1TU8ya1ZQQW94b0RKSmQ2ZDBZRXdickdZcXRjbmV1d1lHd0RfS2ZuM0ZMX1dEZkUzX1hEeWlNV3JHS1dpNlhob2RUd2ZBWXZnZVRzZ1FVQ3VYcU5jY0lvb1B3SnFhczVGVURJM2pjcnhoZnVYLUVfTUNlR0l4QWlyWTg1MGxYQ084S3M2ZmRnQlNHcE16MTdMZllndjRNQlZkM2xnYUp4ekxqd0tYT0t3VjVIcEZKeGp5ZUpJaUN3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Mercado financeiro eleva projeção da inflação para 5,2% em 2024",
-     "fonte": "jornaldearuja.com",
-     "data": "2026-12-14T16:05+00:00",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWo0ZVEzWmR1aTQ3ajd5QzZwaC1KUVlzcjNwTkRYdE5IMmFialZWTlVxVFV0dVBOSnFQRmpBOS03d3oxOWd3WnB6cmI3ZmpBV3NDRkJBeXY1TkJDWW1JWXV0N1E4MjhENFhKMmZDaGgxbFQ0NTMtdUhiV3NXc2YwY0E0ZkI3TzZVN19BWmFnSmRkZw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Paraíba cresce acima do Brasil, mas juro alto fica até 2027",
-     "fonte": "Paraíba Business",
-     "data": "2026-12-14T16:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2pVd2dOaW0tY1lweXhmTVo2YURqZG1ja0R0S2FsdWdIUEFXekpGS194N2YwSW92X1dXa1g1MGc0eUNTTUo0OHhYWFl2Y0d6RkVzbm80ZUdMTXFrYnJnX2J4LVVwTEtUcUo0UEt2SWdZX2ZGRnZ4M3ctN0pwSVZxeXlBcUFqMjZscXdTcl9yVC1EdVlt?oc=5",
-     "sinal": 0
     }
    ]
   },
   "selic": {
-   "indice": -0.026,
+   "indice": -0.021,
    "n": 80,
-   "alta": 5,
-   "baixa": 8,
+   "alta": 3,
+   "baixa": 4,
    "itens": [
+    {
+     "t": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
+     "fonte": "Folha de S.Paulo",
+     "data": "2026-12-17T18:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNelRZaVdra2liSkdhY3FoWWFtQU5mdXI4MF8xSnVoNmtUSXFVN3p3WU42WS1iMnhwY0pMSmNTMDN0NDF2M0RUaWhSWm9HYk51c1BoVGU2cjAyVnlkak5yYzVfejNQempIX2lFeFlIaFo1S25PSTY1akxUMngzcHh2b3pES2hkRTlMZk9WSXVnclo3ZlhEM2dfRzE4R3ZCMng2MFJ2ZmFFdXF1cTlROWJSUkRJMDJPUHJRTGtES2pOOWpxMWZzNVctV09VbXB6TFMtcjBDMDlJbFhqdmlIVWRqYnFPY0J4cmNTcDgxTUNR?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Subir juros não resolve o El Niño, diz Galípolo sobre combater inflação",
+     "fonte": "Poder360",
+     "data": "2026-12-17T17:50+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDVBb0R1ZUZmZnIyM2E5cGhXY3ZNZVRDYlNPVGhMQ1YwWS1ROFB3TkVILWlReXZIWXBoRjRFano4ajRZYUVNTG1ZQ1VtLWVQSGwtcS1XaFNQYkJHTnJ1bHA2bjZmUy05SHlkaG1oTldYM2NNajZoaUNqcnhWa0lJT0pIMGJwUFlFSTRkVE4weGVsbGJkc0QyODBOdWlUREd6RlBSZEx5Q2dqVWdnOU9fYWIxNjM?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo: pressão da sociedade dificulta ajuste fiscal",
+     "fonte": "Revista Oeste",
+     "data": "2026-12-17T17:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUW1LTG1RQzQtc3FoRk5ETTlCS0tCNno5MDZmaktKcWdjYnRMV09SVHlOMGlJYTFxZlNWVnVxVnhDaklNWlAyWnJ5SGN6bnZQa0RiZWRrZFdwbVFnbV9KOGtHY0RwYTN6dWdGQ0c1dlp3aEp0VWM5WXE4d2E4R3EwRmxnekY0VUNERkgtSHlJb2ZrQQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "O risco de errar na dose: em meio a dilema entre inflação e recessão, Banco Central se esquiva de comentar pacote fiscal",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-17T17:21+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaEpma0tYVWhuSGFqenNTb1BubVU2LXd0VFdNRnAtT2gyWmpQYUpheV9aVWpCQ0JJdnV5Ymw2aFZycDBLSWRpTUZPTVVJOU4xaEZEZHB0czl6blZJdE85WDJhQTFGdGkyZ3pSNFJKVmlwVXU2ejFZbG5JbHltUEZJVjROb1BXVmJNZzVFb0locXBOb2RNQThwZHRwTWdLSFdGWFpYYno1dGZNZC1PLTZ0N3lEVWJNejVIa0xBdHZmTmU0ZEVNempIclF5YXdYajhzdGtVaU9pTFZTeVk2TWlmSlZ3?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo descarta tratamento experimental contra inflação",
+     "fonte": "Tribuna do Sertão",
+     "data": "2026-12-17T17:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYmxYU2g1Tm8xMVRmaGEzc1UxMjZXNTFMRmRYbWtiby1vVjRGcDJSR2NfYUNBelVsMG5IcG40TXpDQXhZWTZadFhaQnZmUzN3YU9veEZrUGFhbEFQSGdJRzVFS1pVb2JwbGhsc2Y0OUpLZ3hlenR0bXV3MEpBN19EeEVTN3NYLVBoS2R2Vzk0QVlsc2MtaW5vaTV5YWs2ZHdubklvbEFSNEhJZHFTa2s1emRSeHN4M01KUFdrbQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Juros futuros caem e curva de taxas cede com? do dólar e do RPM",
+     "fonte": "MT HOJE",
+     "data": "2026-12-17T17:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjFRZUJUZjlNX0FsMURqb0hWdHlZd1JQTjJRU1I1OVgxTHhwVjY0dlNwZ3hJMlNUUmRaSGduYlJVS1dkU2VNcWN2N1FHYjl4QTEtcnA3dGZqeHViSzJ1UElsY3FmdHNBVURUSy1JT0EtN1Y1by0xOF9mQlhBRTk5bzdnekR1eGhhV2tRTk8zVVVSSkVGRmVPSjd6cVRUbXA0MklqSDhhS2pFVUk?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo mira efeitos secundários de choques de oferta e diz que subir juros \"não vai sensibilizar Trump\"",
+     "fonte": "Notícias Agrícolas",
+     "data": "2026-12-17T16:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNkdQRXYzSkVFamR4M0piY2dXTjQzU3RSTnhUT2ZuSkZLenZSMmxEaFB3b3h6R09XWWZoVmJ5VzZQRFJUaWVIQzJha0hEd0ZYZkVPalAxU05GLVVXNG9FekVHNDdwU2tmUEEyUHFDS2lMd0VhUTJUOUVJQzN2UVBvSGlxTmRtS21xQUc2SVRzbmQ4QmF6WThFSktJX2pzbTI4RVp6dERCcWlNeFUtLVdUWnd5ZHFlOU5xZHlkZnVEZEdKdXJ1QjFWYjJoSnc0ejJUZURyTU5LdTEteWloZDBFVy0tRUpFMF9sZzdzMmdhZjZSemRoQTZVVGtGRm5sbG9KNHZaZTh5RndGMVk?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo: ajuste fiscal é difícil e sem estimativa",
+     "fonte": "www.ativovirtual.com.br",
+     "data": "2026-12-17T16:52+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTV5bGpGQWMxTWd5Q29Bd1FHQWlkVV9mV0VtbzBtX0s2a0g4SXVrVDgxcXJxS1NLSkZKVFJMcHZEaENZa29JaHJsX2RmR0dsUjRXREw2SkU1QVVBNThVZ0Y1UlpnYTNrZlAwUWV5NEFJWXdMRmlIdzVmVC11MnpTUFRqMXMtLVlUTlpabGZwbHkySnJBdEozT3BoRU0?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "O Copom acerta",
+     "fonte": "CartaCapital",
+     "data": "2026-12-17T16:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pRzlZZWg2TlNKSldKS1NQaTRKVURqUWtWNzhFclRTRTZXMkRxYzZxanFrdnhYcmxjM01ZRWtLVm1uNkM3MTdWanZiNzI4TGJER2YxSER3ZnM3RmJaZXUzRzNTSVNQZw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC não pretende ser 'sommelier' de fiscal; olhar é pelo nosso mandato, diz Galípolo",
+     "fonte": "Folha de Pernambuco",
+     "data": "2026-12-17T16:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON0ltdnNBNFpuVXhVNkp2ek9Ib1ZvQ2xhMnVVbDBub3dmX0RMdmRMaThQTTdqM3hOcDFpZTV4N29vN3RfQ3RrVU43TVJWUDJOV0lNM1Z0MlhwY2xHcXVmVkZUaW1kd1FwWXBRb1FGV2I5ejNFOUxuXzNsaXBZQTJhNXBfUmVkVldyQlIyUzM5U0ZON1NHMWlyS0dwODQ5T0NweWxZcGtmZDczUHQ4VUx30gGzAUFVX3lxTE1wMHRBT2g2dnVWQzZRRkgwSVJRSVJmaWx4TWNkNEhCdUVYS2xKbnpOOUpiMWlVT3dielIwNGNnUThIRjI2c2RiSmZOejJzNzQ4V3VJQ2h4cE1vN2x6MXFNWkRDbTZuY3dOU2pla1RPcXpnb2N0b0VnVi1fX1hmN0YzZXduNU5aU3BsNEJ1UlhQRW80RDcwTkNZYzh6bHdUcGFuc0xxZ19UaThnc1NaSndVcFQ0?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Economia perde fôlego, inflação desafia BC e Galípolo evita sinalizar novos cortes da Selic",
+     "fonte": "Times Brasil | CNBC",
+     "data": "2026-12-17T16:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbWRxSGR5aUFBeDF6RTFKMW1RTElYYW9POHJTNmFHNmsxcnI3T1BldTBEcEYzalJtQkhvdHI0MC1hY2VHUWp0dFYwai02U2pyaWxzLTZkdmplUjdNU1YtclpyRjJzSk41VVZtckhEZmFUQ0tnaVIyc1QxU3lUdkRKdWtFT1FRNS1JakNGdTMwZE1ZQng4Z1FtTld2NlUxWUNSU0Z4ZzUyWjZRWmlDZVktQy1lOXZBNGtkbU9pZ3hYYWZrZ00?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "‘Não somos sommeliers de política fiscal’: Galípolo fala sobre pacote do governo e expõe desafios de Trabuco",
+     "fonte": "Money Times",
+     "data": "2026-12-17T16:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUUp3OFRmbjllblVPZl9MV1dEUDlTVUE5RVNCSUlEcmNfVkowc2gwOTVDUkpGejV0V0pxc2RPcS1LZ0VmdWU4NWgyQmc5Y0xMNWFrZDI1U2FZcU1JbktIVHVCOXNudGYxdUxMdUxsdzhITnItWjlDN0lhcDRFX3JMZ05hN2tHbmpJTW9wc2VfZnBBUkQ1RUpCMl81LTh6WUg2RHRzZjhxbkI0WHpQVTktZEtIVmFYcXlaMVcxTUs4LVAzMzVJd0IzbWZyLVA2ZXRzMEhPNDlUUXA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "'Subir juros não resolve o El Niño', diz Galípolo sobre combate à inflação",
+     "fonte": "UOL Economia",
+     "data": "2026-12-17T16:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSTJJcjNaUzBVMXozWTl2cTZ5bTZ5ZnB5RWNaODZhbHFaRzJJanY4S192TlBRSkxFSGJFdUM1Z18tcTI4TUhGSFEtajBtUG9EWXh6VVBaOVdDR0VtdGhqYlpsV0EyanFHVGVGWnltMk1jajVqTHdpMHRreUUtSGNvMHJMYnY?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz que BC avalia política fiscal pelo impacto na inflação",
+     "fonte": "Canal Rural",
+     "data": "2026-12-17T16:08+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUzFyQ25QbFhKRk1IZURtbk5OdmY4WkVzSUlDblpQcGRWLW9yWmpMRzNha3JhU3hzc1MycXlFc0FYV2VqRTF6VXZTNm9qeWdVVF8tQ0FRX2Z3Q0xlVmE2elF4bFQ0R1ZLTjB0cW5xNXlFN0ZhRTJiRjJlSUl0WmJrQW13SUVFaHNvRHVPR3dUMmMtWE1PQ1NOSWFhdGttOU56aklHYjR0dUpMVUU?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo ironiza tese sobre juros e inflação defendida por Lara Resende",
+     "fonte": "Estadão",
+     "data": "2026-12-17T16:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVptY2VpVUNubVZSVFVoazRSUVdkUXZQa0dwZTVCREtDMmRRSGVSbHNCb0dwNi1Xcmd4aG1kdE5BLWEwd1VWTWczdDk4ajlfaFdtUnpwdVhtME14cFd0ZTFRSnJJN2o4Z0J2RmxYX1VQYmFGQURkalNJOFRUQXl2UDlPQS1yU1FxdG80dE83VdIBlAFBVV95cUxPZVU0a1hSUVo2MTU1eWUzdGhXTXB4bS12eUpvQXBDaHdyZ3dLSHRseFhBRjdleWYxdHJMSmdMSHY3cmhOUmIzZ19QOGh0QTVqUXl4bnBRU254Rk8xWUVHTjZUVHlYaHZpY0pVeHVyVjBlU3Z5MWk4LWRpS2pGaTlTdkVzc3dHVVdMTmM0eGUxYVpDMHRW?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T15:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Ibovespa Hoje Ao Vivo: Bolsa sobe e retoma os 165 mil pontos",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T15:44+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZmFKTEpPOFdvRklSQ1cxS2g5dTRtaFV4U0xxWTIwTGtvMC1hRmpZTFE5clpRYlpqelVZZzZ3MUliWGNFLWFkNl9qV1V5Vkpxa0NYRGtCd25hZkpSeUlsaDFaTmVKOXl6SGZzYXBEaVVkY0lYeEZzRVVLOVgtSDA4WnpFOTRJYjF6VWUxR191RQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo rejeita corte de juros como caminho para conter a inflação",
+     "fonte": "Jornal Diário do Povo",
+     "data": "2026-12-17T15:36+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFJQc0dXV3loMGwxNGpxdnNaRzVaT3dKVExYT0k2V2plWmpBLW5DUXpJWGUzWWdWX2pkdmhPcG5tNFpFNlBPTzVTNHh0MnVFNUdTZXlaQmF5YTctTTFMSnFidEdwX1RtZklJTzJtUWgtdEJlc0FxZnNzUklmSm1ZcUoxZEdoV3kzNTlQMmJXaDhxZE1FRDZvYkR1bVMwRzZpemR4LW5FeEZPa1lG?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "Galípolo: Medidas são positivas, mas desafio fiscal é “muito difícil”",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-17T15:19+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQURpRGlnREg4SjFFYVdDQ1RSYzBJX29yc0Ezczg4bC1yTkJKUnJ1ZjluUnJYSGhwLXg0SUhGeXlGMUNXY2xPQ0JHRE85aXBIMnotTHcweU9kMlIzN0hLT3FoVUFCZVg2Vk1LRFlrNTVST3VrYXZWelhWeXJ0dEdMcVExaW5laGZVS2ZjbDQ5NEI1Mzl4STI5eEh1T0JrN1kzbzR5OEtublZwejcwWTdhSVk1WEZSOE1FTk95YzExUW1vZw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz que medidas fiscais vão na direção correta, mas mercado vê dificuldades",
+     "fonte": "BM&C",
+     "data": "2026-12-17T15:13+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVZ6WElPQ0U2MWE5dlBaOFY1X1NxY0t1eUtHOWFfRVdhcVB1YkRRbExsNFF0NVdCd1pQYXpmSTRHVzBJc0hCNHQ2TXlQU0JheG9wNzd3RDZNZ0I0eEMyYndVMTdEVERhemNOd0ZxaW9PcFJxS1BnaV9yalJrRkVHdDZHQklfdUJGRmxfR3FZUzI3ekRHQ29aOUpHbHdZaUFnNmlES2VMQUs0U0ctcWc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo ironiza tese de transmissão invertida da política monetária",
+     "fonte": "UOL Economia",
+     "data": "2026-12-17T14:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2QtZzlTTU1vdVNUTTVKVEtLYVhnUTFZOVgwYlNMWDF0ajJ3d05kVTZ5YXVQWlVfSXBJeTBEUnNqUWFiQ0ZrQVpIRG1UUXZ5OUhtdmlPd3dZaG95UHF1d0JwV1AyYlYzZWxfZnZGQmtQYUxGQ2RIQnRBYUtGem9xRDVuRUZlRGRKdGwtMWRRU2czbV8zUE1aUzFnZmo1UmM1QzF2R1VfNGhsT0FwRTRyT1gxc1huUUVkT0Y1SnR5Yng1Nk5qT3hQVTNNU09QZTVsTmRz?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz que medidas fiscais vão na direção certa, mas mercado ainda vê dificuldades",
+     "fonte": "BPMoney",
+     "data": "2026-12-17T14:55+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkRRV3k5ZjlIQTBxQmFlRTEtN3BwZWtydkV2aVR3NFBSOTNGTnNhT3lKMmZmam9ia2RLdDRwdlV0RHJtTWx4Yi1QUldxRzVOemxrU2RJRlcwVDNFR2E3eVc3NFctMThZRFhrMk5YSXY2ZllBMkppRHd6M3p0bnFTU09FX2FSbGdjUlFCSlFneDlLaGt4MnJsNE5YVUVGS3lLVHZGWkhRVVRxUQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz esperar a melhor relação possível com Trabuco",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-17T14:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdFY3TTlRQzBqNTd6LXVrbHIxN0NwUGhSeEJtcXoxdmVZVDZTRWNudDVMWXpvbjJMVEhUNnA4NzhCRTVqNkZiX1RlcF9qQUtxLXZsenBoOG5tNk8xNk50aTBfNnM5dmxGaWlOM2NraUtrbkhEX3VLVmlmby1oS2J5MDVxd3JvUWxwX2czT1NBNGJpVjZKUWdjY0hxUW5tb0FuZ0NxOXBqcmNpX2pRY24waGVzUTdrbWdK?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo ou Copom? XP mede o que mais movimenta os juros futuros",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T14:34+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFBzbjlXRzUwT2djc1hJeU1ZaW9xNGVSZHh6R3pUbWpBLVIyQVJ5c1JqeEdQNHZraU9jSC1yWUg1a0IzTFhSVG01dkwxOU0zX1dRaXBkLWxHVUVnd1hHNHNUekxXR0hKV2p2VDJUYThKTmRiQXJaOC1fR0ZGTmpPUmp4T3Q5dlppeG5NaXhUUGhlOHdDQWd1bEJVZWc4MHhfVkVoUlZNbENCajjSAbABQVVfeXFMUFhuS25NTE11UWkxc1l6dEN6NHB2QXJXd3Vmd2ZlY19MM2xiU09IQVpMbjUyY3lXYnNQN0tfaGFPdDJYWTZZSkNQM0RUcU9hck14VlVKelVMSERPXzRBZDNLU0NTQ0FGLXh0TjRraWFjb0s3YjN4UE9Bd0s4SG9DYklLUzNwX0VWdll3T2hXNVJja0ZYejhJV2Q4QW5mTW9SekVHV1dQRnkzMV8zVlcyUTM?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Gabriel Galípolo aponta rumo correto em medidas fiscais, mas vê mercado atento a desafios",
+     "fonte": "Fato Paulista",
+     "data": "2026-12-17T14:29+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMcndCbTYtemRSR0Nxc09Fd1F5SUxjTGxZcDlIRnZiY0lGZUFOd0lsa2E4S3pZV0xhR0QyT0xoVzNTcXFBellJdlg1b0Zid3FTVFdrVzRtNEltNXJVRnprNEpFQk1BU0Y0U2RLWDdGZEJFRHY3RDhSV2JB?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo rejeita “tratamento experimental” para a inflação",
+     "fonte": "Brasil 247",
+     "data": "2026-12-17T14:23+00:00",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUhCTDM4RFlMOTJFUkJVSHRQMEJpZERscEMzc09iYUw0cTdJV3Z6WjlBWkpIYzBaWmcyRjQ4Wk9RX3ZWS1ZDbmZ0WlpXX0M0YUdWdGdEYlRSVXNicWQtVEtmYmhjcGpBY3BnZ3NqV2ZZQmM5OG9TWkU1ZHBsQ25fbHlNSHZUQ2h4TGJGeFZUWlFUZXpCWG5OUW9B?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo descarta 'tratamento experimental' contra inflação",
+     "fonte": "O GLOBO",
+     "data": "2026-12-17T14:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUF1cXE1R0pOcVZIdnJLa0dvbGR1WTJDa3pPVFQyM05ZTzZhamtlTnQ3cW9VSU11aTIzZDRLOUtSMENHLXdQOGpfcWdtR3ZYUmtzdlFSUTNMX2pkY3ZOYVNvMmx0emJVRl9YTUJLSEY0MjU0bWc3ZHpkbWFSbjBFb1pwY3JBcGdDSC10Yko0ZUlzbVdkYU5oa2p0U3lxVjBzMzBsUVR3bWRCbW53NXJYT2xFeGR3SUXSAcYBQVVfeXFMUEl2LThDbW5SbmZZdXF2M0hIUmo3NVZMVjBfbGsyNXEzZmdLUEtOWDltQ2VLbWRXYlJHUndsUGh1SVRHcmp2UWFsQXVxSHpZUUVqNGZSUldVT0RSQXgwNUNIamFkZDhwMDVWeU1pcWNCenB6N0NHVGk0T3NyT3BsOWh1R1RKNlhBdXAwRDF0bmw1VzBWSy12RGNneEQtWllmLUJOYkFsR09JVEd2dFgzQ1drZzhsYURkcmdhemp4YUZlOUg3TWZ3?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
+     "fonte": "G1",
+     "data": "2026-12-17T13:55+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOTNHTW4tWTZvbUpXNFRwOC02N2xwbmtoLXg1TlhGdVIwOFlqYW51M1JKTTQ3WURseVdGNzdqOTl4RW9QLVAyNkFVbzdlRExDaVNBX2NRSkllMlRMNDUxbmloNzdUWU55LTEyV1VNSDBFUjl0MlF0eUh4OUZHak4xRkdlU0xjTDg4ano1RUpvam9zQlBka0liX3VzUHJBUWs3bklMLWppVDlsY2s1azdIS2JPSjF1RUJUQUZ5WHk5TE5FbHN0T1JvejF3Xzg3aVI5aTNUUW5uT0FmcUU5RFJoODFpQ25wcEQ2QjZfcmc5QmFjZW5lODI3M2swY1huSDZ0LWY2WWxsOTZIUdIBmAJBVV95cUxNRWI4bWhFcUxUZWtGWDFYY19PNWNRZ0ltSHl2RmFQMnd1dWw3bXpoYjJqWWJFZldVbk4yaTFIS20xUlQxUzZicmZMeXJHQ0w5bnlyYndHamhfWGkyTVIwUGo2aDVFOWtDcmMwaEJBZTVYMTFnejhHZ1gyOEZCMk1rUkU4MGlxRk5nQzNxQ25aQlIyWG1LbmhsRVlobFI3WjRtbHQ4YXlsSmJsNDRnTFY4TGJ4cXF6ZjBvNDF0dktZUGwyUXF2eE5Pa3FxU3VoNzB3SlRqWDdQNFBjcWYyRGxMUTBMQlphRDB4dWJ5Q2VNY1otT1BGdG5GdTJNc0JLWThpaUJiLS04NjM1dUlIVlZjRll3SXZrSHBa?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
+     "fonte": "G1",
+     "data": "2026-12-17T13:55+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWUoySVkwTkNoZjdtaG9tb3JqRkkzWUJwUzhKdHhsMXFNR2pYV0NWYzFxTUVvRlAta0Y3Vmw5dHp0OHlpWXQ2aXo3M2VXYVBnM0tUUktjaFV1dmE4UjRPVVRab0drZ3NzY3QwSHNxcDVWd3hrVjREbDFsd2Y4Y29qY0RXM2hWRkM2dHpyckZ2ODhzUHJuQkFwVmdPYlNXOGs1RXc3VVpUXzJjWFVnWHZDajBSV3c1TE1sZ0RSdS0tQWJBWklXZFF6OEJkS2VOc1pKeUdlcHVkdVh1emwtQlhsS1A0Y2ZMTUM4WXdySzhZTWJWSjjSAYICQVVfeXFMTW1VWHJhM2tPT0ZvbklxYVpNckl2Zm52T3VuUHB2cGJoMUVpa0lLNmFoaEdrbnMtd3VNMUJlcjVfN3hrOTlTUW5kM1BYWk1xQW1MT3h4eDBlRi1pclVpcEJNX0dTVW42eVJ4eFdzeVgxRHFYZ1VkQ3NaV29HMnBLS3RhMlluWWtsNkdGTy1halBxbFpaUS1Nb1loMFNNZkp0U1hiSUt0NHllNGxody02RFdGR3NqX2dDSlVRZzB6enJzSjBNNUd2U0JLelZCVVdwRnRYS3pvdWx2RkRGS08zbjNFSzh6Y252QkpvaVUtckxMbmtGbF9NODhpYk1oSGpVYXlB?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Juros futuros vs. Selic: quais as diferenças?",
+     "fonte": "Investidor Sardinha",
+     "data": "2026-12-17T13:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibVkyRUwxYVFNYWpEeWRLc05Fb1BWMWRFczZTZERLOEExUTBnZWQ2eHlGVVdTR2d5UFdTUzhXXy05d0dCblREWUg2cjQzZ3d5NWdBQ1JWbVo2WEw2S3Q1RWQ2ckNaT3JhdDQ2cXpmVWY?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC considera Selic a 13,75% até agosto de 2027 e a 13% no fim do ano",
+     "fonte": "ISTOÉ DINHEIRO",
+     "data": "2026-12-17T13:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhZUY4MG5mb1pYUldBcXBSNi02aDVzME1uN1NFRG1NVmFGVjhCMzhyTGJiTGsxUVV1Q1g2VU8xbVpYTWhlVnhuQmhlZ2Y4ZXcybEdxd2tfeC1EZS1pc3lMZEdiVTd3eTJlZklVcGpkMA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar recua para R$ 5,72 nesta quinta após BC cortar projeção do PIB de 2027",
+     "fonte": "BPMoney",
+     "data": "2026-12-17T13:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTFPTjlScjZFSU1OanVOZ3p1eUhXMi1aeUFtYVF6bHgtb2hVTV9MYmR4TlYteV9tem9QSzQ2eHo4S2toSDJfNDJ6aW0xdmNMRUljZTc2WG1HVVVPbHc2YmlRVm1ERlVKNEs5MGU5ZFFYRFRlSVpBTDhNTDNlYjA1dnFIUUFQeW0y?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "Abertura | Mercado digere Relatório do BC, espera por falas de Galípolo e indicadores nos EUA",
+     "fonte": "InvesTalk",
+     "data": "2026-12-17T12:56+00:00",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wNGs5MTc5Q2MweEdoWHBHN0ZaVXRhbHNVc25CRFVRVWFIVTY1R1dBLUZNVW42YXJvSHV5bUw4QnhJaWlsNlJpX3dhbS1BOEdNZjlzZlVNMG1VOUxNRmtQWEZzd3B3RTc1LTFwSTRkOF9uS09jQ2c?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Juros futuros recuam com dólar e repercussão do RPM",
+     "fonte": "Canal Rural",
+     "data": "2026-12-17T12:47+00:00",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWtHZEdCZERkQlV3dVd4c2RsdnduODBMcmNDckEwZjBzWlA4OFlTbnUzb1U0Y21Vb2p0MmpnQjdodlhVbjl4NkFWekVyUzk5aV9pV1Z0elltUDUyMjJNYzRucUgtaFh2OFM3QXp3MzFOZnhRcXdjUk9hblpialRFU1Atdmdrc0FKSDQ2U2d3aDk4OUlaZ0E?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Juros futuros caem após BC reduzir projeções de crescimento da economia",
      "fonte": "VEJA",
@@ -602,6 +840,13 @@
      "fonte": "BM&C",
      "data": "2026-12-17T11:51+00:00",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlNOd2loQjNrbjE3aDFjbDVFQU9PNklQTmp2Rm5uenRYUDhPSUhwclU3SkF4SldLaFZ0VDF4S1ZJYUpRVzUweXhZOF96ZjI0V0F3b0hlTmFfTTJvRE9QMzhhSDFZOHdMbGNaa1J5Q0w0M1dqT1dZY19ZUzk0R1RZaUxONG5rbkp0MmJ3MU9UTmd5dXNjRzVHRw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Tempo real: Ibovespa sobe 1% com Petrobras (PETR4) e Vale (VALE3); dólar cai em sintonia com exterior",
+     "fonte": "Money Times",
+     "data": "2026-12-17T11:50+00:00",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MEd3d1RYYkE0aU9mVXZiOXMzQ2lOTUliT251NGN4elVreHVaOXd0aXphNURGLVItdEhxLWxXU0V2VGdLN280cmFNNVRBbUFNZXZXRHAxSkdMLUk3aFNYWmRHY3UyLUJUZGo3cw?oc=5",
      "sinal": 0
     },
     {
@@ -654,6 +899,13 @@
      "sinal": 0
     },
     {
+     "t": "Galípolo diz que medidas fiscais estão na direção correta, mas mercado segue olhando dificuldades",
+     "fonte": "Portal do Holanda",
+     "data": "2026-12-17T10:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQelM4NHdrQ2hkSmlCUGdFTUM5Ui1GdmJmQ1FPTl9HUlQ2Y0tmODVrckJoZWtrZ3dzYVpnMi1SWmRaaVhLN3BmTWh1aXJsSzFMbFltbVFaZ1FXV2tTWFk1UzJtWElMd3FtM3dJUDcyUWtQbm9sWk9EbDdJeFk1Q05MNnBRSHlkUG1kOU1Nc2NqamkzWTdlbHlRWWxFUy1LUUtCN2hpMS1NZVlIblI1blhTYkw0X0FKdkw4LV9iSTlGaE1xNUw5UHhwYXhXV0pVMjRUNVFWYzE2SQ?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Relatório de Política Monetária, Orçamento 2027, BCE, BoJ e mais destaques desta 5ª",
      "fonte": "InfoMoney",
      "data": "2026-12-17T09:15+00:00",
@@ -665,6 +917,20 @@
      "fonte": "Poder360",
      "data": "2026-12-17T09:03+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHlOczZFaDhoU0JHb1JraHJTcjhKbXVDeTh4UjVZMDhrZTFkOW03VERRT3ZHVEdpZ0VRLUxqeGF1MDRzV3RBYzBRQVE3MzMzSmVkNlZwd0cwRTNLZWFRcGZjdlZEbEY0TGVfTnJIVXZUNEVoUFZLVWFSZldiQVNjMVZ0RmhmUVNtQjk3QUd3SEQ2eEZKZUt5SFBreEs4Qk5mZ3RuUm1vNk1xOW8?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "InvestSmart XP projeta manutenção da taxa Selic em 13,75% após divulgação de ata neutra do Copom",
+     "fonte": "Brasil Inovador",
+     "data": "2026-12-17T08:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ2ozdEctZDVFRldaZ3V1Y1dJUkRZNzVzQ3BKd0RqZWo1enB4dVUzc2gwa21BTEtDX050bDFYd3NwcnhteUk1MDZDbWFTUnZiUzZrRGVPV3QtS0l3MDZ2QnJOcDNWY1R3SWxjbHFaU1NoeWNSUWxkUkxGN1ZqYlNvSGRpRGNiRkdtUUdEQl83RW1Wd1Mxb3k4aVVleTBGOFY0VUdFaTZ4UkJsY2hZVzRrMU9SY05oazhZb2Q3MG1pX1lsc1E?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "Copom corta juros, mas reconhece riscos de inflação: a contradição por trás da decisão",
+     "fonte": "Nord Investimentos",
+     "data": "2026-12-17T07:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEJNZmluclRzZHpWMXJYYnJNTXBQZVdTdExmaWN1WHJ1R2lhYTlMQy02djVQaGZ6Yk11Zk5ma1RXV0dUbzBiWC0zbGZockpEdDFobW9ZbXhvNHBLbzk0LVYwRVdBWV9yS1k0cUhmZmJhUGRJbFZtTjlUZ0FVdWVKcExCdTdoTzhuOXVn0gGQAUFVX3lxTE54MUpQVGE2OFBaOGxZODFCdlhaN2xNZ3BjRDlFZ0hlS1YxbXZkdFlnS3VZNEp3WFBRRUliRXFIVG1lbjd4X0dtaVotdWU0QXd4NUVHYVRIYnF3UWhNVU1haEJhcDhxUm1OWFhocjRMTW9teEtLRWIwRjMyWW5qSjRZQ3hJemdFUWFTd21LNXFRdA?oc=5",
      "sinal": 0
     },
     {
@@ -836,6 +1102,13 @@
      "sinal": 0
     },
     {
+     "t": "Fechamento: Dólar fecha estável a R$ 5,77. Inflação nos EUA e ata do Copom no radar",
+     "fonte": "ADVFN",
+     "data": "2026-12-15T20:35+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUhjLXhVVVRyV3NtRXBpZnM3UEZIeHlGTzNmX1ZubktYQ1JmVktFNk1aX0lwVGlVVm1ySUM3ek1GS0RUZVZldUpudDh6UXFfZ3B3Mm1raHd0SE5zcnJKZFpFcE5tVVJoTjV1V3NIV3BrLU9yYjduTlI3YWRCRTRuSXFzWmo3eU80OFBUSUtZNW5EWjJ5Qk1ST2dFeU0wZTJnek5LMm5pcGp3U3pqUlFKZmhkQ1hoUVE?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "DIs longos recuam após ata do Copom reforçar restrição monetária prolongada",
      "fonte": "BPMoney",
      "data": "2026-12-15T20:12+00:00",
@@ -862,288 +1135,57 @@
      "data": "2026-12-15T19:16+00:00",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeThCZzJORE5FNl9ZUWpiVnd2ZWk4OE5XYVJtZkhqREtsUmZGUVNlYTZsdjJHU3FxYlRDY0dHX3o3OGZmMFZRd01uYVhkbGg4SkZjOG9SVWUtektSQWxyRFU5T0JHNkZDeDB3X3RZbEg3bG5WQnRkRDh6RzFqVzNyc0wxN1VPNW43RGc?oc=5",
      "sinal": 1
-    },
-    {
-     "t": "Copom aponta risco fiscal e mantém Selic em 13,75%",
-     "fonte": "Claudio Dantas",
-     "data": "2026-12-15T18:06+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkUwcXBCeUIyWVEtOHJHZ3cyOVFCTEthS2NENGxXMnNtdE14dFRMNWZGb0RKWDhNLTZzTy1ibTZFRE95WUNYdHBsaG5keDFkbnE3TnpXazVOTWdneUxONVdFS1QtcUxvTW9nV212N1EzNmNaa3ZQOUQzZjdiU1cxeDhwbU0?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Ata do Copom leva mercado a projetar cortes da Selic para meados de 2027",
-     "fonte": "Vero Notícias",
-     "data": "2026-12-15T17:25+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGhIc3NqTFNvX0pGTzkyejBVOG05bktPZHpXazY0ZVAzY1ZtSF9nRDBPNzhCTFBNdlJkXy1uOWc2dDh3VFUwbWNPWDBSa3o3bDZ5dklrdzV0N2FCb0NFT245a19QM1ZFTmk5d2JBU3kzcmNpY3VQR09ma0JTTG9feC1qelhsQWNLM0c3NUJkTkRMbHlUMjBLazl6VHlLMGxzYWNsWjlJaE9Jenc?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Ata do Copom diz que inflação está acelerando e cita cautela com juros | Radioagência Nacional",
-     "fonte": "Agência Brasil",
-     "data": "2026-12-15T16:13+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWG5CcUVwQmpUbU5SZVpoVG5TMmNiU05RalJCNFdVNGRQNTNqUVROVVEwVi04OW1jT20tN2hKYUxsWDV3Q2F1RUJpWkM4bUF2ODRoVDJxVXpyVV9GUlpkM2wtU2Y5cnFDVUUyajdLYVowZjFnTHg4YU5iR2RFSVdSTmJILWtSWi0tcXBvOVp5ODFxX2lmZkpaWlBzMmNtbUl0ZW9DS2t0bW5Na2ZRQnk0WXRmX0NlVjk2T3NjLTZnY2xyYUZBZkROSVFORlowY1ZwMmNjblVwM3d6allXcVotTHlR?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-     "fonte": "Estadão",
-     "data": "2026-12-15T15:57+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom no Brasil e preços ao produtor nos EUA movem mercado hoje",
-     "fonte": "UOL Economia",
-     "data": "2026-12-15T15:48+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWNjZEd6SHA2ZGU2RjVyTk41Y1FmTmZWT2hrWGpzWkFFLXJXNHY3RTI0cHB4Yks0LXFmTG1BVG1wTV9Ya0V2VjNyRmVBYUloUEJvaWN4ampvTW9XNjktdEJzenNkREx1ZHdqc0dxSkE2bVkxcmU2ZVBxMkgtVENROFRFcFZLR0RjVlVGWG12Tmo0YkNuRHpyWW9GZ181Y3l1YzRRRE40MHNYdEhvM05OOTZINDUxenNZUmhVdzk5LVVibVY2a0dhc0lwSldVLUdtdWJfM250UzFrckdTdktGUlAybDFrZll3NXN5cF9GYlF6QQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "BC admite que juro alto já freia economia, mas não dá prazo para iniciar cortes da Selic",
-     "fonte": "portas.com.br",
-     "data": "2026-12-15T15:26+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZGNPSkEtOVlleFdLRWg0c0NaTGNRRWZZVTZUdDlYbTU5NUh3TS1DeEx1VXhZb0c2T05mcE1KMzF5RUMwbFpiUUs4cnlianpsU1Q4a24xTkpGZTdsRjNsYnBwX2oyblk1THV0QmtBWEY5ZTVVVTN1VThOQmhoSWVfNXljOXFOZE5vMDN4WXdzSXk2Y2h1SEVuUGFhLU96ZnVHc0ktcDBscUF4TktFSUIyOU4zeUUzdENzYTF3?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "BC Vê Economia Perder Força, Mas Mantém Alerta com Inflação e Afasta Cortes de Juros",
-     "fonte": "Forbes Brasil",
-     "data": "2026-12-15T15:05+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWhMRVlpU0p4MHJwWk43cmZYTE1NWjZWbWNoUURtcDRzc1Y2YlFhaU9zSDJwTS1ldUsxeU9VM3BJQTJIcWVhT2cyNmctbF8xUGFIYUpYajF3VHVfcVlkZ2lIeGU4cURWSkl3NWRJcjE4NEc2ZXpfbDNVR2laZ1hVNnl1b0JKZ1hUdm5mS1NkQlZ0Zi1nWDBCMnVLQzZUR1ZkZGhBaHJIYVlkWHZQRkJrWlVrRzA4Z2tZMnVHOThaVjUxTmtDMWhnd3R3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Selic: ata do Copom adia corte para meados de 2027",
-     "fonte": "ativovirtual.com.br",
-     "data": "2026-12-15T15:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY21VRXloRDNpTXVGYTY3b2tuYUYtWHduNURnZWRWaGIwWk1JUTNRa3RRa1haOC1PbWVFVS1sM1Bmb1FEYnhMYVo4S1VsbHcxdXZlUm9HOXhoa0pJTU1hMEVjUkNFamVSaUFhNmVpUXRVTldod0lrUktJVmlPSk1FY0NKajc0ekc1bHFVNVhMVGpTV0R5VlpuQ1ZWa0I?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Copom vê inflação pressionada e defende Selic alta por mais tempo",
-     "fonte": "CartaCapital",
-     "data": "2026-12-15T14:53+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU1dVTS1hdml4VE00YkFTV2RPV0pXeWowbkhLSWtsbUZ3ZXVoR3Z2M1VudEtVVUZyQXl2Y0l2cjlEUnVVNk5oNUlIRUREeWtKR3M2LU50NXgxZHlOOVdNaFM5cm9MakJCUEwxUlNtd2h5UU5Rb0h0eThQdGVWSEZkdDdhc2N2WTUwZ3oxT2ZJc1pZcmNRSmpJTWM4SF9ZNkVnUVN3UUNGRy1ubUE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom indica juros altos e inflação acima da meta em 2027",
-     "fonte": "Safra",
-     "data": "2026-12-15T14:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEt1UGQyVXBjRWpvQWRnVjFpMWpzbjlpaHZlQUJPSTY0cTRtajB1SDB6SUptR1V2ajl6c0xUSVdsNm1oUFlWanhsWl82bUJrOXZEU2d1cHlvV0Nyd1ZhTnhuaWtqdi1heG5CeVVIOEprMDA4SWJrSlR5YTJuemR1eEdPeERMQQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Copom mantém taxa Selic em 13,75% diante de projeções de inflação acima da meta",
-     "fonte": "Portal VV8",
-     "data": "2026-12-15T14:36+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmliZXdRY0xpVkJDNmNwVjJVbGduNmVEUXdVNjU2d2IzNTVtckdiRWxvNURMS2hKbXhVWmVOM3JfTW5Kb1RvekRRLWlKRDVWbktBN2dsUTBfQy1ienBTQVNjZFF4NDlpQnBsc3NETW1qZXZ1aGdVZFhfT0JQdTJ0NEcxNlBSSnNxeVdfbVM3X3hZYzVpYlZDb1dqX2gzZVd0Y1FMbGMwNmE2X05CN2J3aHNqUWc0b21t?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado",
-     "fonte": "InfoMoney",
-     "data": "2026-12-15T14:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGMyZWlyQXRqMmV0UzlDN2dhZlBpWWM5WVpvNnVzYmdubjR3SV9sR1BZcU54VnFubmVfNlRrSjVnNFRzOFZqaURwejlnbl9OTmdhb3dGbk1RX2lUQmNfWmVtMGRJdFpiMGFtM0dpbmR5dzR1UkdhU1dVc0QwQm5DNnBQcExaVGdzUEZBdDZXOVpwZjZSRFdiWXc1UU1mUdIBowFBVV95cUxQOHpfc1F5MEJwZTNFdVBtZHRfMUpQZk1ZVmZPLVY2UGpjNkNaQmRVQ0JSRklfcy11Y0RXcmo4WDRZRmhwMjFBczlLM3dCSy1PVUp0WW1UeGpfYjY5NWdCZEt1TjRFd0RfMkg1c2pvQWVSSWVFVS1pWjFXN1lqaXdkZUZsWTVJOXo5cUppVEh1dnF2STJWS3FNSVVDaHlScU5DMGRR?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Dólar sobe a R$ 5,79 após ata do Copom, e Ibovespa oscila perto dos 163 mil pontos",
-     "fonte": "Portal do Agronegócio",
-     "data": "2026-12-15T14:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPR2llWXozN1BXMzJrdEdER1htd01HQ1VVZUJHQkJfVVE4RjVQX3o1N3lWR1RrdUZYd2RLM3lTQjdwQXhHU1ZuNldMMkE3emhPbzdEWDhwWGZfM2dWTXFWY1FkaXgybXBIY0RvOVZ0bjdxYVpEQmJPUUNBcUdGNktmaGY4SGhWM2pBSVctSWM4d25GN0szZUZKVEVMNEt3OWY2MjN2MzZnSFppVU55THNHX1dsZnJWcUFINGEtZ1FKancxVkJRSWREYlpJcXpGcjBkbEEzMV9wb1R6NlJDMGh3SndzanlRU1Z0UjZzbA?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom indica que Selic não vai voltar a cair nem tão cedo; entenda",
-     "fonte": "Investidor10",
-     "data": "2026-12-15T14:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1IyV3dtN1Y3eWFvQWhxZldEUlFJZXdOXzlNUTZ2N0ZZZkEtVWFtdlRnaXdyc2lGd21vNjdvZTI5WGFYMTEyeGxJUEd4STNBd0I4LXVpTmJLSTFJU3FWSlBzVlY3QXUydHBfckFjVmdQTEx4cTJ0NDc0N0dZMU5yUTVQY2RRWDkxZXlZejFJcE03ZGNRcS1yRmdpbjlNWTViU183eDhpa0NTZG5ScVU2TEtIMm8ycEJI0gG-AUFVX3lxTE5QTE82ZUdYVlVxM3lxMjhLYUJDMXZxODlOZTFZOTh1QzVnaFZUZWdRWkZJRm9fRmdCVlZ6cFFXU0g5eWZiVm9OMzJ1bDBqcFFRT3hmRmdMYlNzYzY3TjJib1JqZENIeVdDNnl0MTE4UUZ3aUgwVkNoQmZzREd0M0dYcHV2cnZ5Nkl2UTBJU0NIZllvTFlVMUh0Tjl3Z0JmS2NyS2ZsZExUTGRSdG9XZy1YZXVrV2xQXzlPZGF0blE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Taxas dos Tesouro Direto viram para queda com ata do Copom no radar",
-     "fonte": "InfoMoney",
-     "data": "2026-12-15T14:05+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakViN2xWWFFrZ0pBZkRQRC1Pdl9pQjNZUVBUSUl5ek16OU1Ld2dXNlFwUTRqYXZJU3g3Q282WWctYU5aNEFLYVQ1b1MzZXV6RnpIMVdDU01QQXBfc0xzekFubXg1elY0RV9wS3ZjLWY0WWFsbTFUanUwZVRnemtFbHpSZTR1ZTEtSTl2b3pMUDR0YUUyZC1DM0hjVWpSZ0Z0bDVhZjhvOTc0azlQS1F3UFN6ZmlBMFF1RWRMWUd5TFgzQlAw0gHKAUFVX3lxTFBsdVkycFJCRUxxME9BbzAtX0xIMzlBdDU0TnhscUlxcDNJZ1U0bEotTW9oNnNqVGdCZW05QkhHOUZoc0tpU1cyQ241Y2VLczJCRVlSVDlUT1dENHh1eHF5YzZnY1h2Q244UmlDTHAweDlqMjAxWnNWbVRPbE84OWZiTExROGFieXBTeUR4eUp2cVdMdTV3V1VSUlpqSVBwRkNjeVhyT1VEQ0Y4eVdRQWVPLXFYU2hOTFJnUjBpRnNyTldrNHY4ZThUVUE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Selic refém do fiscal? Economistas veem cortes em junho e alertam para fantasma da dominância fiscal",
-     "fonte": "Money Times",
-     "data": "2026-12-15T13:44+00:00",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ291YjVnZ0R0bFQ3WnlYbC1ZTlo1M054NWJHOEJTVDZXSTB2RHN6VFZFTUlmdU1ORzZTZ0J1TmtfYm1jc3JMWktxNjJQYUxOajdtalpVdmFHYzBFYTlOQmEzU0ZEbm16Z3RYdFhfWGdTZVFvUEVxYkZxQUlhNjg5bkIxRVFQdzBxck5TdzJQcEQxN0xkYm1ZcmxDYzVPa01JNnZjLTBuZDNkWWJ6NE94RklseHM0MkVqcDVMOXoydHRhb1VXYkI1Q3poRlNZdkk?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Cid critica Febraban e Galípolo e defende política de valorização do real",
-     "fonte": "Poder360",
-     "data": "2026-12-15T13:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbTVQUVlvdjJCTUxWd0k0MG1YVWlDTkZrSjB1eWhUSFpCYjVmTnJNdzNKRVN4czFTRExhdTdNN3VJMEFYNVkxNTZTZEdaeXhZeHFjS3ljM1hLOW1pLTg1cGlwVWh3TGVNd2tnU1BIVHR4NkdFWHhKRkhlYVpxeXA0Ujl5Q0RtMlFacmpIMmJjZVRNSGI2VEFXbUM4RG5QN3JiRW5rd1lfeWs1aUVqZ3VheVlOVUZxVXNvU3c?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom cita El Niño e fim da escala 6x1 entre os choques que pressionam a inflação",
-     "fonte": "A Crítica de Campo Grande",
-     "data": "2026-12-15T13:20+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWm5aWVh5MWIyWDNIVllTdUhQa1p0QTNnaGhjc2xvcXJOLS1mWWtGVE01UkN4RE5YbWpDVDI3c2lhUnNCQ3hmZkJLR3A0aFJLQW9nT19wM1plUmJFSEF2OEdPa2tadzVDdHVWa3JRb0dtUU1WTFFZUWhrQVZZSjU1SEVUWk9EQzlpdkxtTTViMlNqU0dvdHdGUDQ2UERtTFBDc0ZHQ3JlNA?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Crusoé: Esmorecimento da disciplina fiscal eleva juros, diz Copom em ata",
-     "fonte": "O Antagonista",
-     "data": "2026-12-15T13:11+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnhGMWlwZGRYZnFVS3VfN2w5QUpLTFJhckVSa3dldFpSVnJBdnpBVUdWQUgtb1VsTFQzdnNTbklET0Q2ZEdrV2xiME14SEFFQ3ZtR0p1T1Q1WDdPWEdtdTFLdlh2Q2JKTkhZbU9XNllYejJ4aEV6ck1OaC1jN2RpSXhuSGd3MTkxd3BvZGtLWHFIS0ZGdjV6YXRka2lBN0JRX0ZncEFCdVBlcUk0?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Juros futuros sobem após ata do Copom reforçar expectativa de Selic alta por mais tempo",
-     "fonte": "VEJA",
-     "data": "2026-12-15T13:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTXRvVXljWWRXWVNNUW5BaHFDNWhZZFNDZk40ZzVHTmlvVEFwZFJkaDVqWGdCdEl3VWtlVUlwSVNBaU0zU0NZV0E5WmliczdCNDFvelZyY21KLXMtanNSdGw4R1Rock1SSlVYN1ZiVUFPWnRwWVAtR05zak1ydkgtX0EtOGMxSU5FMzlLQm1Ya1hPTGNqZlNGc2VhOEk3Ri1UaFRvRWZGbXowVC1ZQmx2Qkd4SldxYVRvWUxvdFVDYzJnMFRjSDQ5MXBPcWhkTUpuQzIxelUtRQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata: Copom adota tom mais duro e sinaliza Selic elevada por mais tempo. Desaceleração da economia não garante corte de juros",
-     "fonte": "ADVFN",
-     "data": "2026-12-15T13:04+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc0hUX3A3dEFEdTZpUWJCdDlySGFPM1hZc0k0UmVVSG0ya1pVZE9aaWxrYkZPY1FyZ1ptaVltY2huYWRocl9wcEc2Qi16RjhVZ1lYLV91Y1BndmpjVEJJRVpNTV94LXNiVmdOQjVuYWhKcVpCUUxYNjJZdlBwbDB3ZGd4V200THQ5VzJpX3FxU25VOWJDUlhpSnZLZVdmZVN0QjU2UTM4RGduRWc0Y3llSzJ0Y2EybU8xYTBhNVBkSUZyU1dnZzZyU0dBeTh0ZTFUeFI5SWJGb2N2MTZ6bnhyUENReGF3dHc4S0Fjb3ZMRQ?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Dólar fica perto da estabilidade a R$ 5,775 após ata do Copom",
-     "fonte": "ISTOÉ DINHEIRO",
-     "data": "2026-12-15T13:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XdG94V1k2Q3FaakRMZmYyUzNfanlQU1A2QlFDemNHeURxem9WM3JsYjRKSXpaNGNNRmxpWUlENlNJVTY0R3dmZG5yYWh2SzlaT3h2cmJjYlNMOG42VFppTDFpdUgyZEMtNXd1aGhzMlY5VzlJdUo0?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Juros altos e inflação fora da meta: os recados da ata Copom, do BC, para o seu bolso e onde deixar o dinheiro em 2027",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-15T12:53+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQd3hPOUtUNVU0WnhyY1dWdVBqX0ZLREphdXpsS1R1dEVwdXY3bnFpaHMxS3dVMDliMm14OEY1MVZkeGZFalFZdlJWX3FVblViVVNlcGpJdkRaMGduOEM4bE5FT185Y3gyUlpBUXFOSkdmMkRVOTV3S1RKQlA5OER3bWpzSWFza3BFSlhEeU50SDFUYVp4endHT1p6cUhBMEhzTlBnby1POW03TjJsYk4yd1o3a1BaenZMRG5iTWlpRHRoSmlVQzVKQS0tUlpsV0M4TkdTWUd1V3NpeTZDRkJseDBwOWtlZWk3VjNjdXd3bExGNzRtMmVpOEs0OXVrZ3hkTHc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Juros futuros têm variações modestas após Copom citar desaceleração em ata",
-     "fonte": "CNN Brasil",
-     "data": "2026-12-15T12:49+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVpHVThIWVJ3OGdBVUFSMGJkRDZuWjFxNXQ3Y25xLTJXcHRRVWdnSERfS2FyUTdSN2hMcEFBa0h0MS15Z3ZwbWVqeEVhdmNmWk1uYUdRQnI2aXhPekd6RElNNGE0b01sVkQ0VFZTREw2TEtiQlpXWmRYb1dZTUZrV2dqYTNLY2kyZnF0TnRYMXNHTVJHU2FRSV9XUVRFU1J3ODFpZ2steVdvRFNzMEZBamZtTERBQlJlZER2ZzJGcmpYZEx3alE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Em ata, Copom cita fim da 6x1 e indica juros altos por mais tempo",
-     "fonte": "Congresso em Foco",
-     "data": "2026-12-15T12:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajFMcHQ0cTU1ZHpYSUVEaHF6Z1RiRFA2LVY3T1E1Wmt5djlUYzFEZG02b0hGd1RVUV94S2loc0NKSnVjWUtPR3JEQWNDZFlFaEJ1QXJ0S2pnaVNmZ3ZudHhoQnJRMmlNMVhEdlR5X0xGbnFHcGRwUFdfaFF5Y2Jrb05WS3hNWHZfZHl1bEYwZnJDNDFXVnB0WkFrV3JYS0V1bjVzeWJKM2tsZVZkTHdxV1pRVng?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom: O que realmente importa para os investidores",
-     "fonte": "Valor Investe",
-     "data": "2026-12-15T12:41+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOanJ5T0d5Q0pIYkFOa3hlS29HdHltelN3Mm5qZ2pNT3I3SzBFRzFkdzNoU1BtNms1UjRZMVlJVmRBeTZsaHNKNkp1VTF1RHBUc3hQRkZVUE9HbkxSZTFFall3cEE2d0EwZ1ZscGxac2RMLW5qdEt5ZDg2SlJma04yZjR2WVE4dzN5dFpCOFhiSk9KZ2EtaFZET01rN0hfQ2FMVDRVcnE2Njl6NEl3dTRrWTdjbDFGXzhOWEhIT2JxR3FBR29SYTJZb3pRdXBVcDc1Uk130gHiAUFVX3lxTFBoQk9ocjVCa0M3Y016dm04cFNnX1BILTlTNVBZVWRfOEZrdFp5T3NrN0hLNG1pYkdRaW9UMXNWVFRXcWt0LXBxaTBTMmx4Q0dDU1FwbUwwZS00MElUNUd2bF9tTHl4T0FNekRlR0duZGt4QjVhM1Rmd2RTN2VSTGowamN1T08yeVljQWtraWNTdW5lSG9aQzBGWE8xNW1venVCTXdMS0VIV1BDMFZoZEVLZG9WNVNlREtXd3B5aTRBRkF3amVsSFVkUDlNSTRNeFE4MFFPb1RSUldwenJrTXFLRWc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ibovespa Futuro hoje cai 0,10% após ata do Copom",
-     "fonte": "ISTOÉ DINHEIRO",
-     "data": "2026-12-15T12:37+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeTQwVkdqSWxYOW5pdUxYVzR2Ti04ejBlOXZqcXZBX1FScWRxdzBmSjJqZTBJb1F4cXZXM3BKRkRtTTBEaDZLZHZFVm9xRThkczBMd0R0dGMwekFLaDUycUROMHd0OGprcW5yNENlNTVIbGtxZUpjSWx3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom endurece o tom: Selic alta até quando?",
-     "fonte": "BlockTrends",
-     "data": "2026-12-15T12:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQnQ4a2VvUHRnLW9faWVnRG1nUUJSeDc3TE96V2pScmM4c2EzbWZCeFEtdDNkTUQyVHczb005NENKM3pka25kb2dFclFYSDRxM1oxNEk0YS10czFoU0F3aGFySnhnV083QjNqRTZWaDRnZGZaa3Q5NW9EQXZnWEwybHVXOXNESDhwbzZFLUE2OWJ5VlBwVXdqRXdVYnM0NkVCNGxtbw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Economia perde força, mas juros devem seguir elevados: Quando a Selic voltará a cair?",
-     "fonte": "VEJA",
-     "data": "2026-12-15T12:34+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeVpWQU4zbFVmNWhHTVhJVUQzdzJpWG00UTNtbTdIMjJBazNqVzBtelFQVW00aXdXd05MNklCTGlMR0hxZmlRMnBPeU9ZTjlnUVVqdHYyTlpQT3VXZWd3ZTJWaHBhWkFoS3BCSV9jYTJMRUNvQnpqTkhUWDcwak40RVN1LU1kd2N3d0FUZmJjMG5BamgySVVCMXh4ZFItRWJ6cFRfcFVUZXJWbm1TRFBKX09rTXFpeW0yS1h0T2ZYUUN2dGNMQWF4QUF3SmF1a1pN?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Copom eleva de 4,7% para 5,1% a previsão de inflação para 2027",
-     "fonte": "Blog do Esmael",
-     "data": "2026-12-15T12:22+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zek51Rl9BdllxNXFlczFsREx4dWxLVDhnOVZIN3JoZFhmdnRKbTlxYmtONFFxZkNFSDMyNWVBYjNFOHdvQi03bFlKWnlmVGxPdDBEM3puV1FodlRuQ1ZXSTdqdGdjekl0NEIxV0hfSzlyLUZMRGdJUEdnMUlSUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom: BC firme com Selic em 13,75% ao ano",
-     "fonte": "ativovirtual.com.br",
-     "data": "2026-12-15T12:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWXp1d1dzc0VBS2NNUmE3bXJFSU12aERkWC05R2pOYTZfZVQ0VWRicGVpWmZfWkdPS1BDS25kVnJRSElTSHV2cTRia0xHa1YwSkxGWG1zLW5ISDVmbVp2S1N1NllTSGFwTXZ0dkJPQmZpWnlYMEdQSy1TWlNPN0lQeFJkOEN5eEFJTmNWR1RsUEFsZDJyYkRRUg?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom não sinaliza corte da Selic em janeiro, diz analista",
-     "fonte": "BPMoney",
-     "data": "2026-12-15T12:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXpWVTlzcEEwZ3QxVElESU55S19VV1NiVElIckMtbXBpempJSXBLQkJPZkRMcnAzNl9PcnBNQ1VNZFJvSVpmbFVyU1U1MmJPYkxZVFJrRjdLR2xuc0RiWjM5WTdXZ25KVUhxVDBWejJwUGVKVEdldFE4WGFvNnlIYmNWRnJmX2U4OUU3WEx5eGN1TjgtM2VRcW1MbXFkUQ?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Ata do Copom reforça necessidade de políticas fiscal e monetária harmoniosa",
-     "fonte": "CNN Brasil",
-     "data": "2026-12-15T12:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaFVWcHdJTUhabXMwTDIxYmlLX3J3N25ydzJfcWZPRlJ2YVU4UU9HSHVXdFNnemZpbEpReG9lSmJCRU1zS2thNGtDb2RuMDFtVmtOQVJFeUZHVFB3cFZpdV94V0lDQzlub1VEdDFVQjZuaG5FS2YyNkpNNTJVOTFpbzE4NXlaRkRfMnd5elhjWEVtSkVmbE1jYW1iVldhdWFjTXpXQkNpYW55WjRFaVNRdlRSWkZFTUI3bEozdHhDSkE3SWZ4aGxpbmxtYS1qNy1T?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Mercado de olho nos juros: Ata do Copom e inflação nos EUA pautam o dia",
-     "fonte": "VEJA",
-     "data": "2026-12-15T12:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOblZqaWFhNV9kZ2JBUTM4YXdSeTRoSXhsdWcxZlI1bDA3YXdINXkybTh3TzlKeUFoQ0VlTjlyaTB3TUlvTjhUMXhvOUdkODVtUGZHWmZiWHlBZ2g4Zzg3MU9YWUdWNXRaLXVVU3ZVV1BzWUYzRUs0MDdkM0IxN00wX24wQVpzdDJ4RjZhT2FYMUtpZ2M5OHktNHpSVUdaOC1pRGlTeGpLdC0xR0pXUndwVEFpUnVoMmNyYURjT1ZDdU0?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Pré-mercado: Copom Divulga Ata Citando Risco de Ações de Tecnologia",
-     "fonte": "Forbes Brasil",
-     "data": "2026-12-15T11:59+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdzF2SUluTGtxaEg4YlYzYWhUaV9sbzJrc2JPMXRXOTlHTWZKa0o4cHpmS3dEWjJzcWwyaS1CWUlYRjlrTTFqeU41T3hkZzN3aHhiTWFNS1lIdE5qUHhqbmZlQzBiQ1FuWm9vM1pULVhGVXFJSzVwUkhob2RVZmEzZnhYNG1uY3F6T2tMUUxHVUJ6TlE4SUVYSUx2NE9ETm5udXEwcWpPZnpPNVQtYXFr?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ata do Copom e inflação ao produtor nos EUA são destaques desta terça-feira",
-     "fonte": "ISTOÉ DINHEIRO",
-     "data": "2026-12-15T11:59+00:00",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTltOEdlazI0XzMxT1VYeW9wdXMzUkFmMVpLeENRQVJ3cnZPUWdCb3A4M1VnZHdlSlYyVkxSREdwVlpqbTRhQ3p5ZWo0UV9SdnhoM0tGalZxbmN5WlFIaGlPWHcyZVlFX1Zud1Y4OWdEUWE0ZE5KeHNTTzBCbHVTbWRFWDRQSm9JcVU2Zg?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Copom seguirá acompanhando cenário para manter restrição adequada da Selic, diz ata",
-     "fonte": "Correio do Povo",
-     "data": "2026-12-15T11:58+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc1VGckduMmI0ZVVBMDk0aGhUcXljSEJpTWxKM0lWVXdlcC1sUmxCT1dFSnA5VUJ1N2E5UGR4VWFiVDZBcmxoekNPaVJFTjBTdjVNWXJLdkNLWjk3Y0xPRlFVZUVzZHRmNDQ0THpLMmxUeU5xSmpJTnY1S2xFWm14b3V3WGw1czh5aUFVQjlWT1ZZOXhkREJVa2lBNEI4NXR5eVdtQzFKWUQtRC1rek93TzlqbTExMnFuTkxGckxQZDNXeFdiR2pRVnFlYUhIYmNFdFN0OWVxTy1BV0I1QjVJUWpB?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Copom cita em ata desaceleração da economia, mas destaca pressão da inflação para justificar juros",
-     "fonte": "Estadão",
-     "data": "2026-12-15T11:49+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1IwSWV5a0hvYkJEUXd1WUZOVU5EVzVYWmFWU1VQMkZmcjlCcG81aUVma2ltaF9ZOENxNmJSYmNZMG44Z2h6S1ZQV0pNVXFFU2VETTNXUy1vUVpZblRLWHlDVmtuWlBOd3dNZVhhUTl0SXdpRkhndEx3OEVuY01NZENFVVh0UnRFSm85a1hGcjM1ZkVlUHlJ0gGcAUFVX3lxTE55c2Z0a0hwdVZxclJSeHVaNl8ycEszMjducGVYZW1fcWVSWVdSRmZIM1NhcW02ZEh6WFhJWjZHSVQ1S1JLa0MyTmNQYlhzeWVKdUFteHZQQ3ZrdHJidV9lSVZHMVRpSDFuZlJqLWVXazZYazZzbDd6RXRIQjluQVhibkQzNjFHRVVIMVBmNVJkQU5NR0g3UGtjNm9qeA?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "BC vê necessidade de juros altos por mais tempo apesar de desaceleração",
-     "fonte": "SBT News",
-     "data": "2026-12-15T11:39+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcHM3OGRPSDlmZWc0aVlvNzNzc2pIWUxWeWpUaUhxSko5cnNyMTdKMnlGR2hoOHYtQXFwSXlndkVMSGdyVm5rVnJIc0I3eExnekp0ZE1JdU9XMG9CWk1iSUxVektTMm1DVHIwUU1aUkttTTlqOXdidTFEdjJFSmJnTUVnRXY0amJDYjNiVFZLR0JUeVBFVVNEdkRHcHo3Nm1PQVQxeWtPd2ZhbmxtWEFFNWh6YzJWQQ?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": 0.071,
+   "indice": 0.039,
    "n": 80,
-   "alta": 27,
-   "baixa": 18,
+   "alta": 23,
+   "baixa": 16,
    "itens": [
+    {
+     "t": "Banco Central corta pela metade previsão de crescimento do PIB em 2027",
+     "fonte": "Diario de Pernambuco",
+     "data": "2026-12-17T15:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMkY5d05jVGY5UjE1QjVWRl9PbTJCSXd5ajlkTzlrUzRkTmFSNzRiM0owUG5CYVE4aThiZUdRd09YZWZZMVowLV9NVXkwSzZrOGYxbVVFYjZqYmNDSmd1RUJIZWRiTmlibVZNRE42R2NRNmVJamJWZ091Y3dtU3ROWFpSdG1xZUFKTnhKWDVLdXY4Q2MteW1GMUQtaTd2SzRIa1MxRFRPNDNiTThaa2JsSUpzclNCMExXWFpXbFNoTkFTNXJrU3c0X2lVeF9MQWY3STJF?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Banco Central reduz para 0,7% previsão do PIB em 2027",
+     "fonte": "Portal Terra da Luz",
+     "data": "2026-12-17T15:23+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbExnYTFXODhXbGVtenJHZ3RjLWR6YXBVTnVZWGFta3ExZHZhcTY0S1N6UkxsUDRvTnlpWWRWcjk0akdrVkdhTldMaVp1VzVSbldqVnZ4V3dRRlpsQjRQMnMtM0NJUmZPTnJncDFJZzZJZ0dOSDc5Zm83Qkx0UnNZYXBRb0hYTm9TREF3aXVHZDB0M1lvRWRqNXBjMkFGZm9VWTBVQ1d3?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Banco Central corta previsão do PIB para 0,7% em 2027 e eleva projeção de inflação para 5,1%",
+     "fonte": "Portal do Agronegócio",
+     "data": "2026-12-17T14:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdkMzZzBZVTdlQUxldjdaR1B4UURjRzdoWTBIQnlUeFVBUnpwLXEtdnUyMmNsdEpJX0VzeUtod0NtWFctaXE2dW91blVNeUFPUGIzTThwNkJ6QzhMRGFVMDJycUNCbjhsb0JId21ZOTBuYTQ5RzJQaFl5TjBFZnNWQ2FQUENBelpEaVVMeEV2cnh4aVRyZndQR3E4ZjFBRTVWdFB6czQ0Yjk1Rk42dU1paWpkWHRQWElLa2ZXUkR5VzVJZjZ5c1RHTTROM0FHbnJMZTdZUDFOUnBaNEIzdDVwSGpjanI4T1RjQnY5bWpBeTJ1Rm1xalhrME53?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Banco Central corta pela metade previsão de crescimento do Brasil em 2027",
+     "fonte": "ISTOÉ Independente",
+     "data": "2026-12-17T14:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMVYzZkxlVWx4SU1UTGZnei05Y21wLUZELTZHTEFJSUlGNENpclRxcDJVckp1Z29Md3JBaWVIQWNSOWJCWWM0WGY1aGVXWmNsaDYyWDAyNjE4Vy1vLW9oTTZDd2htU1dlRHZBV0cxTkRWUFd1UVd0bHdFYTZSS3lGSFdqOA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
+     "fonte": "Agência Brasil",
+     "data": "2026-12-17T13:44+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDVXQnN1NzlJRzFraUJ4eXBReHEyUVdDZVBzUi0wc1FDb3Nuc0pNNm1zYTZmUDA4bGhLOGdpOHEyeVVsamVlYlJwaG8tSDhORlFlUk9JUjhKaG01VlVfcGF2YkJRZmVPUjZ2LU81Q2VWdEl2SHoyVExwUWdvUmZfSUkzaDMweHAzZzlDc256RWEzRmZuVXo4LUVicjlSUXhoNm1jT2NkMllUNjdOVE9yS1NpY21aNnRVblhR?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC derruba projeção de crescimento do PIB para 0,7%",
+     "fonte": "Amazonas1",
+     "data": "2026-12-17T13:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUNqc2tqVGtfOU1XZU00R0lvanVJT1lIdS0yemFjaXhqcEh1RGlvdndBTzBmTHhodlRKVkpnS1RqZXVsbUxiNjg5UEZCWWZkaW50clFUNGV4WUtVY2k2ZTllZHhSVGZzak5oV1kybmdwbzRwS2Zlb09adDJCVFBHVw?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Banco Central prevê economia mais fraca em 2027 e reduz expectativa de crescimento para 0,7%",
      "fonte": "MZ Notícia",
@@ -1212,6 +1254,13 @@
      "fonte": "Valor Econômico",
      "data": "2026-12-16T08:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUI0aUFYOU5OcnNSLUhEbUsxLTNWZGF2ZG5WRk1ua3R2TV9FVXVzWU54LWpzMTV0RmhqeXc5NlpfeFJhTE9Sc3ZkNElMeEVBNjVHaW9ZZS04d0tfWWp4Ukl0aExqTFVkclA5RXJRYk1kYjRiNFdLOXBhZUFfTktpUWxvRkVOZ0dXaTVva3FoNmhtTnpqS29ZTElMNU9kTkstXzZpb05YX29sV0nSAboBQVVfeXFMTkh1T19xcFVuX0xjWkFXOVZwOFlpX1lwOGgwdGFMeV8xQlB5b01qXy16ZVlIdFdPcTQ0SloxYlhvczJTdGRPSE55OFZ4TzBHR1NDSEoxR05GenM1SWZpV29XNHBvZ1NRMURKNmdGMlpZendDMTdjRUFNS1NUQVhsdTQ3V1RoWkROcnkwR0JUNlhyRDR0aDJqUzFXaV9Ja2QzN0JhaGZNb3FqNnEtVWtpTTV6RzBKZUZUSExn?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "Pressionada pela indústria, economia de SC recua 0,47% em outubro",
+     "fonte": "Economia SC",
+     "data": "2026-12-16T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSG1CZjFFMUR6ajZTS3dnY3A3d1laYm9TS0pVSW9IYTdfVExsTl9uZWtlMFYwYmgzOGlZal85U3lLUndaaTYyOGVBLVo4dVRWY3pqNkhoQ0U1anRQek9PU2dnRkNibTlQTVlOX1NWM1NBaW1uMFNDVFlDQTJQbHFjU3NySHYzRm1adlBjbmlHYjhjeGpfMlFrM1FPdHRFUQ?oc=5",
      "sinal": -1
     },
     {
@@ -1654,64 +1703,57 @@
      "data": "2026-12-11T14:36+00:00",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHVfY3FtNlJ3RXM0ZXRzRENfbndDTDR5LUFWeUc3ckd2VEZNOWs3Y0J1NnNMVWpTb1NvdV8wLTFYMHVzOVpIRU5SbnBZbTV3VGU1NWhnc0NGeVZhTUlSNWJxa2lTN0lWNTlsT1ZGSDVIeFpnalBMTnBld0RsR05YNFVRWGFRX2NZVHNiQWU2cy1rQQ?oc=5",
      "sinal": 1
-    },
-    {
-     "t": "Atividade econômica cresce 0,1% em outubro, informa BC",
-     "fonte": "Agência Brasil",
-     "data": "2026-12-11T14:03+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYWJCeTNPVXBGWlNRYV9FY0NnOFhxc0phTnctb0RtRlRMLS1CeUFNR3c1TlFIeFV2TWU3VDQydXp2TFp4T2l0SzdadWY4dGVKRGN5MTZEUmpKZ1A0YVNFekdyd3gyS1BvT0RWU2lvTGlLbC13NUlYd01OQllmYUIzTlZjRTNtR0xJeXE2XzJTM0lOelhGX2s5bGN6cmVwVEhlRmd3ME1YR2lxelhzbmc?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Atividade econômica do Brasil cresce 0,1% em outubro, diz BC",
-     "fonte": "Portal Piauí Hoje",
-     "data": "2026-12-11T14:03+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkRIZTJYSWhYdllhOHlNNURIbFdHeFQyWHpsSXI4Q29wTnFxU0pOcHZfZjNIeGF5ZUQxZThhcHF5VE5FM0t3QWdwdlZGQU1GTkFiRVhnN3ktMUxzOUlwWUlSblQ2RDJiamJhb1k0ZDNDUGpZMkczN0FicE9HbUN1OGJlaHdOZmVNNkhWQXU4bWpjeVRDOWVpUXZfRWt6cHRVMzlVUEpFNU0zNVZRUEHSAbMBQVVfeXFMTnNjcWZtMEJOaTlDOTNzekdYdWdBMDZfbkJQRDNaQldDeC1rUzVyVG9rUlJGVTBwOHVwU01qYUZVTDhPMVE0amFwU2VKOXVheVhPQnpoMmdvZjJ3T2pSaThBejdYTUswY3FzdDB3b3RhcXNOajFNanB1RkFpNDF5cmpoVzFTRjUyRnMzdVRtR0EwYnZmbEpkRWV0bUZ2bWJOSEh4ZHNHWm5ZeWhMZVZkT0RvME0?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Atividade econômica registra alta de 0,1% em outubro",
-     "fonte": "Amazonas1",
-     "data": "2026-12-11T13:58+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdlhmQWRXTzJNZHNYZk9PT3I2YmhVQ3pncFpMM3YySUFlRXNLNnJaZ0pxOEVHNTNYVXdITFluVHJXOUVjdkh6ckFfN3J5QVd0cXlOYks3N3FLTzVVRThrYkQ4aHRlTU8wS2F3eHpJVC1ac1V5WFdoV0Nac0VNTFN1WWRB?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "IBC-Br sobe 0,1% em outubro e fica abaixo do esperado",
-     "fonte": "BandNews",
-     "data": "2026-12-11T13:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak5zZ3o1ZWdnd2NCcFJjY1I3M2NLQkVwUDB1cGJGaW91NnNtSDRCb1lYRmY0TjZYeGR0SC14MWhDU2diaGZWS2ZlTjlSRnVialdYM3pPYUJPc2pyRkUwT0VvTE5nT2Znc19YMlNVeXBvLUM0dVZJVzluaTN3VnRxM3FMWEQyalRwTEMxLTdieUE?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "IBC-Br cresce 0,12% em outubro com apoio dos impostos",
-     "fonte": "n3news.com.br",
-     "data": "2026-12-11T13:25+00:00",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlRIbm5XdUZhOTBxcXZrRXdEQWhrRmczSGtRSm11cGswU2pqN1Z2cElhb1hIbk5vT0N3TERpVy1tX3B4NzdBM2FjWlVrX3FyT3Qxa3FQNDREeVlzTm5uOERrTkZuRklMUmJEN2x0UGhoa2JCUEpsbmZTRzRkUVZvMlpvSlQtZ3R5ZEtlbDhB?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Atividade econômica do Brasil sobe 0,1% em outubro após queda no mês anterior",
-     "fonte": "O Estado Online",
-     "data": "2026-12-11T13:15+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeU9NekFVQ1M1RzFRZGRHVHI1UzZ2WG5WaHJDdnczeW9XbWcteHVveXZuZGVjeG5kREV1T25uYmJoVjlTRFk0cDM4MnlNZng1OUV6RE1DY3dKeEhzT05IVTRZNTFGTHcwVFNyZldOVWhnSWlTYzRpQUpkMFRjOTE1Yy1OTTVOZ0NsamZSVWJBVmhWMDBRMmI5Sk1zUGV5V0dQWmJKUlQ1TVZIeHh1QjdaRXRYS3M?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Prévia do PIB, IBC-Br sobe 0,1% em outubro, abaixo do esperado, com indústria e agropecuária em queda",
-     "fonte": "Times Brasil | CNBC",
-     "data": "2026-12-11T13:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEFkR3M1TDZ3c21DMkVCcWZlTFhqLUdQazRhNWFCRGRWOWlzbmZoUUFRakRIX3RNdmVEc3o3OW9sUE5NN1dHUGJoUFBxMTE4TER5WU9pU01mZDRhTnJIOEVtVkk3eUNIWXNHNWxDbTdya0Rod3E5azNXS3pXaVIxREZkcWFpblNCeW5YVlRPaXdJVWhON2c?oc=5",
-     "sinal": -1
     }
    ]
   },
   "cambio": {
-   "indice": 0.04,
+   "indice": 0.026,
    "n": 80,
    "alta": 9,
-   "baixa": 6,
+   "baixa": 7,
    "itens": [
+    {
+     "t": "Dólar hoje: câmbio abre com queda de 0,78%, segundo o Banco Central",
+     "fonte": "Revista Fórum",
+     "data": "2026-12-17T14:54+00:00",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15R05zUW1BRjRDZ3h5RGdLRXgwVE8tc2gtWm12elA2bjdpYTlzQ19pYXJoUDFBXzJna1RHTVFxSC10eWlBQWl5NmxiRWNNMzBLRkZnd29JWGNkelU1SHJhaU9JMlhrZlhRM1F5MlAtTE9iX1lqSUcw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Renda em dólar: Veja como se beneficiar de cenário com juros altos nos EUA",
+     "fonte": "Money Times",
+     "data": "2026-12-17T14:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXZhTWRETTdCNDdWaGhzb244by1HeTM0Y3pzcEZxLTVPaHE2T2Zaa3dqbVJJeS15NUN6UDBFVXltYUpCMnJQN2JGdVg0ZURRN01HNktDLTgwSTZ3WElLV19RMHJMYkdoZ3B0NG9RSlk0T3ZTY09leWd3ZjBlOEx1WDY0aGV5Slp4LVBDLS1TX3NmZ3B2RTVrUTcxM0NEZHo4VnBXZml5WW1hMGV5RF93dkU0QXE?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar recua para R$ 5,72 nesta quinta após BC cortar projeção do PIB de 2027",
+     "fonte": "BPMoney",
+     "data": "2026-12-17T13:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWTFPTjlScjZFSU1OanVOZ3p1eUhXMi1aeUFtYVF6bHgtb2hVTV9MYmR4TlYteV9tem9QSzQ2eHo4S2toSDJfNDJ6aW0xdmNMRUljZTc2WG1HVVVPbHc2YmlRVm1ERlVKNEs5MGU5ZFFYRFRlSVpBTDhNTDNlYjA1dnFIUUFQeW0y?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "Cotação do dólar: moeda encerra último pregão perto de R$ 5,77",
+     "fonte": "boca.com.br",
+     "data": "2026-12-17T12:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVHZxYWRvdGNWRzk4YTBfckZmckxNa1F6eTJ6UzBScXlrWWp0M1ZoYTFNZkltb0VUczN1RkpvTFVXTG1BZjZKdGRmdGNxTFY3Sk4tRlFwVkZmQTF2WGRlM3MxUkpUVHU5dDhoNEcwRTJ3Q2dfYmZzU1pIbw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar abre em queda de 0,37% e é cotado a R$ 5,7415 nesta quinta-feira (17/12)",
+     "fonte": "Jovem Pan",
+     "data": "2026-12-17T12:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vMk9EVnR2NnlJWkp6M0RvU0p4cXpnemtvd3lsR3pTSWJKMmxGeVhBdHYzNktCNUE1NVJhLWFVeWRnQlBodWJhRFBRLVVXUF9sYXgwVzJfWkdtUkU1c0QtcF9IZmZVQQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "O dólar pode subir, cair ou ficar parado: rumo dos juros no Brasil e no mundo define o caminho da bolsa hoje",
+     "fonte": "Seu Dinheiro",
+     "data": "2026-12-17T11:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpyRHZwZC1XaUFUd1d5R05XbDZPLVE4bnNVNTN0bGFPT1R0ZEdsN29PNU1nSnQtV2l0M1lXQmFfRFQxZGVRN3g4ZnlSdzFoaTMwZkdqWXd1VWJnQzVoSDZMT2FHLXlmWVFCb19RLW1WLXpHemFCcFNFQVphTjdLcXIxOGZtYnpyajFzWEc5aWl6eE9wNFBnT2hfaXVXQjlGQjZRRg?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Dólar perto de R$ 6? Remessas de lucros perdem força, mas outros fatores ainda podem pressionar o câmbio no fim do ano",
      "fonte": "Seu Dinheiro",
@@ -1767,6 +1809,13 @@
      "data": "2026-12-16T22:30+00:00",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3d3MXo1OGoxeGVrS1BTeUV2Mjg2NFgtb1JMS0xPNUtfMzg4ZXVOeFNIc09ZNGpEN016cWFyUHNaMTJnN0RCNnVoT3ZuZjhLODJpY3V2NHZIUWhDR2wxTVNkbG1TWmhWMkRlTmt6U3RSQkM0WlhIYVVtTUxlSFhhTnRFS19WRzduUTlkMEVNREpqa1XSAZgBQVVfeXFMUE85S3hVa3I3dmtBVkRDbU5TcWxWNmdNSndrcmJnRkRaVkRCX19VVEFjSFBXb0FfSDgxY3hNOFhEVnBrZ29Fd1cxWDJMaFU1c2hscjBDeTRNQ0tZX21FNG9LV1R2M0ZRaXAwemNDSVRLQ28tdERCTzZrTzNmeXd2X2lQZGxreVM1cWlJamIwMElqb3JFR21mZmk?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Notícias - Economia - Dólar sobe levemente e fecha a R$ 5,77; Bolsa avança após quatro quedas",
+     "fonte": "PORTAL FARRAPO",
+     "data": "2026-12-16T22:15+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVjFNaU5WanhQU2E4V19VR1ZtM0R5MDJqYXZ0VzdTSmJyVWw0NzRtRTNwd3dUUzJpVk9mQjktYVRWbC1vOHRuc2phczd3RW5FR21YaUN6NDVMMTgtQWRsRU1HTm1kbEFpcVFQOTZ2YkZraDIyTW5uY2NKOWl1azc2V3pzb3dVVTc5N1A4TVljVmxZV1pQeXlVSTc1MFY4MktPQmpQdmV4TWUxRmdXQ255N1owSWZQajZwM3JTUENwVUZjcDROTDd6ZldTVQ?oc=5",
+     "sinal": 1
     },
     {
      "t": "Dólar fecha a R$ 5,77 e Ibovespa sobe 0,70% nesta quarta-feira",
@@ -2222,64 +2271,22 @@
      "data": "2026-12-15T20:09+00:00",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JRkk2dkR0Q2lxSlpXT0luY2dETEQ5RkFHeDB4Uml5Y0RfNHFMaUk5bVZLUGNzVWxZRHU0TDFzZHA5cWxiQTdNUWtWejI5UFpHVXJmdF9Ua3pKenNGWkhV?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Ouro fecha em alta, mas recuperação é limitada pela valorização do dólar",
-     "fonte": "Times Brasil | CNBC",
-     "data": "2026-12-15T19:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnYxOWRmdTRIS3Jnb0J4RWRDUktmUTBWelVpbkdQZ2M4VUFJRS1uVEZMR0xyMmxMVDJjNXBhWDNWMnI2WTlMU2RQODBUUmZlbk9LQzdrMUp4UHRfbG42ZFRYMG1LSmpsb0tmTzhWSXRhN1UxR3Rra3c4d0pnQlZTRk5oc0dqZHBQM0FTMXVQM2hsZ2hjZlBKNjRpSk9ubkN3dnNHUEt5ZDA4YnlsazVtd29mU0ZfSkFTUGc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ouro fecha em alta, mas tem recuperação limitada por dólar valorizado",
-     "fonte": "UOL Economia",
-     "data": "2026-12-15T18:56+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONDg0Ny1hd2pWVFd6ZHZlelpTZkpHYi1wSmo3X3VJMjZseHNraHVsMjd4am5YZzR4SlhQR215ZXBESVRmUzVSUGV5OGlidy14bl8wdXExYzFFSXFteHZvQjZ1X3FnY29saFR0ZHJiQUdQRnhyQ0ZBQjlFS01kWm8zT1lGZS0tTlVzMkdBb1k0aWNIYjRwcUNWTHdxTjQzZXhmcUtJVTVlR2x6R2dmMnpUTEViRFkyZW1PQTRWX05LcGxENjFpLWZFQTVsSmJXclI4RFhn?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Previsão do dólar e projeções USD/BRL para 2026, 2027, 2028–2030",
-     "fonte": "LiteFinance",
-     "data": "2026-12-15T17:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPXy1aZnJwcEFNckJqZmFKLXVoX3U0VmVGUmk4ZGdqREhaODJGN3RvcE55XzNfei1HY0lleWExZE5fSHlBdnlmOGRkaWxqNXh4bE5QVHVObElVVGNJcDUtM2JtV0h2YldscDNDRzVnNjNmRjk4MWk0VlNLdk1NTU1DTGlnV2JfOVV5THc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Project Dollar (DOLLAR) - R$ 0,00001879",
-     "fonte": "Bleap",
-     "data": "2026-12-15T16:27+00:00",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rNkI2UEFYZURhSTh3c1Y1SzlkcjZ1b0pMdW1XQkFrRDhqZTRLeHlDampzWmVnSWcwWjR1U2oySjRXSGh1SkYxdjRSLWVXVlpIbUx4bHltQ0xuY0FpMy1veWtoN1VzaG9hR0xLcWJPZkpFUmM?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Em dia de liquidez baixa, Petrobras pesa e faz Ibovespa cair; dólar fecha no zero a zero",
-     "fonte": "Estadão",
-     "data": "2026-12-15T15:57+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTXRRY2Fqc3hsdkRaSTRZQlZFQTRvbDJReTR3UnFLZ2FQVFQydi1TSTIwelIyN0oxTXFxNC1QVmNsbWd2RVdTWDBXUm1hRzNiYkNkVEFvY213YlpZTGJDcDJPVy0tMHVFeXBZOFJOR0tzUHctQUJLUEI3cFBfcDZIdUNqRDdycXFzZmV2N3VLZDhXZHRuOEM2UEM3SnNScEkzRGlINjZEbU42YXdBNkJXNzJLNzh2RkNUMVQ1dDNLa09MX2dWdnNpaUZXUVpUS0c0WnVYd0JzNDnSAd4BQVVfeXFMTVVwN09aRG1jdHhqSzZiLU9iMWxjNk00d3g2NzJ0bWxFalBwTTJ6S1RDZDJhbGFOaVo1dVlCZ2FQSUoxT1NmMWRVbnF3cTkteTAxVUFHZU5SZUpkem5LYWRDTlMxX09jalBSQl9XZ09ZUHVxSGpEczZGX2pvSThDXzEyYzFNSk1WV3ROakh1MUhtQllBbmZORkJPdUpTOWlZRkJLS1Q2OWpaeWVmejN2S196WktzbnlScW9CczFOZGlBMnE1bEc4VkFqaHNObmFlcENaa2U4bENtWnUyeVdB?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Bolsa brasileira fecha em queda, dólar sobe e euro ultrapassa R$ 6,20",
-     "fonte": "Rádio Grande FM",
-     "data": "2026-12-15T13:34+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbE8xMmM2SEZxSV9FTWl3VnNVcC1FcWxWSHpBUmc2TkdESWd0OVJoSHo3WjB1akViVXl4TGdENWlETW5wMUM3NmQzcUY2TGNlVVJyQmNUS0NCNzdsVXU0Z2xIS1ZLbWZPNmdpSVZ5N1Q5NEpNNWxqSUNmajBZVEd5aE41cmUtaVhlWVh6dWdXc09KUlRCQXRqVjFTMA?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Instituição eleva projeção para o dólar em 2027",
-     "fonte": "Agrolink",
-     "data": "2026-12-15T13:16+00:00",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR3RoWUVBTVNQd1NTRmNIRmFIVWcwUC05a1M3bjcwRm9kVTZ3eERldWRFWFNneFJhMGYySnNoVVJGSHVhZWdtTkdRUElTR2ppbFBGckV1cEE2UGtGeWM3dU10SUVmbEk1NlMwODJZUUZweENXYmxsc25OMHJOSU9meS15OXVGcHNOck9KRTE1T3NnYndxenhPZGxBUUg?oc=5",
-     "sinal": 0
     }
    ]
   },
   "fiscal": {
-   "indice": -0.41,
-   "n": 52,
-   "alta": 3,
-   "baixa": 31,
+   "indice": -0.384,
+   "n": 48,
+   "alta": 2,
+   "baixa": 29,
    "itens": [
+    {
+     "t": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
+     "fonte": "Folha de S.Paulo",
+     "data": "2026-12-17T15:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnBja2NqQ0tvdnlvcTA5TkpiWGNoV0RtQl9FdjZSa1RjU0JGMEdCSEhOZzBaWXAtQzRrbGFvZlFHOW9hZ1VkZHVTcGpKMXFPMENQT2lNOTh5X2pMSFRkZ3hsVG1oMHFYUHJuZmdZbUpwSzR1ZE9HWnRwbzlNSXVWblpUcjREamQ4Y2x4ckplbmNoVW5Lc2JORlNmUGpGWnNvWVVSMFhzVGZvVFlLaDUxdHM4VldBTmkxUGRYa180T0VaRGZB?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Uma proposta macroprudencial para a dívida pública",
      "fonte": "Correio Braziliense",
@@ -2608,50 +2615,36 @@
      "data": "2026-12-10T18:25+00:00",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbUdCMUduVElvNVV3bjdxLU1ObGdobGpKalRuX3FnSmF5MHZCaTVsRkFYN1MtU0ZqNThhRUVBZm1KSmhWRkNBcGx3d0JmcmpCMGNUZFFJejhQbXhMWXB4c1pZNWZ0UmxZYzBzLWdoZlRLVFFzYjVER0xrcVlaOFJoaG1wNjFZQUJvV2d4NlN4aU9iUHRwQ2pfa2k0ZVpJT0RZdkxyOTRhLWVYcV8xX243NlRBemtySVlHQWx3U3Zaam9WYVU?oc=5",
      "sinal": -1
-    },
-    {
-     "t": "Senado aprova PEC com limite ao crescimento de despesas e corte em emendas; texto vai à Câmara",
-     "fonte": "O GLOBO",
-     "data": "2026-12-10T15:40+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFVZWjhTOGZWMUV5ZUNJa0g2bVp2Vk9na05wOUdWSXFjLTZPWHFWOGFDdF9kS0dCN0JrT2tTWTJxVWUwN29FYXNkUjZVc3dfWGkwZkNqcDNvdHlpa3RvbzFTZUZJZE1rMWx4bkJrVVZuQ0Q1UmRkeml2anhUNXBhZGZjQ3hfOEt5V1B5WEZEb2dKd01mRkVKMGlYQTJIYnBCR2ZGd2NoaDB0UmNNcFVycmNjM0h5Z2Rhazl5TTFUa3VQVUFXME96YWln0gHYAUFVX3lxTE8zVk9MX3k3elUtaGZlTFhsX3JYb0ZIdnJxWHBDeFYtWUg1VGFMUWYtSnB2SWowTVAtZWhDR3FicVBJU1g2TzBsUEZCajdrYTlFMzMtLVNzTEFNUFVIQ2piVmtwUzFrcEh5bDZqX2JwYlVWb1J2Sk5sSHhhQ0VoVm1vNXF4ZnptOHVBNXZwcWNTdXpJRGlCdW5hQzJOOUs1ZzEwUGF5M0F4V2lEYUowRVdDM0tDWWVWMkgxLWVpYUxFWFRZSkg3THZPdkF3SjE4YU4wa3V3UG5WNw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Relator de PEC exclui “jabuti” que permitia manobra com recursos do petróleo",
-     "fonte": "InfoMoney",
-     "data": "2026-12-10T15:31+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZlRxemhvdGlONVJQN3c3bTVzM1NHODlnaVY1U2NoVWRwMWFsZFFQYXNXY3JfVG1KVUMxUVhMeEZlQ3VZdGVJYnkwcm42dW8wdG1wZXQ0b2xPXzloWV9GN0hxUFJObmFJb2UtZVFja2kyZXlOYlF1YzMzU1B2X0FtdWZDdDBuSW11azdMTVlNSkFjV0p5MHEtRjBqMU94cmxEeTZzQnZEZ3BGQWhZT1ZBeEJaWdIBuAFBVV95cUxNVlFubTMzV1ZfM2RuR0I4TE0wc0VPMmRtZXhWR1hibzFGYk5Tc1AwWlNQZU95QS1hVGg2VHphdGhzZVRQVi1aMjYwLU9xTEoyZ29hMnZ5TUs5RTg3QnJnWERNc0NhUG1DMzV5eHdyRC1GT0Zxb3NQOXR4WW93Y09JejA0a0FGOUVsQVFQaF8wRXFOOE85dlNpLVhHTFM2VF90S0JoUmJ2QU9yS1ktbmhYSnRTRUxzQlpp?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Senado retoma votação da PEC do ajuste fiscal após impasse sobre mudanças no texto",
-     "fonte": "Folha PE",
-     "data": "2026-12-10T14:57+00:00",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY1pWdndZejVpMmM2YlpNcDFEU0h5cVh3TXFCUnItZDZSLTFFYkh3dzlZUFJjelJUVHNOWEtTMlJDcUowazVxMmtuVjFiWkZwV2NlN01EOEVxUlEtbVpOZTBYc0dWWFVyUGw2dUtiam9NNzUtTXdrUnBURzZCaUQtZkMwZ1lVakpsbXRWLW9VVHJnSkRfam5Ha1NudUNmV2d3dDNTZGM1dk1lQ2xSVVRKbNIBsAFBVV95cUxQY1pWdndZejVpMmM2YlpNcDFEU0h5cVh3TXFCUnItZDZSLTFFYkh3dzlZUFJjelJUVHNOWEtTMlJDcUowazVxMmtuVjFiWkZwV2NlN01EOEVxUlEtbVpOZTBYc0dWWFVyUGw2dUtiam9NNzUtTXdrUnBURzZCaUQtZkMwZ1lVakpsbXRWLW9VVHJnSkRfam5Ha1NudUNmV2d3dDNTZGM1dk1lQ2xSVVRKbA?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Senado retoma votação da PEC do ajuste fiscal após impasse sobre mudanças no texto e destinação de recursos",
-     "fonte": "O GLOBO",
-     "data": "2026-12-10T14:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORUdnMGJnN0dnRkJBMHQ2NjMwNjNuWUxUTFBGOVp6T05sRGVISHQxNk1nYnoycXBrLXFZdnBDZEk5ZnlUUzlaTVFUZHFqeThEZGE5eDg2S3VtUGU2VEJKa0l1REcwdWxYeC1vVmhFZk9VZGZTUklGeDIyVFV6ZlpaSWtKR3d6Y1ZiZHF1aXJSYU8xM2VBQWhGLTYyVUk5WUkwVy1HUzhQZk9ERXRjclhqVmJPem85MkY2bFhEaUo4cEdJYU5NZHZQalVXdUFPQk5TMVZwTEVxcGEzRjZvdi1mT1VnaTI5dVRhaFU4UW1nVWlhcGhCeFotN0lR0gGIAkFVX3lxTFBjZjJMX1NPekFnRi04MnppMkVxeUJibWlrdy02SlVJYzZCbnQ4bUxXSy1ueWF2bUhtMXo2SGFOcTk5X2pQUUJBZmhHczFReVpxdExqRkUxNzlfcDR2dnpROUp4MkVScGhBUlBiYWdmb19YM3BhRnFRT0diaVZUY0tXWWtCRVVGZjdfdUFxbHRwVzVwTFpJNkVvbjYydk9HbTN1Y2ZIY0txMGZ0RWtwMnFnNjQtTEQtWnBleDN6LTc2YzBMUHVRbFREU0xRMFRGNXU0bmF6WmpuRWZGY3Z3MnEyRWZOQXR2aTZra3VKOWtOWVh5dGdJZGt4UG9TWnJGbnhIcXFBSC11Wg?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Governo pode economizar até R$ 2,9 trilhões em dez anos com revisão de gastos obrigatórios",
-     "fonte": "FecomercioSP",
-     "data": "2026-12-10T14:21+00:00",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaXdlYWdGWmpOajcwcWEtbWlhQmJmZUFXQm0tTGJQNF81bmt1TmJncTRCTkVEVHFQZVFod0RTZVcxdGpoX3pWWWs4WjVoejVQUDRHOTEtcmdZUVhhQ0FkTzFqSDhKTUxyWWduZGswSXU3MEVHSjhnRFlBZnRSc2gzTDFuRVVzbWxvcE5kUEZoWFFKczBWN0dwX1E3czRnellkc0ZldjNPTG41bkpoX1JlVURrWDJJNExyWlhFWGt3RGxjY3M3SWNBR3lmWFQ1UQ?oc=5",
-     "sinal": 1
     }
    ]
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 39,
+   "n": 36,
    "alta": 0,
    "baixa": 0,
    "itens": [
+    {
+     "t": "Inflação ganha força na América Latina e se distancia das metas dos bancos centrais",
+     "fonte": "Bloomberg Línea Brasil",
+     "data": "2026-12-17T13:47+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUUhtYTFjclMxTmxYREhoNEl5NUdmeG5qVENKTmVMQVl3d3BBX1FjNG40MGVZRldnQ3JlXzJpUmZpNEJsMUFST0x4QmNJU3pjODRWdDN3R29uOU5iZWpyR3I2bDdyQnBtY3VzQVc3RlQ4SHFfNnpsWmpDeUYteHVGd2N2ZVZvNXo4S3hJSFF2b05WejNwZ19ISWtvZkV5SUo4R25veW50Vm1xc2VsZkN3czZQMXhBZGVteHo0SHNXU2lNN3ZFZ2fSAdoBQVVfeXFMT3IxTXB0LVZUN19CMFVaVWwwQzRPQlRSQkZ2d3ptSHpza1NhWUtESWthUk1oTDFmdVBXSW9aQ0pUUXh2M2ctY1pFc1VnQ0ZYMk1jQjZESHh0LWR2dEt6aEJsNEFfSkRsZ0JvUmd3SlUtTEhUREZTd2p0OHlVREZ5RHJobXprRDZiaDg1Vk9XUE1QNllkLWRSQVlscWpLLUxZV19yYndkRjdCbGtmTllQb3hUeTlfdEphb0M3c0lsclpQRWdTZGpzWGc3RWZuSUNwX3YtSi1vdmRMVXc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "BC reduz pela metade projeção para o PIB de 2027 e prevê inflação acima da meta",
+     "fonte": "Bloomberg Línea Brasil",
+     "data": "2026-12-17T13:33+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRENpOWFtcGZ2dUI3VWpKMmtIVUQyaGU1U1RZdFBUTDlnckx4cTM5OHBKWU1QWFFoTWxrNlZJdEZqa054aWwtWnV2NzZ1cXdYTmt5VDlXNHROU0EtMjNnemRvS2dNV2RJVnhDRWlXNS1ERlNmaG1vQWNRdElRVlhuU3ZiOXNVYTZsenJ5MkVXLVp0LTYwNHlvb2s3NThFOFI2SHBqTjlHcGI5NHNBT2t4Z01KVVpTMUY3V2wxbm530gHSAUFVX3lxTFBCNlVVdm1GckpYTU83R1ZGRXJRZjVOdmNvbjF3WmNQWjZJcy0zNUhLR05uSkNRc2g3a3VlRHRUUlA4dHpFQjRTbV9QaVZGOGlEd01FdFdkVEF0YXdZN0YyNHU4Q3NpVW9PZ0hqVWZRUXRoek5ySkRLQkZtRUdMYWxOZ0xsMjZOWHllbGc2RGlpMmloclhFeUxMMXA4OFBDVERLMmJGU1hHTkZrQzA1SWVHTVVuVWFfRG1sU3plUXpVcFNJblVHUjdYOGR3X2hnanhHdw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "CPI: Inflação dos EUA tem leve deflação em novembro, mas shelter volta a pressionar",
+     "fonte": "Nord Investimentos",
+     "data": "2026-12-17T13:22+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YYVJUQnhmUVZTYzY0YVFSUHd3eWt3SDhhXzloUDM0ZDJNeXNTY1h3QTJpWFo0TElKS2E1UU9iajBfTEZBMDdBanFtbndaV2VReUxBZW1qdkJ6c1FtWUZ1ZdIBZkFVX3lxTE45NG5TUkNBUjMtZGc3cUZOQmVzWmxzMGIwS2t0TDBqQTVtLV9Pd0JEWThBMEpVWjJxVEFkOVBWN0M4d3c2MThIZ0xHQU5Gd05SUzlFU0hzSmVzWUNWczVQSjAxdlV0dw?oc=5",
+     "sinal": 0
+    },
     {
      "t": "PIB da Argentina cai no 3º trimestre e país volta a registrar recessão",
      "fonte": "Bloomberg Línea Brasil",
@@ -2881,48 +2874,6 @@
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-12-10T19:32+00:00",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb0E5T3dtMFhNbGJ6ejkycXdELTRuN0lWakNSNmZLbkFSdUYzUk1PakhXMFBnbW02UVdzb1M0eXU5cUE2dzlmRzRzdW55Vlk2WUY4QWEzOV9OeHc4RDBqNGpWdkZPOVFabUQ5RHdXNVk2dHA0a0lNSVBCRTI3Z0ZEejN6S21JWDZmOWRlTXJGbEllNDVWQmh2UzY3TjdLZGdEdHpwY3lBeW5Ubi1IMFp5bVJTNTQweEk3dHRTMTZvSE4xemVFTV80LTVnYWpjTHpackF0YUxpTjNINDdv0gHcAUFVX3lxTFBvQTlPd20wWE1sYnp6OTJxd0QtNG43SVZqQ1I2ZktuQVJ1RjNSTU9qSFcwUGdtbTZRV3NvUzR5dTlxQTZ3OWZHNHN1bnlWWTZZRjhBYTM5X054dzhEMGo0alZ2Rk85UVptRDlEd1c1WTZ0cDRrSU1JUEJFMjdnRkR6M3pLbUlYNmY5ZGVNckZsSWU0NVZCaHZTNjdON0tkZ0R0enBjeUF5blRuLUgwWnltUlM1NDB4STd0dFMxNm9ITjF6ZUVNXzQtNWdhamNMelpyQXRhTGlOM0g0N28?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Os diferenciais de taxas de juros continuarão a dominar o mercado monetário em 2026.",
-     "fonte": "Vietnam.vn",
-     "data": "2026-12-10T17:17+00:00",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWVxMkl4YXVtdkxKWlkwQWM3R3NWQWpYTXZxY1NkclFldGl3S0JHbGZ1X0VwLVI0TTBGSk9jUVhsSFpveUkzOS1MenRsMnJxUjlCVEpPZmFyaGFIY2ZPdmJMZC05M0lXMDcxZGRhSHYtazRXMWNGeTh1anNMZTVsZV96bkt3XzNjTXROVEl2dmNGS1gyVnZkd2Q1Mmlpdw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Brasil capta US$ 674 mi na venda de seus primeiros ‘panda bonds’",
-     "fonte": "Bloomberg Línea Brasil",
-     "data": "2026-12-10T16:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenhPeHNTM2dmNmxpX21GWG5tdEJTVFZRclRyNng1QjlEOGQzb2hjQkFBaWRKaEtIZHFFSVl6MnRjZUlHQktWRnU2b1ZsV0xldWZkdjlFdWxnSE55Y2xjQl9uYzczX0tJQlVDMkpXZ00tUEp5c1JRelVTRWQ1RVZtdXdrLUY0c1E1azBPMUJjbmtjV1dIazNncmRnWHNxZy1vLVc1ODJR0gG6AUFVX3lxTFBMTVIyQ0IwelQ0X29QZmJBSXhOZFNqX2V3bUFNaS1DZjRDWllyODlZazdsbTJYZ2lvMXl3eFNSUy1Qd1ZLcjNDQ3Nwa0JJb2RQbi1Wai1NNW1nNFNpQnVxMkxQV0JrVXVHUnFQSkZhYlZ6R2lmbU4xV01rcnh5OUlTZmhDcHZQZkVDWmhPUzVkbU5hbkFPV3EyUzQ1OFZEOFo1aE4tUTJfNkdwakJXcTZ4a3RMNV8wVlFmUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Brasil capta US$ 674 milhões na venda de seus primeiros ‘panda bonds’",
-     "fonte": "Bloomberg Línea Brasil",
-     "data": "2026-12-10T16:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNenhPeHNTM2dmNmxpX21GWG5tdEJTVFZRclRyNng1QjlEOGQzb2hjQkFBaWRKaEtIZHFFSVl6MnRjZUlHQktWRnU2b1ZsV0xldWZkdjlFdWxnSE55Y2xjQl9uYzczX0tJQlVDMkpXZ00tUEp5c1JRelVTRWQ1RVZtdXdrLUY0c1E1azBPMUJjbmtjV1dIazNncmRnWHNxZy1vLVc1ODJR0gG6AUFVX3lxTFBMTVIyQ0IwelQ0X29QZmJBSXhOZFNqX2V3bUFNaS1DZjRDWllyODlZazdsbTJYZ2lvMXl3eFNSUy1Qd1ZLcjNDQ3Nwa0JJb2RQbi1Wai1NNW1nNFNpQnVxMkxQV0JrVXVHUnFQSkZhYlZ6R2lmbU4xV01rcnh5OUlTZmhDcHZQZkVDWmhPUzVkbU5hbkFPV3EyUzQ1OFZEOFo1aE4tUTJfNkdwakJXcTZ4a3RMNV8wVlFmUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Senado aprova plano fiscal de Lula, mas reduz cortes de gastos previstos para 2027",
-     "fonte": "Bloomberg Línea Brasil",
-     "data": "2026-12-10T15:16+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS2w4ODR3TXVXd3BucWMtRTkyeTUtVzF5VlZrNFhoajJyZjBwb3lzOG5fWkZrTWROZWZnOHhpQThnLXRabTM1T1FmRjFManoxTmlmTDZpR2czT2I1SWxYV2M2MllHNkhFRFBmbFM2QVNEZHFKaEdUSFlXaTU3M3NFYmFzd0NqbXpERnpJLTdmZFpaeS1tRnVaUGY0X3BZODc3aENFV0NfS2pFSzBCQkt6VUdMRVh4d2dzWDBHVjNXVVd4RGVXeEhLc0pFenFYeXBFTUNSX9IB1AFBVV95cUxOS2w4ODR3TXVXd3BucWMtRTkyeTUtVzF5VlZrNFhoajJyZjBwb3lzOG5fWkZrTWROZWZnOHhpQThnLXRabTM1T1FmRjFManoxTmlmTDZpR2czT2I1SWxYV2M2MllHNkhFRFBmbFM2QVNEZHFKaEdUSFlXaTU3M3NFYmFzd0NqbXpERnpJLTdmZFpaeS1tRnVaUGY0X3BZODc3aENFV0NfS2pFSzBCQkt6VUdMRVh4d2dzWDBHVjNXVVd4RGVXeEhLc0pFenFYeXBFTUNSXw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Petróleo ultrapassa os US$ 90 com expectativa de maior oferta e dólar forte",
-     "fonte": "Bloomberg Línea Brasil",
-     "data": "2026-12-10T15:06+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQXgwT2JWRnhxZFhpdTVYVTdYYzJ4NXM3YVVzcE1oM0dkbmQzaXlUSzRtV3Zjc0FyRFR1SlZSTFJGYV9OcmlnaVpDTmtFZVBkbnRLT01iaDA3d3F4bURNM0VZbmNpZmM2cTRmU3ZDR3dDLWZQbG5sS1p1SmxRUmhmMlZSSXI2ZnlyWFJnNXVNWjNYTXNZbDBaZDBrUEV5elM3R0daa0VuQ0Y4YjNkOEF3Q3Rma3FaQk90dWfSAc4BQVVfeXFMTlREcUV6YzZpRi1CRlJYRHNzZVUtZGF0QXRzaFoxcDZtRlYzb25SRDRjREc2NWZEN3JYZHRZcHVLcnUydUR1eUR3blVvRk5XSXAyelVpMXBaWV93dlFzM2ZtY2tMR25raG81OUhBNElGSHdaT09hc3JrZVRFNnh6QTVoUkxCeWdrS09TcVBUVXViSWtmZ0dYNzNZaF9GejRzdFdkTVVfeVpvVEk3VE1janNvbWdXUmp3cWFzZXNZZW1HQzFZU0RUdUNKdWhzVHc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Brasileira do iFood entra no conselho do BID ao lado de Nobel de Economia",
-     "fonte": "www.bra1.com.br",
-     "data": "2026-12-10T14:56+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPakduRlFzWFpwc2c4VnU4dWpRRmlLV0Y5V05QVGFzWkZxSThjc014R2JKN0paYS12LXljZ3FKM1FKMXd6QzA3REhrM1QxUm1QMENPd2NZc2lkRnM2MGtLYVgzYTVhMHM4Y0NaTE44QzE5am9Xc0VWbWszdHpQTjltM3VmcG16X05QRnkxeGFuUE9mdUI3ajdqNVZEVHMxYV9uWHBzRm9FSHVRUG1OOW5nejM5aDh6X2c?oc=5",
      "sinal": 0
     }
    ]
