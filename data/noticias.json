@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-20T00:53+00:00",
+ "atualizado": "2026-12-20T06:13+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.303,
+   "indice": 0.291,
    "n": 80,
-   "alta": 23,
+   "alta": 22,
    "baixa": 0,
    "itens": [
     {
@@ -55,6 +55,13 @@
      "fonte": "Estadão",
      "data": "2026-12-19T12:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcHFPZkNaR3M1bnBhNnRFdXRnYWNndDI2S215NkQ1RHhwdHl1SHgyaVB0aDlZLVo4cTlOT2hJZ08ybGI1N2FQdUpsZGw5VXU2RWVkUWY0THBVNXh0MWV5WUF3NGxwZmM4UW1ENWV0T1Z0M3c0UGxtczN2RmRETHdCWjhlR1cweWE0bW1fa0I1NmhLS29vRFMwUV9lR1owTTRFUWpveHVuN0sxQzV0c3J3YWt2QTByMjE3aERFTTMyYXRNNTZXd1dfb1NCZ1V2ZHNvNWxJXzc5NzhYMVNUX3A0RzREbzFjdHRTWTQwTFFFc9IB9AFBVV95cUxQVkRNelVtVmdKUGtqYjRlNEQwOEhGUXVUMjN1b05fa0ZlR0tiNHlNaW5WMEFxSnQ0WDU1cDduazdwNk1YWVFmWTdkX3JRdXY4OGRjWnlVY3AyRmljU0NYeW1PeC1aWXV6UnBQSHdsaVUyTXpzS2NqT2lmaDhJQ0U5Ti1UM2xpRUxhTV9KRmlHOVhwU1hhVWRSUzctZWxvREN5eGJCdUJmQ2s3SkxLYjQ0TmM1STF2TUdhbGVkbFgzVG1rSDEtTjhvNXI4M29XajRMNEZaVnliQzItVm5od0VzQzdCQ1FDSVNkNTdrTUFFV0pNVHVZ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Inflação pode ceder até 2027, mas preços elevados e riscos persistem - Notícias e Estatísticas",
+     "fonte": "IndexBox",
+     "data": "2026-12-19T11:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2d0cEw4aGo1TDN6M0JzdjBCOFJpMVhyNUF1SjdBYmRTQ2xINElSaU90alZfa2dFZlViTlo1MnM1QnR5VG9GM2dPSnpHaUlfQS0xZmZNWUJwbDVMVElwSFJ3YzQxQ2t0WVM3ZFhpQ1U0aGtaS0JjS3ZGc3cwSDRJMDc2TkdvN0J4OFJjR2VPWGhkZVBOTlJjM01HbEd5bFU?oc=5",
      "sinal": 0
     },
     {
@@ -520,6 +527,13 @@
      "sinal": 0
     },
     {
+     "t": "BC: chance de estouro do teto da meta de inflação no 2º TRI/2028 é de 26% e de 67% em 2027",
+     "fonte": "TNOnline",
+     "data": "2026-12-17T11:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV1dlUklwQWRmd241VXJ0Qmlmb3VHQTQydWpfeTlXbmMxcWFGZnVrZk5FY1M1QUJLLUljbHdnN2E1Y09vSGhScThYc2ZpZnhTUzlaQ25NTU13T24tcGd5Vy1uNmNHUHlRTjRuQzN2Y2NfckEwSkV0cnRKNDJwOU44V3ZETDVBSHh6YmNsaTRjVFVqdHVTZzNYMnhxR3llVVlua2h3eVlRQ2FUX2lkcHlqZnNwRnI0YXNBekNoZVUwR3JJNktVUHBqbHIzVDd2Vll1Wm9QLUhB0gHgAUFVX3lxTE9PQzhETjZpcERUYzRUSnpuNW9UZzFHYUJSbm9HUEFVTXdmODZQam90VlhlV21vRlU5MC01M056blpPVzJpM2ZfRWVVRlZGc3JLeGNTZzViNEdGMDNMX1lJS0s1MVUxVzNMckNwT0FWdmJ0UlY3dWoxd3laTkdzOTRfZWtpZG4zNkdhMU5XQlRIWkVYZktsbGFfaUxGZkZ3cmY2TmpBV1R4cno5TWFLRFk2SVJ5VTNmdnE3TGhBc0hJbjk3VjNjVlNHUUdwX0M0TmJwSkZRVW1uVFg5YXYxN2FD?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "IPCA tem chance de 67% de estourar meta de inflação também em 2027, diz BC",
      "fonte": "Valor Econômico",
      "data": "2026-12-17T11:23+00:00",
@@ -552,20 +566,6 @@
      "fonte": "Estadão",
      "data": "2026-12-16T20:55+00:00",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdHNjWTNIWk54SzdNLVpqX2NfN3V2TzI2Sjc1RkRCMDA2aWZmazNSZkFpQWVfNWQ1RjMxSlREOVB2Y3psU2JranFSN1RRU2ZaaHBzSFpvZ0NPZUwyNF9BSkFFMVZyaWVrQ1Z1M3VhTDd3SHlTLUh5LUtNY1p2YzNGa0tlOVJZYW9xQ1BrM1BEeUNpTXJuMVJ3eXBrMFJWemxDbjFPaW5mLXVybTROT3fSAbMBQVVfeXFMUEl4Z2hweThMTVRVb0xJejdSbU9WZnVWLVB4ckt0blpWWldDYlpzWE10bVI1b2c3c042REpIcUV4M0JMb0JKVnZ5Y2o4bnNINE5tT3A4bWowdGtjSkk0R2EwSTcwSUEzeG5KM0JWclprbG5rMVdEbTF4N21RMzVMcHpyWFRSX1ZlaWFEQUlkdHdHd0c4WWEtdlFCWlloam1BQlN1X2QyTl9aTndPakJlNVlvTms?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Natal: cesta da ceia sobe 7,7% em 2026 e supera o IPCA",
-     "fonte": "Monitor Mercantil",
-     "data": "2026-12-16T19:48+00:00",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcERUUnF3ak5iTXA3Qmx0TDFRMzlSaThDYl9jTDVERXNZX2I5bGVuSG9ua0tDU2o2ajlrLXdjcUM5NzZWZXFIclR4anBFTmd5bTF6UkV0Wnl3VmhtVkNYMXd2YVlkbmFpWGpOR1FfTlM0SWxTQXRUX1pZdDRsNXEzNTlxa3c1N0VCRmlyZQ?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Ouro recua 2,66% com dólar forte e expectativa de juros maiores nos EUA",
-     "fonte": "Times Brasil | CNBC",
-     "data": "2026-12-16T19:12+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREtDb09hLVVTRlB5UVVCbEtvMGpQendMeWw4bjlaeTk2dm51THI3NUVqSk9ZR3ZOM19NZm1FWHM2N19jcGMyeTZDbi1NZnh4RXpxN0FlX0NzdjdWZXZfWWJwZW1ObnJpMGJYWVZiN25JdWFKdmh0SEFrUmlJd1FMN2wzeENNRmRvLVEyeU83eEV5cjlzeW1YZmtlZXRSSkpmUEZBaGVYZjFzbFZxdU9yMzIxSUNnUjg?oc=5",
      "sinal": 0
     }
    ]
@@ -1139,11 +1139,18 @@
    ]
   },
   "pib": {
-   "indice": -0.258,
+   "indice": -0.281,
    "n": 80,
    "alta": 12,
-   "baixa": 26,
+   "baixa": 27,
    "itens": [
+    {
+     "t": "Atividade económica do Brasil com queda de 4,11% em 2015",
+     "fonte": "RTP",
+     "data": "2026-12-19T22:47+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVUdJYnBUT01Zenk4M0NDZGZZQnhOWmZrbmpUTldieEVQSmllVlJ2eE1ndDZqU1VkbHVpZy15SkhwRUR0X29Ka2RmNnQwbl81dzN2N3U1NWt0N0F4RlFUc1NEQlN2b2c5STNUUnNiRVc0bV91UHdlcFNrQlJKYkMzVVJVdWNjY0pIM0xra0xwTFZ2bGhyNDV3R25kcVBtVlFGVVE?oc=5",
+     "sinal": -1
+    },
     {
      "t": "ECONOMIA 2027: Brasil pode enfrentar ano de crescimento fraco, inflação persistente, juros elevados e pressão sobre empresas e empregos",
      "fonte": "Portal Flagrante",
@@ -1696,21 +1703,14 @@
      "data": "2026-12-15T14:42+00:00",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUVQVUgwODV4RTdLVTB2aGZacXNSSkRnWW54elV3Rmo1aGExZ1RLUk5fQjg1YmdiNW9fZlQ2ZlVERHBWaC03aWRIYldmLVNobTdGemNadXU3QnVJemlxVVpDdjEtTFprMjFUbWVVZndlelhmMDA4cHRTTGFQMjV0bWdESzlhRE0zVlFUQTRTWEdlSE1leHZOckljT1o0NXVJNUNXZkFaTWt1bGtud0U1Wl84S3gzYUpTamFobHhLYjQ?oc=5",
      "sinal": 1
-    },
-    {
-     "t": "Selic elevada coloca consumo e crédito no radar do agro",
-     "fonte": "Feed&Food",
-     "data": "2026-12-15T13:25+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNV9ZelRQLUNiendxZ1htTzRCMldmY2pLUFREbGxMcm9FYi1rNlg3SVNLeFE3RjFEQlRaZ3FNRi1jYUQxZ0FPZW1TRUFEaEppQmRGQ1BLN2xtcDVjZl9NNFRzdDBTaHpYbFllQndta3RnSTVLdEMtQTFaY2RUOWtqdXJpU1lfQUJlMHBPX0hxaWVKNDR1UWNuYVVCVVNUaEhtUzVB?oc=5",
-     "sinal": 0
     }
    ]
   },
   "cambio": {
-   "indice": -0.4,
+   "indice": -0.416,
    "n": 80,
-   "alta": 2,
-   "baixa": 32,
+   "alta": 1,
+   "baixa": 33,
    "itens": [
     {
      "t": "Cotação do dólar: moeda fechou a R$ 5,6592 na sexta-feira, com queda de 0,31%",
@@ -1909,6 +1909,20 @@
      "sinal": 0
     },
     {
+     "t": "Dólar encerra semana a R$ 5,66, com realização de lucros e incertezas fiscais; Bolsa fecha estável",
+     "fonte": "Folha de S.Paulo",
+     "data": "2026-12-18T12:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkd6bFA5eWc3eWJpaUhVNmlMOC1acmk4WlUtWllxaU5NZXJYNlZ3TDNMcFgxQWpTTHh2MGRuN0tOcHltQVFOVDU2NnpkMndYT3FaQ182TTZheTd5c2lPc2N1WUpaRjN3eUdXT3NVY3NuM0NUajZoNm1BWG5aNUVaVjJqczNTMU5RMFpORmVOcjFzazBlSFV3Wkpwb0MzcDI0S1cxMnNXOU5fVnJKMXA0SjQ4Tm1mQQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Ibovespa fecha estável com sessão de baixa liquidez e fiscal no radar; dólar cai na semana",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-18T12:42+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "Dólar à vista opera perto da estabilidade em linha com dinâmica externa",
      "fonte": "Valor Econômico",
      "data": "2026-12-18T12:31+00:00",
@@ -1948,6 +1962,13 @@
      "fonte": "Vero Notícias",
      "data": "2026-12-18T09:11+00:00",
      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYnd2LUJ1RlZzVC1fNV9hb3dKai1laTdMSnNMNEFmTGMtZHlGcUt0Yl85cjZkNGFMMFAwMmtFdlZBQU1xckk3YnZ2LTdPS2tKSVBSMGgwaGY2b0pCVG56QkZzMXhLTzR4aXNEVzR3M2s2OWJ1el94X083Y19CSDV5d0EwZmhmV3VuMWtWUTluSXJGMnlxV3hKM2xsZWFOTkE4UXJaZEdxNkhSb2tINFhGU0FuaWhhLUFwZFdESHlyZ1hMLTk4aXRaS25xaEFjRy1HbWxrQnpweTFyNGpNTG5kQ2R2dnh6WC1tWHF4QmJ3TVdVdw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar fecha a R$ 5,6592 na sexta-feira com queda de 0,31% - BNT",
+     "fonte": "BNT - Boca no Trombone",
+     "data": "2026-12-18T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYlpJaGR1R0lHZWpzaDR6SjJpSHRoNEdqZHdDNlNSRl9ZRmJfRTBrb3BSR2xzcnZhZDBWb0I1UnlaZXhhWUNYakwxQ1lWNmtxeUZFNU9nMFBPY1RQY2N3V2dtX0JMNGtTVU5Xekg5Q1NubjlheDZ4azRtOGlTRklrQmtoNA?oc=5",
      "sinal": 0
     },
     {
@@ -2249,27 +2270,6 @@
      "fonte": "Misto Brasil",
      "data": "2026-12-17T02:56+00:00",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0ZuUHNYUjVkUXdoaFVIcHBBMTZhdGw0ZkNHdHJaazFMVlpCYmprMjE0bmtxdzZ6MFFOb1UxbnJFTnlOZjVId21lTE1OQzV6U0NTdXZLZ1FlUW41TFVDTlBvbGxINTBISVZTQU9yQ0FhbE8tWEVfZ3pYUUJmblhka3pYNEtoTzFBdDF2LVlrQXdNUlZLN3hsVVRB0gGiAUFVX3lxTE5DZktvTnY1ZEZtQm1WdTEzb0JkNVRCZjlMblpMeTU0QnRWZW5vUU9MN1d0OFc4bHRJdFRSd2NNT1A5Q09fSXh5SFQ2SDhlRFlzQWRNNUJyN3ZlYk93cTlRTWkxV1AwMTlKWXJjbTlEbmZqR3JsZ0lVdHVYOW5McDl1eFpNWjJaUVJudWR0VDZQU0dXMW5vcmV4dWExV3hIb0d0Zw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ibovespa fecha no menor patamar desde janeiro com tombo da Vale. Dólar sobe a R$ 5,77",
-     "fonte": "Estadão",
-     "data": "2026-12-17T02:34+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV3NJbmJPTDFmaVdkWUFuUUI3ZDZiemFoUk1uWHgxcnEtRlNvS3BxQlQ4djJwcjRTajlLUEJ3VW1lYXlSVVRITmp0QVQ5VU5RaFd0N0V4U0ZKMEpvbGE3OE85bTFjTG5sdS1wblZfZUF1ZEVjTmdSb3Z0aHRhaVRmS1hJREI4WVp1ckQwSS1HNnFXcGkweXFoOVZDbHhvaThUMF9oVDN2TURORmMtZGdXeU8xeW9UOGEzeFpMMk52WWphRFU2N2V5LU0wOUVfdUJzamY2M1F1RzFESVhla2RqVW56OA?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Ibovespa sobe 0,70% com exterior; dólar fecha o dia em R$ 5,77",
-     "fonte": "Revista Investidor Institucional",
-     "data": "2026-12-17T02:32+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRURVRUFDQkx0eU1Ca0M3elJqeUxlcV96ZC05VDlfS2psYk8taVNGV0YwNnlwUW03d2V3VkF5M1I0ckIyME9EOWI2dlBJOU9PV3A0WUZFcVlWbmxKOTZHdkZlZ1BhMnlnNHdnWXBuTnhNcl9oeVFoTUNoMVc5OVlPWUVOQlU5VWQ4ZEZPaVlWdlR2eDZwa2NNZHBQZUpwbnJVY0FnZjNiX1p4TDgtYzhNVnViY1JLdWJSd2owYVhuNUkyaEdR?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ibovespa sobe 0,70%, aos 163.610 pontos, e interrompe quatro quedas seguidas",
-     "fonte": "A Crítica de Campo Grande",
-     "data": "2026-12-17T02:15+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSlJrMGg5Wjc0bXA2VTZJcXVObzZPb2RpbWV3aTdWd2NfUS1yYk9IUHZfWjNzWGt0NHNaSXZYdVhReFZqTFpfdlY2cmNXbktnV09zTVpuLXJEX29MQ0ZqOEJWcGwycGUtRFBnak1wZWk2TTRINU9oY0Rwa3hWTUhWUnlGSl92U2JON1FpX2I0QmVIT1VRVFVXY0Q3cFVSclhoVGJsNDlfT0d5ZlgweXUzVllhbHo?oc=5",
      "sinal": 0
     }
    ]
@@ -2578,7 +2578,7 @@
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 34,
+   "n": 35,
    "alta": 0,
    "baixa": 0,
    "itens": [
@@ -2741,6 +2741,13 @@
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-12-15T13:34+00:00",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmxadVo0V0swZTB6MFVnaVB5RkpaQlBzUzFGdG1FSWZ4VnBka0hVMjVlM1JudUF4YTZQUUJSVGVKbFlzX2lWUUVtRDlGSVJNc2RKU09sVzgta2Q1aDVVVHd2SkNvWU9CYVZxNjZta2FWeWhuN1ktRnprVjluWTRNUzV3aDdVUWt2ZGRNYTlPbmpqYVFGTC1nOWtCZGQwV0ZVczNIMzNYOGNTclQtT0J4WE5OakFnMWl4MHZLUjNfdmFad1XSAdcBQVVfeXFMTW1ySW1HUzRyV2tZUnJmYWRtVHNpWjdKVFMzZWp1UTN5MW91eXdVcE5udFI2ZVMzVDdoTk9XUzBtUGF5ajF2RXZhUUxIRjU5bWRVZjY0ZWdDdWFYZUMzVFQxbHlmVzg0QWsyWmpTRkZIaUFSOUJ3djk2bFdRZVBWVXJCR2NSOGhHVjRIMW5FQTBVTThpS2xUczBFX3dqaU4wdFN2bnpjdVJIbzJWeDN0MDY4TjRENTlqcWVhdHRWbWZfQks4bFlZRjJ0TEQxaFpWTUpuNjdLTDQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Brasil, México e Canadá anunciam parceria para conter influência de Trump nas Américas",
+     "fonte": "G1",
+     "data": "2026-12-15T13:33+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVJvQTFYU0lsTHAyZnFCNVZzSHA0T2xSSi11bEhha0E4T1AxTS1rOU92Tm9VM0ZQc29wVjJaMzFNSkExZ0l4QTJUSkYyNHpoTGRNSHZPb0daUVBuTk5OWkFkRTI0RGVOVDVYbVM0Q1laTU5Vb1Q5UGprNVFoNTBNZUZrRVVLVERX0gGXAUFVX3lxTE5Lc3h5Yi1Ha0ljZF9Rd0lZRUNBTlc5OE9SdmdRa3VadWdaWXVDaUtkdkRPd2lZWm9Ca2g2djdSVkVTQk04OUJMdHJZeE9NUUVfTXRzX3g0eVhnX3pjeTZVRkRjb0YtUnd6a3RZdGotYklqTExsLVlUVEI0eWwyNW90NWE1WGFsek4wc094dnp3OFpKMlZBSkU?oc=5",
      "sinal": 0
     },
     {
