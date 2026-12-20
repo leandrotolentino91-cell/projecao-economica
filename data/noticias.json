@@ -1,19 +1,40 @@
 {
- "atualizado": "2026-12-20T18:18+00:00",
+ "atualizado": "2026-12-20T22:19+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.286,
+   "indice": 0.281,
    "n": 80,
-   "alta": 23,
+   "alta": 22,
    "baixa": 0,
    "itens": [
+    {
+     "t": "Agenda da semana: IPCA-15 no Brasil e inflação dos EUA guiam período encurtado pelo Natal",
+     "fonte": "BPMoney",
+     "data": "2026-12-20T20:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGNMbm5HekR5TmhxWUdqQ2dmeThya3RGdVI4TlBDc3BBaWVYNHNuOXdPREFXdGJXc1ExRTJrSmVPVmJZRm5zTGh6OXVkdGYxaURZWmFkQTY0Zkd0SldQZnhkNE9BSjdHdzRqbmViU1VDeC1CRXJSNF94QTVZdUo4WW1rQzJsRDEyS1Fv?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "INSS: reajuste para aposentados acima do mínimo pode chegar a 5%",
+     "fonte": "DOL",
+     "data": "2026-12-20T18:53+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1BtQno1blY0cnd6dDdzS3Fka2t2SHJTX3dDakhaZ3QwUVFwcllQTmV4cE9tWFVJVDgyQ2I5Q0V1WGVybWpRTmhjeWUyTi1NbTFLeHZrSzJFaEtCdEIycVBaOFhHOWpFVkFJX3RSNFdVeW5waXVOR0VtRXVfNWJsUVY3T2UyVDVsQ0lXd2JoczFybFdqY3dzVU9RMVgzZWRkTkRHZTlQNNIBrwFBVV95cUxPenEwUTF2TnRZSTJtNlRvNjd5ZldQRVJTRTBhV090eWlQbVBnT0pha2tza1JkUGdGWEc4Q0RWOGdjc1lrbmx3YUFhWkQ5RU55UzVILW1CLWNnZno3UWFkWDF2MG9BWHJDMmZxU0hEeW81cmRNSFFUMERlM2MzUjU1TXZYQjFjZHR0NWl1SDhjYXhuM1d1NERfTm94X3E3WV9ERHFVWHNLeFU4T0wxU2Fj?oc=5",
+     "sinal": 1
+    },
     {
      "t": "Serviços médicos sobem 7,6% e planos mantêm saúde acima da inflação enquanto remédios aliviam",
      "fonte": "O Cafezinho",
      "data": "2026-12-20T17:25+00:00",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzcxNGJWRzhlNnB1bmk5Y1dXMEFFN1A5eVlvcjRJUFFQeVR0VWI4bHotZER4M1kzekFYZmVXSjZiWTduVWJGWHpVSXlHbnVWUjNOYlBoOVhKTXhCU3NWVHJZbS1pcHhVTmlJNjFBcnpncUR5UUdSN0RNeEQ0LVdCQTlQWWluVmhjeWRHaGFFLXVHS0JmOWptUkNCLTNHS0UtbURYcG1nQU92Rm1DSEhQcEtmS3lYOF96cGxkTFpLaFhJSmFvUldlRU1B0gHPAUFVX3lxTE81YzQ5aEJmeG53b0g4QkpCcVB6c0hidVJnV0pyVWdPaVhTN0lOR3htNzduUXRBSHFxR0Ezc2E2dEpzWXE2ZWtOX3V6MHFNQ2xkX3hmRVpEVzNxWXkxS21KcnVxYTkxMXVSb1Vvc09JR2lTTTJOUnFXX3RNWUR0dHJ0X25qaEhOSVpKRy1uZzBIQlBkam5YemVOeVJaek5fUllkSXBxdTIwSEs5UmlScWRFYWlONng4UWNLS0ZmVnMwV1RhVHZLLWxmNVR4cHNJVQ?oc=5",
      "sinal": 1
+    },
+    {
+     "t": "IPCA-15 e inflação nos EUA são destaques; veja a agenda da semana",
+     "fonte": "Investidor10",
+     "data": "2026-12-20T17:19+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlFjNThUMi1kS0pRMkNTQkFOS3d1TlBDTGlZckIyMmJ4LUZZMWhldktnbHM4cWpwT0Y5dE9BblBDR1hlYWpUTVp4QVY0ZHlCYWF2MHlYN0FkdmIxc1daNmFpLUY3M0IxM3h4cHN5R1F3ak9yeTFVV2NsOEtZZnNXZFc2VmEzVjd4aUgydHV1NHU2bTlHcFlpZGlUdllNalJzMWl1TEhxaTJjcExhTkHSAbMBQVVfeXFMTmZpVk1Ga0FtSEhnMVRxQjRMeWlCVktBWWhWaXFLYXpxWmgtRk1fdWhta1QzLUlXRDBxMWNVV0U5N0h0OU9vcVo4Nk45WUdvdENhUXhrNUJjb1VCNjJDVGZYR1VfZ005NXJ6WWNFRndfLXhUUFV4Q3d4enV6RnJPLW1BVFd1QndtaU1YM3VQcjhhMG5obHQxNUdZdHI2U25admVtZ3pucXFydVp6TjZzUkZjZW8?oc=5",
+     "sinal": 0
     },
     {
      "t": "IPCA-15 e PCE movem semana curta de Natal",
@@ -545,27 +566,6 @@
      "fonte": "www.plantaobrasil.net",
      "data": "2026-12-17T12:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3Y3Wjg5c1ZjWk9xTnRKLW13UU1ERC1KR0M1aF9RbnZFTVhwY0JRX2FiNERselpKZGZUSFc4b1RJSmY5bmFtb2s4N0VEdVBnSTVORHgyMnVGV3ZEVGxxME12S3BjYTFzcFZ1Z1BMTnVvd0I3bF81VnVnR3dGdFV5eTY2WXhudDJhbWt0S19xUVhxbmNhTDZGSUJvR2JQN2xSc2RkdnNmNENaU2ZHUFhFOWU1R1dqNFlvNFJvOG5NdXByM3M?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "IPCA deve acelerar nos próximos meses e bater em 6,05% anuais em fevereiro, diz BC",
-     "fonte": "InfoMoney",
-     "data": "2026-12-17T11:56+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ01zOFpUY21uX3lfOVE1Yk55Uy1KOTYzcmdoYWVUaEppa1ljNzRxMURLZUxhWEItNEkwZDZCZDlhNVo1RndOMXlmQ1dCZlg0Zi1UQkdiTUJZZzIxVENXTnVYRlJCQ2VEb3JNNm1vZTNtcFNybWxvTm9LODlvZGdWQkl0Rk9VQU9HNmg1dG9GREhIZUZRaHcwdnhUUlMyNEpvcmRoUklUdGtCRWQyVG1fX0dqcVRneFIwaUHSAb8BQVVfeXFMT3hzelVIdEl3aUEwTXFvcU1ZU1RTSWpQR1RnelVIcXlxNVk4Wmp6ZWJ6MjJ5eEJsZHhtRlZjVUFtODBMUFQxQTJLcnJaT2lua3FaaTZFRzM0czJ4d01hSTlzSG9OSng1U3V4NXhYSENraW9BWlc1OFdoajZDTUpoNENnMGRER05Sa1dyUjFhRDFENFdWWkc1UlBGdlpmRUlIX0NhR2Y2RHdVYVBDQ19UOEI1U2ZOb0poX2Q2dEVNTkE?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "BC corta PIB de 2027 à metade e sobe IPCA a 5,1%",
-     "fonte": "ativovirtual.com.br",
-     "data": "2026-12-17T11:52+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPXzhwZ3RkTDVuUkpPRHl5RDd5TnFseDFaVUprLXNyQktpd01OWnpPLTJpZU5PZVNqUUxpb0puaDd2VjVNRG9McFZ1X1pNODZ4UkJtTVF6MUJ4RjN4azJnN1NXdE5wM2Z3NnJmWDJMUmJkUmJxZ3hIN2ViYnZxNDZtQ2pKUDBpSnQzNlBfMUdXWkU1QzdVQml0LQ?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "BC corta pela metade projeção do PIB de 2027, para 0,7%, e eleva previsão de inflação a 5,1%",
-     "fonte": "Exame",
-     "data": "2026-12-17T11:51+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU9Zdm5wWWhyMmtJVXpGdzIybnoxdU9RWGhjclhNbG51VTBZVGRpZGVzRnIwUXFVcE1iaXh2eExCdk4td0RyOFo0eEoxSFNjOW5Ic2xlR1d5TE1Vck4wNzdFd0xXbHFmUE1pRkZPZEFTbGdWcFB4ZnlVX0pDYnRhb0lBV2RtdXQ4TVBHbXYwVGJvLXIxRmlrbi04MDVFZzY1LWJDMjBHOGwyVk9rUjhmVHRPeTE?oc=5",
      "sinal": 0
     }
    ]
@@ -1707,11 +1707,18 @@
    ]
   },
   "cambio": {
-   "indice": -0.393,
+   "indice": -0.369,
    "n": 80,
    "alta": 1,
-   "baixa": 33,
+   "baixa": 31,
    "itens": [
+    {
+     "t": "Dólar fecha a semana em queda e Bolsa permanece estável",
+     "fonte": "Notícia Toda Hora",
+     "data": "2026-12-20T14:43+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGRKZ2ZZdVY3X1A5eWNOenhydlU0VVZ0bzJndUNwZ2c3Zk1GQWtVNmxhR1JwOFJMZjdDd2R1WHBJb05ySUNPMXVELVVDeHNJbUY1WGt0N280VC1xVlI5V2QtMmdiZFBpVVZ4a0I3SDlpMldmV3dXbTBSWHdibDE2LS1PbHc3RG5sNFhaa0dIUjY?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Cotação do dólar: moeda fechou a R$ 5,6592 na sexta-feira, com queda de 0,31%",
      "fonte": "boca.com.br",
@@ -1746,6 +1753,13 @@
      "data": "2026-12-19T02:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWFlPNjNjSU16aTFHYi1ZMGFEWVo1cmZ5YXV2dUgxci1VZTZSQkt5M1hmSkp3em9fR0s4bDlqSzFJMzJxQzRGLU5CcDk4ckxqd0VxcWVMTGtsUG1UY1hYZ3kwRHc0dUlucFhXa1dmU3lRRnFuN1l5UXhkdFNPVXd1bjQ3RXJDakY5a3Jjek81cVdUQQ?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Dólar cai a R$ 5,659 e acumula baixa de 1,58% na semana; Ibovespa sobe 0,02%",
+     "fonte": "A Crítica de Campo Grande",
+     "data": "2026-12-19T02:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1pDSUh3dFNoZC00N3dGWVQxbUtuVnhNd2hlRnFPUGZ4OGRjQmhzQTF5c1Itc19uYmxMLXhodGlObElIUlcydmJ4dHFGMklpcWdDU1pFYl9pVllKV2poWVVORHd6bzM3eTVIZmJzUXRoQUQxRVBQTTBpX09RaWVib0k2T3I5Z1pZOXMzR2tOSEdJc2ppTmxSOEpxY1pMV1RsaHpsQQ?oc=5",
+     "sinal": -1
     },
     {
      "t": "Dólar recua a R$ 5,66 e termina a semana com desvalorização de 1,57%",
@@ -1902,6 +1916,13 @@
      "sinal": 0
     },
     {
+     "t": "USDC para BRL (USDC/BRL) hoje | taxa em tempo real e calculadora de 1 USDC para BRL",
+     "fonte": "Binance",
+     "data": "2026-12-18T18:28+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QTGRldElaamItVW9fVklTekVqQUFhYmZaOWZ6WWVsaEJYVkpwbk5MTkFxSmlyQzRFWThiVXRxcmlyb0ctSXRRTDNUbVEtdWhDM2cyQk1JM2E?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Dólar hoje opera perto da estabilidade frente ao real - BNT",
      "fonte": "BNT - Boca no Trombone",
      "data": "2026-12-18T18:23+00:00",
@@ -2039,6 +2060,20 @@
      "fonte": "OKX",
      "data": "2026-12-18T00:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSUs0ZzBUT2xxdTJqNXBuLU5yU1BpZGJ2eVF3cV92c1NQcUZQMVBqX01fcjNfYU1Ta2tyOURmbF9ZS1dVSy1LZlRSRWw3aWlkT09JbEgtTWF1UHM?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "USD para MELI | Converter Dólar americano para MercadoLibre, Inc.",
+     "fonte": "OKX",
+     "data": "2026-12-18T00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZQTN2Zm84R3lESmdTWHc3LXhsaVVDSUpfRGdHMUpnYjhHNzRzeC1WVDliX2pqSUJudlBnWEVsMms2a0lFeF9jQ2g4X0dlaEtxeS1DTnpYaW0?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "CXMT/USD: Converter ChangXin Memory Technologies (CXMT) para Dólar americano (USD)",
+     "fonte": "OKX",
+     "data": "2026-12-18T00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16bEptNU5HcXlvQjFFYUpRMmdwS3BRVEdrS2tycGdQMTVqMUFBVVJLcWJLbXZUSG12b3pwVGtSUG42VnhfOUFNdWJMNE5VaVA2TWYyMm1ZR0o?oc=5",
      "sinal": 0
     },
     {
@@ -2236,50 +2271,29 @@
      "data": "2026-12-17T12:33+00:00",
      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2x5bWxnVkhCOFEwUHo1NlFENno2VW5HQWJnMVgya1RzMmxLNzFmMjRZTFZqSzhoTWsxTmJxZ2FDT09MS3Axc1RCWTQ3eHdkamZ3TmZ6RHhwOFFsS1Y5Z0VWZGtTaGhMREZDT1d2MXNNeXJpNjBHakdiYmxPV2hIMGhjWElUVGEwTmFOWHE4UWlCVFlfYU1ScW1R?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Cotação do dólar: moeda encerra último pregão perto de R$ 5,77",
-     "fonte": "boca.com.br",
-     "data": "2026-12-17T12:32+00:00",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yVHZxYWRvdGNWRzk4YTBfckZmckxNa1F6eTJ6UzBScXlrWWp0M1ZoYTFNZkltb0VUczN1RkpvTFVXTG1BZjZKdGRmdGNxTFY3Sk4tRlFwVkZmQTF2WGRlM3MxUkpUVHU5dDhoNEcwRTJ3Q2dfYmZzU1pIbw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar recua ante o real acompanhando exterior Por Reuters - Investing.com Brasil",
-     "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-     "data": "2026-12-17T12:19+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX25NVTJXXzVVc1Q5R1ZFc1ptZkVlR0N6Rk5VS2xKNnFNeVdiR1cyNUNLNHVpQ2JEcWE5ckVIT3BNVEVFSWREZmgtMTBDSi0yNWNIMkR3ZjdPNV9lbjh4MDRPNTlRM21tY3BJUHlhTkU3N00ySU9PZ0RyVGdlTGhGcklDeENoRVVKMFZRaDVOU0M5OWZaZjJLc1Bn?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Dólar abre em queda de 0,37% e é cotado a R$ 5,7415 nesta quinta-feira (17/12)",
-     "fonte": "Jovem Pan",
-     "data": "2026-12-17T12:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vMk9EVnR2NnlJWkp6M0RvU0p4cXpnemtvd3lsR3pTSWJKMmxGeVhBdHYzNktCNUE1NVJhLWFVeWRnQlBodWJhRFBRLVVXUF9sYXgwVzJfWkdtUkU1c0QtcF9IZmZVQQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
-     "fonte": "G1",
-     "data": "2026-12-17T12:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50LVYwVFNteE9ZN3c3T3ltMFJoZnd5QTlpTWZzVi1GSlBLdTZVWUhQM2FUVEZXVnB0Z1U4WTVla21hSDd3WldzUEFSWlJ2UmY5b1E1YUhYMnB1Y0JQYXh6OVFBWm5SWk5mX3RDOTVpQXRlaVRfdUFIdNIBhwFBVV95cUxNUjNvSnp0djJOZE5XTkRUR1BoZG9OZ2NweWxJNXoybXBQbFlIcTdRaTl2UWNoQXpHOU41elJUQmtYa215aGFvc0ZIRGt2LVRwYkFVS29aY044bGs4c3Q2eGUwOTNPNmJ2aUhtYnBDdnBkanFCakhfVmllRVBSNkxMc2NVX2NBV2M?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Tempo real: Ibovespa pega carona com NY e sobe aos 165mil pontos; dólar cai e fecha a R$ 5,67",
-     "fonte": "Money Times",
-     "data": "2026-12-17T11:50+00:00",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MEd3d1RYYkE0aU9mVXZiOXMzQ2lOTUliT251NGN4elVreHVaOXd0aXphNURGLVItdEhxLWxXU0V2VGdLN280cmFNNVRBbUFNZXZXRHAxSkdMLUk3aFNYWmRHY3UyLUJUZGo3cw?oc=5",
-     "sinal": -1
     }
    ]
   },
   "fiscal": {
-   "indice": -0.103,
-   "n": 44,
+   "indice": -0.148,
+   "n": 47,
    "alta": 6,
-   "baixa": 13,
+   "baixa": 14,
    "itens": [
+    {
+     "t": "Ajuste fiscal: quando a teoria econômica vira dogma",
+     "fonte": "Nexo Jornal",
+     "data": "2026-12-20T21:20+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2VYSWRTMjAwbDRxUTBrWkJtMV9HbWdhYUgtWHZRRmhsN1ZMTFJlR3N4Ql9jeUNWb3FYLWFlc1NRTXRHU1ZzdDZXdFVtVWFNRDZFQW9uLVZoc0lrcEVTRTJHbUpJM3ZCOTdFdTFKSHR1VFlydEkxSnJ2b25obHE2SmZWNlhOamhXMENMOVZWOU5ZN0ZMT3B0RjVVdmFCbHByMG8zZ2Zn?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "Haddad não descarta disputar a Presidência em 2030",
+     "fonte": "TV Sim Brasil",
+     "data": "2026-12-20T13:18+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbE5oT0RTMjJtZDRTODVQanp4VmkwLTRPdjhGckhOaFBVRk5jM1U3VWZUZ2k3SklEaUZTb2ZlbDFfd1lyb3ZxOVJfbHpmYmNyWjREd2lkZDYtSW1udi1CQ19FU09fMGgycGNNTHVucUUwZTNuZHVBNHVGVDJ6bW9BcU5CaDg3SGtKM2xOYjN0WUY4MG5GOXY2M09VMm1BQVR5Wk9nZklhWVo3M3FwS0k0WkhkUExNNVg2SlpBUzgtMDNlUHc?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Fernando Haddad recebeu a Folha na semana passada em sua casa, em São Paulo, para uma entrevista. Ao refletir sobre que PT Lula deixará para o futuro —um partido de esquerda ou uma legenda que passou a defender bandeiras da direita—, ele disse",
      "fonte": "Instagram",
@@ -2456,6 +2470,13 @@
      "sinal": 0
     },
     {
+     "t": "Comissão conclui Orçamento de 2027, que será votado hoje pelo Congresso",
+     "fonte": "Fala Piauí",
+     "data": "2026-12-17T20:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc19qNG5qc1FjQkxmOTlPY0pJZEJvTzNnVk9ibThPbTRySEJPQWpHR1VHLWd0VzNJdTVzYkZHaTEtUHNBOF84bEp3emJFU0h0SGFwb0JDMzduSERGWS1HbU1DeF9lOVpBSlczdWZlOXZPeGFtYVhTYlFLSVRNeU5BaTJuYlhFSlJuQ2xFT1NJSUxNVnJsZHpFQ0FfY1BFbXhzLTZJeG9SOEQxakliWUpN?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Tudo sobre Luiz Inácio Lula da Silva",
      "fonte": "CNN Brasil",
      "data": "2026-12-17T17:41+00:00",
@@ -2592,10 +2613,24 @@
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 37,
+   "n": 39,
    "alta": 0,
    "baixa": 0,
    "itens": [
+    {
+     "t": "ALICE FERRAZ | O ano que vem, o primeiro do quarto mandato do presidente Luiz Inácio Lula da Silva (PT), será ruim na visão de David Beker. O executivo diz ainda que o Brasil vai continuar aproveitando pouco o crescimento da inteligência artificial, mas p",
+     "fonte": "Instagram",
+     "data": "2026-12-20T19:11+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sOEpFWmhaT0VaRmJIdEJ4aHNkZ2swU050alMxVWxHc1JPay00bnZaX28xd3hKZ0VkRmIzWUtBc0VfdTI3M0Q1ZTBJTWRVczdYWGc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Pimco inclui títulos do Brasil entre suas principais apostas para 2027",
+     "fonte": "Terra Brasil Notícias",
+     "data": "2026-12-20T18:48+00:00",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcU5kMmNvYzFuWi05SlFVS2xLOXhkTzNJQmZZM0szdGVIdVhWbzB0UjRLY3dMV21GdDNwX29ocUREUUVBd3JCNnJCYUJfczRva2QwakJrc0hrUU5wZUNoOXVuQWlteVpWLV9RbmhfX2FsOVlBNnptTDhiU1l2MWxoQTg3WDRDb2dfU3duNUxTWmdfRjdxc3BlTUNkeV9EczJWcmdDQmhHNk1XY2FFdlFSVA?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
      "fonte": "InfoMoney",
