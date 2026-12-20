@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T22:04+00:00",
+ "atualizado": "2026-12-20T00:53+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
@@ -1139,10 +1139,10 @@
    ]
   },
   "pib": {
-   "indice": -0.261,
+   "indice": -0.258,
    "n": 80,
    "alta": 12,
-   "baixa": 25,
+   "baixa": 26,
    "itens": [
     {
      "t": "ECONOMIA 2027: Brasil pode enfrentar ano de crescimento fraco, inflação persistente, juros elevados e pressão sobre empresas e empregos",
@@ -1325,6 +1325,13 @@
      "data": "2026-12-17T15:23+00:00",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbExnYTFXODhXbGVtenJHZ3RjLWR6YXBVTnVZWGFta3ExZHZhcTY0S1N6UkxsUDRvTnlpWWRWcjk0akdrVkdhTldMaVp1VzVSbldqVnZ4V3dRRlpsQjRQMnMtM0NJUmZPTnJncDFJZzZJZ0dOSDc5Zm83Qkx0UnNZYXBRb0hYTm9TREF3aXVHZDB0M1lvRWRqNXBjMkFGZm9VWTBVQ1d3?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Economia brasileira cresce 1,2% no segundo trimestre de 2022",
+     "fonte": "RTP",
+     "data": "2026-12-17T14:54+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWU5STVV1TlJXZUJTTUFtZkxaV2lEaGlkUGxYV2pYRDNhNFNiRW9GcFo1SHo1bXY2M2Z2U1pNaDBTbi0zWnRjc2lDWE1KWXJiSG52X19ITTduMi0yS0dyQV93NW1KeUROR0VBc2hTdG5mUlpRUWZPVVFWOGpvNHpTM0duNkpDV2dvQUh5MUxNQjF2NzBYaUM5eFRsMXltWGtfVC0xZUkyOFA?oc=5",
+     "sinal": 1
     },
     {
      "t": "Banco Central reduz projeção de crescimento do PIB brasileiro para o ano de 2027",
@@ -1544,6 +1551,13 @@
      "sinal": 0
     },
     {
+     "t": "Recessão no Brasil? O que dizem indicadores do 4º tri",
+     "fonte": "Administradores",
+     "data": "2026-12-15T20:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXlhV3RlS2ZUOVZubW83QjFGUzQzZ1VzQVZVUFRZOWk5MUhoU3dPOE9ZUnQyU003THlSRGpZZnM3RkpWdjJzanhqcEpfTzRDSlJKaE9SLXhDeTI2bHY5bWxtcUpWVi10Mk9vRGpEbHRGSEUwdmF2ZnBUU3FvQkltQWRYNlhWSkQyeHhERlB1bEcxeUs2Y2FBWHJvRQ?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
      "fonte": "Folha Vitória",
      "data": "2026-12-15T19:58+00:00",
@@ -1689,20 +1703,6 @@
      "data": "2026-12-15T13:25+00:00",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNV9ZelRQLUNiendxZ1htTzRCMldmY2pLUFREbGxMcm9FYi1rNlg3SVNLeFE3RjFEQlRaZ3FNRi1jYUQxZ0FPZW1TRUFEaEppQmRGQ1BLN2xtcDVjZl9NNFRzdDBTaHpYbFllQndta3RnSTVLdEMtQTFaY2RUOWtqdXJpU1lfQUJlMHBPX0hxaWVKNDR1UWNuYVVCVVNUaEhtUzVB?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Economia em Destaque: Banco Central reduz projeção de PIB e reforça cautela",
-     "fonte": "XP",
-     "data": "2026-12-15T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb0Z0U2x1OVRXSXQxTUVYNFhEWGpERGtJVFJZbjVhakxEcnVuVmY1QklOemhhMmJuYV82bDE2OXVlWms0NHpaWUJMTDIySkI1UXQxQjdyaXlpanB6WnBDYU1oTjlQd0ZVLXNqQldkT3dJc1R5OXdrY0hmSk5tZEVzd1c5dW94TXdzcHcwSEF1QUdSRTRFYWVZM2FSWF9SREJ2eS1ZeDRoNjlQc3ZlT1hHYkctcw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "PIB do Ceará cresce 1,80% acima do ritmo nacional",
-     "fonte": "Revista Fórum",
-     "data": "2026-12-15T03:22+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2w1VlZFWHdwTEZvNWZBOUwxblg1VUpseGRLbTFsQWpwQm51dkFuUWFsNXdMZ2FXTDNkWjRIVzJKMU40VGNsUXdWXzdlZmxIMXoweHkyYjRiSFZrd1ptY0xGYzBQTWJPQndnNGFzZTdfVmxNZnNfWU5Dc0NwZllqSXgySU8wbnJsYVNEWUpWU2hwLXF1Z29aeV9R?oc=5",
-     "sinal": 1
     }
    ]
   },
@@ -2275,10 +2275,10 @@
    ]
   },
   "fiscal": {
-   "indice": -0.117,
-   "n": 43,
+   "indice": -0.113,
+   "n": 42,
    "alta": 6,
-   "baixa": 14,
+   "baixa": 13,
    "itens": [
     {
      "t": "Corta de quem tem menos, gasta com quem tem mais: Mais privilégios ao Congresso em meio à discussão de cortes de gastos.",
@@ -2573,19 +2573,12 @@
      "data": "2026-12-14T12:14+00:00",
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaEFOV0k1M0o0eTBCVDdiOUJiVzJJQmNYTXRLdGVyaFBUbW01WVpmSlpEcUphSHB6Q2J2RGNTOW1jcUhRbkNiNFVCWlpKSFh2TFZnVzFrTzN2LTIwZHdBZEN1eDdWRHoxaldRTm41WTJCVDkybXVXaGI1TGZBRUtJNHRxdnZWelpxajdEVzk2RmdSS2U3NlJNcGVwUkpESG9JcGg5bmdndi14SHNLV3RvWlRfYUZ4ZlJHVmV0d3VWYVdoSlZwZkRpMlJzbTVsQ0tE?oc=5",
      "sinal": -1
-    },
-    {
-     "t": "Pacote fiscal pode restringir novos concursos e reajustes para servidores",
-     "fonte": "Na Hora Online",
-     "data": "2026-12-13T00:35+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDhIeW9ocE9hMDNxcXBLNnBraU56Y0JBcXRDdm1lcURrRjUtU0x5SjU4R0l1SXFrN0xyLUpXTm41YldnRTNEMkV4MTdOV0x2aTRKek9FeG9TRzVCMlZ3bmREUjFVVllxZm9KaGprdkl5cllWYTJ2d0FBRXFPejBsVnZMalgybEYxUkp6ZXdySVI5dXJiTGhza0pkczUybDJkeDk0N2UwV2NvbFVQQ1pLN2hyNVN1THZVOHFXUEo4VVFKQWNNbVRtbdIBzgFBVV95cUxNNUQzNjd4UVAwbDRIWEUxRlZHUlJKUmkyV0s0bXhvVGZiZlNTdGVZb2lpeU4tOUlFLUZ5VHRqMjlTaGVJVi1scEIxdE9pd1JZdm9uZVV3YUdlVUoxam9XUlcwZzMxeFF0QWxfTFJldGpXU3lGZ1pYcG5XOUU4cm9NWFdrWE9BQ0h2ZGZpdDlDeGJoR2RtaGpKcE1hMG1PMDktQkdZRlk4MzkzLU8zSFdBS2U1aS1mOHJ0blJLVjhnbHpmcmpaNTZmU2F4N3lxZw?oc=5",
-     "sinal": -1
     }
    ]
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 33,
+   "n": 34,
    "alta": 0,
    "baixa": 0,
    "itens": [
@@ -2608,6 +2601,13 @@
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-12-18T20:25+00:00",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTGpFY2ZHZkx5Ukd6Vkx3LWlDaTFyM2FNMDVDejBJa3lBb0JmU0RfWVlQa0FvdUZIVGNNS2lzZXY3VFktZlFZdzdjZnpGUzkzMXJmY2dRcE1IdVMtMXRDeDYteXpxWkJMVmFEV2RGY3BLNXhtRWRzMFYxbzJFUnAwbUN3WHRxSG1CeWY3M1RDek5XWGlTVzJHQmhRVVoxT0ZTcUZKYi1NMnU2N0FaQnZzV1IzM2dhd1ItcjlRWmVjS011N2hLWm41LUF0bw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Trousseau bate recorde na hotelaria e produzirá enxovais fora do Brasil para atender os EUA",
+     "fonte": "Portal Business",
+     "data": "2026-12-18T20:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTV9SZnYtTHhNWEwyM2xOR1h1QmZoamZuXzd1UlRXWkZPVURVenBsWWltbDMtam9TbTUwZEhNYmg4VUNBYlFYS0xYd21kVFY1elFaRU5QWVBpbGk1cHlwaWtDZHl4UEd3cDRqSDQzMWRoYWtTbW1JRzJHMERYSmVfRnhWMGE0X0prMnZ0RkdjQWl3MmtoZUdtMzZ6Rm9TYlRkX1NNcnkzak1MRjMySFAteTBaUUNhVWh4Q01IdFlvNlhZNWJHMld3ZG5iT3g2NHM?oc=5",
      "sinal": 0
     },
     {
