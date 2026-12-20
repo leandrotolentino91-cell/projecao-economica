@@ -1,13 +1,34 @@
 {
- "atualizado": "2026-12-20T13:14+00:00",
+ "atualizado": "2026-12-20T18:18+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.274,
+   "indice": 0.286,
    "n": 80,
-   "alta": 22,
+   "alta": 23,
    "baixa": 0,
    "itens": [
+    {
+     "t": "Serviços médicos sobem 7,6% e planos mantêm saúde acima da inflação enquanto remédios aliviam",
+     "fonte": "O Cafezinho",
+     "data": "2026-12-20T17:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzcxNGJWRzhlNnB1bmk5Y1dXMEFFN1A5eVlvcjRJUFFQeVR0VWI4bHotZER4M1kzekFYZmVXSjZiWTduVWJGWHpVSXlHbnVWUjNOYlBoOVhKTXhCU3NWVHJZbS1pcHhVTmlJNjFBcnpncUR5UUdSN0RNeEQ0LVdCQTlQWWluVmhjeWRHaGFFLXVHS0JmOWptUkNCLTNHS0UtbURYcG1nQU92Rm1DSEhQcEtmS3lYOF96cGxkTFpLaFhJSmFvUldlRU1B0gHPAUFVX3lxTE81YzQ5aEJmeG53b0g4QkpCcVB6c0hidVJnV0pyVWdPaVhTN0lOR3htNzduUXRBSHFxR0Ezc2E2dEpzWXE2ZWtOX3V6MHFNQ2xkX3hmRVpEVzNxWXkxS21KcnVxYTkxMXVSb1Vvc09JR2lTTTJOUnFXX3RNWUR0dHJ0X25qaEhOSVpKRy1uZzBIQlBkam5YemVOeVJaek5fUllkSXBxdTIwSEs5UmlScWRFYWlONng4UWNLS0ZmVnMwV1RhVHZLLWxmNVR4cHNJVQ?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "IPCA-15 e PCE movem semana curta de Natal",
+     "fonte": "ativovirtual.com.br",
+     "data": "2026-12-20T14:47+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdmVUQjNxRURFcG83NTdqTXhqcS0zM3ZXYS1faXBxQkUxSGtLcldlUWNkcy0wcEJUZXpIUnpmQzF0aUVMeEw2VmtXellST1ZaaGFQSkZvX1BYY1ZCaE1RbkNmZllGc2RzazZUM2VVMEpSU0J5d2ROZzA0NV9iM191aTFEVWZYaW5zSXlLU0t6T3VkQQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados",
+     "fonte": "Money Times",
+     "data": "2026-12-20T14:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN25KSFZnMWlSVkUwd0pPMWRLQ3dQMUFuQ25mN0x2V2dlb2JzX1hsb3ZUb01JSnJ2YmlSYUs2cUZBSU5xMVE1QlRkZklkdUxzMF9jTEt2bjc2ZTNUcUc1eEpJZHQzaGRBbHBDWnRWc0JLQ0xqaXN6NmgteTRhUlNmNU9pQU5BMF9TNkFSaDFELWl5elNCODFlLVFCa0ZrWHFlT2ptQk4zVW1pMEE0WEdyTTBnTkpRNXFUejdyd0pUQWhnSUk?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque",
      "fonte": "Valor Econômico",
@@ -545,27 +566,6 @@
      "fonte": "Exame",
      "data": "2026-12-17T11:51+00:00",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSU9Zdm5wWWhyMmtJVXpGdzIybnoxdU9RWGhjclhNbG51VTBZVGRpZGVzRnIwUXFVcE1iaXh2eExCdk4td0RyOFo0eEoxSFNjOW5Ic2xlR1d5TE1Vck4wNzdFd0xXbHFmUE1pRkZPZEFTbGdWcFB4ZnlVX0pDYnRhb0lBV2RtdXQ4TVBHbXYwVGJvLXIxRmlrbi04MDVFZzY1LWJDMjBHOGwyVk9rUjhmVHRPeTE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Inflação acumulada em 12 meses deve superar 6% em fevereiro, diz BC",
-     "fonte": "Valor Econômico",
-     "data": "2026-12-17T11:49+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZC16SE1xNWxPRnRkaUJoNEtYVHV0c1JfUGZvTVhHYzU2cDlmV2k1UlUtNHpWdk9SVHdSazhDeGN1ZXduMG5xeTdITU1WT2R3SWlwRTM0OVp5U25rd0F3Z3Z4dFVtSHRUNld0TWlETzlFbWtQTGZjNDFYTURmSldIcHpXRkFVdUlsb0MyR3Q0Ql9sWkJvdzV2NmNxdGZiQkFVZTdndkxWRXVtR3pKMVJKaEFzLVI2WGk2OTJtRWJEcTdwTDJLWnJLdXdR0gHYAUFVX3lxTE11b09lRW9UYU9XdVA1UENEdElUalRWY2tZLXVpUTFyRkJTWHNfekdTaUNGd3hoR1dYRTFkbm5iaFpVdUxhaUxoam9wUnQxaGN5UHl2Qk0wc0JON1VleG8yUXFuUDI5bl90WU5NMzJadGp5cnJCT3JKY3V0MHZtUDNEYlliSFFnX3VMN1RhY0QzWDQxM2JHOTlIbUV0TEhSbmp0UkFKTndmZzU1NlMwNFZWb2RIOHB0OFRFLVZjaFI4MUdiM0dvOHl2aDd4UXBzSzRGUERhR3Ruaw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Inflação deve ‘se afastar ainda mais’ da meta nos próximos meses, aponta Banco Central",
-     "fonte": "Brasil 247",
-     "data": "2026-12-17T11:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYUZnOGNwME0xbHZSTGdkcVBTaW5oOUhBUTh4ZTBFWEhlMWg5Yl9yR0ZZRFlxYlBmaUtqTmgyLVRCYS1VejdSWmI4NTkxUU9IcXN2QzRnclFrYmtkS0FtdmR2SnRjRVAwSHFOTUdMNXFHZjZDRzRIMUFtaXgzU0h2UERLWmNCaHR6anRVSVpZTHRveDdHTHFHUThUUUtrNklpRDUzTXV2YUpEbUpfMEMtMHk1cHZLcXpjYTk0?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Tesouro IPCA e dólar na carteira; o que a FGV recomenda comprar e evitar em 2027",
-     "fonte": "Money Times",
-     "data": "2026-12-17T11:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3p1SVdiMm1YV01wd0syN3RUZWNkSE9UTmVCVENUcmwzS3lFbmpPQ2U3RGItNTVscmFoRWhSWHZYeG9NMDFlVDgwOWFWV0ZGOENYZFVxMG5zX0h1TTBKMTFLMUlPNFNvSS1pR05oRGNYTXJRYTBWOW1vZDVqd3F2WVdERlRnNTFPUXFoVVhsTkRKSFJqZEhSRi10cHRVQS0ydE9kNTFNRDIyNHBVemhRczU5bmZEdw?oc=5",
      "sinal": 0
     }
    ]
@@ -1707,9 +1707,9 @@
    ]
   },
   "cambio": {
-   "indice": -0.419,
+   "indice": -0.393,
    "n": 80,
-   "alta": 0,
+   "alta": 1,
    "baixa": 33,
    "itens": [
     {
@@ -1725,6 +1725,13 @@
      "data": "2026-12-19T12:17+00:00",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGgyUzdzb2JPXzdWT0tHaWptUm96ZkZjMXk2S2djX1J5WGdrZFNIQnRtVG9VQ2lBM3ItMGJPVTVUSm1RYjJmU083YWJQc05RV1dwNHFoMTczVFVkaGJOby10U05KaEJiSWItdEI0bnV0SkpTaXNKY01iNk9qSkFsX0ZkbFBpbkV3eEFjX3hjYnVHbjFPSThj?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Dólar a R$ 5,50 ou R$ 6 em 2027? Fiscal e juros dos EUA devem definir câmbio",
+     "fonte": "InfoMoney",
+     "data": "2026-12-19T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1ZZcDlmQWlZdWJTR3ZMQ2JRYlU4bnktRV92bmJITktYVndacEZ1YzRYaE52UDR2NV93S0tsSU5fbGh2NFVPdHR2YVBscE9qODlqNmdmVzl4VnJTcS12WEVaUFJHRUJ2amxZV1QxUWJoSWxlU2IyUmFXWkEtUFhJU2Rn0gGHAUFVX3lxTFBDMDRWWGpuVWdHN1FETnUwR19vd3NYMWltdExSeEY4bm9HN0xwdDVNeHZTcGw5bkhGVkRuTmtzR1paSVpYeEtrOU1acGxJSWZvb0I0QnNYUUhxV2xHMzNFNGRKUUxyWlhubUdvaG5RUDJNUmllYzhDeU9kb2RPM015VTZOa2lndw?oc=5",
+     "sinal": 1
     },
     {
      "t": "Dólar cai a R$ 5,677 e Ibovespa fecha acima dos 165 mil pontos",
@@ -1797,6 +1804,13 @@
      "sinal": -1
     },
     {
+     "t": "Libra para real: converta GBP em BRL com a cotação de hoje",
+     "fonte": "Remessa Online",
+     "data": "2026-12-18T22:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoeThVV2hkZThuX2RQelVDTUNqd3hhdFBZajAzLWMwMjA3SGVhb1FmRUtucTlNZlRWMEhiSjFhMUhfVnU4Mzh5YVc1TEN3MmxLTlNZOVAzZXQ1Qkoxbml3TVhWd0xrSUFaR1dZ?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Dólar de Hong Kong hoje: cotação em tempo real",
      "fonte": "Remessa Online",
      "data": "2026-12-18T22:00+00:00",
@@ -1865,6 +1879,13 @@
      "data": "2026-12-18T20:13+00:00",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNai13bXNkSjMtc0hnX3RMZWZIcHpSc0xGNlFVX3hfM1lVSWRneERpbW5ydHlFOFBGV2d4SDVzODFPRzhRT0hJMXJ2Mzd5aENCTTI5Y3FBenllOW03SmRzdWRpMl9kbzFhUTEwVzVHVkhtUG1qcDlfZ2lWR01Uc0lyaFFWUHVQQkVBY0RFNkRlbTVWWjFUTFBGQm1ickMxQy1md01NUFY2UnpLZnN6WS1qOU1NQThpenBOR0E?oc=5",
      "sinal": -1
+    },
+    {
+     "t": "1 Bitcoin hoje em AUD (BTC/AUD) | Valor de 1 BTC em AUD ao vivo",
+     "fonte": "Binance",
+     "data": "2026-12-18T19:58+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnQ2IwVmtveWdFQmpWTGdZQmdaN1V2S3ZFU18tV2lQdXVNXy00Q3NGTWRsYnlJTG9ZcThyZjE5bkJhTi1PMV9kYlc2dzBIVXQtOFF5TnJyTnZMWW8?oc=5",
+     "sinal": 0
     },
     {
      "t": "Dólar hoje: siga ao vivo o valor da cotação",
@@ -2250,33 +2271,12 @@
      "data": "2026-12-17T11:50+00:00",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93MEd3d1RYYkE0aU9mVXZiOXMzQ2lOTUliT251NGN4elVreHVaOXd0aXphNURGLVItdEhxLWxXU0V2VGdLN280cmFNNVRBbUFNZXZXRHAxSkdMLUk3aFNYWmRHY3UyLUJUZGo3cw?oc=5",
      "sinal": -1
-    },
-    {
-     "t": "O dólar pode subir, cair ou ficar parado: rumo dos juros no Brasil e no mundo define o caminho da bolsa hoje",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-17T11:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlpyRHZwZC1XaUFUd1d5R05XbDZPLVE4bnNVNTN0bGFPT1R0ZEdsN29PNU1nSnQtV2l0M1lXQmFfRFQxZGVRN3g4ZnlSdzFoaTMwZkdqWXd1VWJnQzVoSDZMT2FHLXlmWVFCb19RLW1WLXpHemFCcFNFQVphTjdLcXIxOGZtYnpyajFzWEc5aWl6eE9wNFBnT2hfaXVXQjlGQjZRRg?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar perto de R$ 6? Remessas de lucros perdem força, mas outros fatores ainda podem pressionar o câmbio no fim do ano",
-     "fonte": "Seu Dinheiro",
-     "data": "2026-12-17T09:15+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0RyUV9lRWIydUgwV21aUDNpaUFQbG5GSDloME5icy1uakFCcUFEdTJzU3pGUnlNQ2x0dXptMVJSS1hxWi1DcHVZbGdNMGIwM0xoUVVERU82LURmM1V4WWVVczJVRjNRUnZ6Y05pZ1F0RUVuQmVjMFN6ZHpEbWdDaDR6eXpuNTVIWjBKeklxY29ia2FVbllJenRvRVZTXzJkV1c4NjUwZlNMZFRXSVVPbnVaMUwtQUF3OU13WGF6QXBHNEw4anEySVp4R3ZlaWJlYVNDR0xFczlwTGpzU293UHBPbUx2aW1P?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Cotação do dólar hoje: PTAX fecha em R$ 5,7256; veja o que o valor representa",
-     "fonte": "boca.com.br",
-     "data": "2026-12-17T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44dmx6SjRyODR2NC1hWTdtRFlfVlNNdG5CZEoxVGtQVWpCNTRfQUt6Y1VGaWYwOEpuR1ctT1dvY0ZMYjlGSzdBZm1sQ0JYLXBlWE1kNVl4c3hEMEhERW9NOEMtYlhWXy03YlJxcksyV3Y5a1RXak5IUG1LZjg?oc=5",
-     "sinal": 0
     }
    ]
   },
   "fiscal": {
-   "indice": -0.106,
-   "n": 43,
+   "indice": -0.103,
+   "n": 44,
    "alta": 6,
    "baixa": 13,
    "itens": [
@@ -2369,6 +2369,13 @@
      "fonte": "BNews RN",
      "data": "2026-12-18T11:43+00:00",
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVWxzVFM0Z2Q3RDlxT0xKMS0xeUprN25KZzk2RHFMUFh6Nkk5VGl0VFEyWUx1X25EamdFZDI2MWJPZEg0eFlUSlNVMHhlRDFuaF9ZN0EtV2pKZktfRTRoSnZCb1dBcVJITW5BZS1faWxyT1VBYU14QXRCd3ROMTYyRkd3YzB1bnFtRVBET1pKY2lkbDZ5ejB2cWVWa2V3c0VIZ2M5YWtYdnRRQzBLclljbEJGQ2toNzg3X282Rkl0RjlBWjk5cnJXNG1GaWh6QUU4OFFrdC13ZXJGZzlQaFJtNGNqUFBqMUJCaTNhOTc4ONIB9AFBVV95cUxONGZjaDNBZEJLa0plenMtN3F4cmlYcWFqaS1lTGlaLWZfYjJ3WHRPTzEyUTZQVktXcUNUVUZGUDQ4VGNKV3VqQkI4cUdOb25OTFB1eVowQVU1TldlLTE2aFdtNldHcmZKLWRFckZacV9mYkpRZVZGVVZSQlFtbkdzM2pEODNOMEpIb2theXhabVFZS1BZVHNta2w3azdYRmJEUEpiTXRtR2Y2Tlc1Qk1kR3MzX0ppUUtIY1IwWHZKazRpSzNaeGpMdUZGQWZPOVJTMFNHTjd1QUd5YWkyS0VVc0ttTkU3a21ST1VpNDhiU1NSSHB3?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Orçamento de 2027 é aprovado com recorde de R$ 68,7 bi em emendas parlamentares",
+     "fonte": "18 Horas | Rádio Mix Manaus",
+     "data": "2026-12-18T11:19+00:00",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajBSaFo3NmpScnlTQlNTWm9WY0pfOUFkRmJrYl9sQ0hPMjhLQUlkT1VhTmxlaWlJUkkwWlM1Qk5hZ25YLUZ2M1lhbmhLWUF4YzVqWGVvMVFEMWlsRHJfVE1fNmV5MTNTZzYzcUFDWThkQVZUN2ZPZUVCdE0yS3BGQ0l2cFdhbHJ6al9sZXZWTzdMZkluaHZjWUsyNkI4UHZuaEFWcFg4OFdZQU12?oc=5",
      "sinal": 0
     },
     {
@@ -2585,10 +2592,17 @@
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 36,
+   "n": 37,
    "alta": 0,
    "baixa": 0,
    "itens": [
+    {
+     "t": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
+     "fonte": "InfoMoney",
+     "data": "2026-12-20T18:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXl5UFRrZFg0YmJBdzlWaFZLbEYtNDFPVm9zNUZ3WTVLN3d0Q3R4VmQtNC1IZjZIYWJramhXY2VHeThHUWxwOGUxd3BKNk42ZC1aMEFDc1FlbnR4eUluUF9SU3RyNmpQSVFQcUh6NU1DM3FWdjhvMU1uZElZekE0SU9yMlk4Uy03akpacnVUX3U4VUJuclk3V2Z6MXFXa0JjNEdZTVl3VEJqdkhHNmVSUjVseGxRNHYzWTd2ZnpEQjlFVXBGNWfSAcsBQVVfeXFMTTZrSmhRZXZFNGE2QlFrUFV1TlUtOUFLVGpYZXBXc2FPeU5xOFRDOFY4ZnF1bmRKVnBtdGxrQVh0Uk50OFZGeG5BQ0VzeEpQdG9VRDFHbzNCR1ZsZlRkdG92ckVxaDA3TVlZSkE5bWh5LVFrQ3R0TVo2eHZtQWljWlVzUDhjMGRfLXNBTktFcm1VejBfdjNyeHpKcGtIQTIyUDRPT0xObjBYZHl1cTJ0Yl9mU09ERUZGOVNKc3VwbGI1ZGVVelZ2ZkJnaTA?oc=5",
+     "sinal": 0
+    },
     {
      "t": "China prepara política fiscal mais proativa em 2027 para sustentar o crescimento",
      "fonte": "Bloomberg Línea Brasil",
