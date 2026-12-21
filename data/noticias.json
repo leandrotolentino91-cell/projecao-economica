@@ -1,13 +1,20 @@
 {
- "atualizado": "2026-12-21T02:00+00:00",
+ "atualizado": "2026-12-21T08:49+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.28,
+   "indice": 0.302,
    "n": 80,
-   "alta": 22,
+   "alta": 23,
    "baixa": 0,
    "itens": [
+    {
+     "t": "Ataque em Ormuz leva Brent a US$ 90,50 e pressiona gasolina no Brasil",
+     "fonte": "TV Sim Brasil",
+     "data": "2026-12-21T03:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnVkNnd1c1lzZkIzYlBEaXo1b1dhOS0xYWZ6eksxRjk0R2lYb1NldFhfODJLcUtraHhpcXZONlVtOGlLb3BUOTRZUTI2N1FtZzc1R0FoX2g2RmVyYXhRX0ZSLWtWNHA3SkRwNDBGT1hvNUtQb2NjcUNPUWVmNU5FaVJvcUhwOXZuc19MZDZnSnh0dnVQcUZmbUMzTnc0UGVTUWE5UUNJZ3ZNY044aXFQTUpNRS13SFRPMHZmeg?oc=5",
+     "sinal": 1
+    },
     {
      "t": "Agenda da semana: IPCA-15 no Brasil e inflação dos EUA guiam período encurtado pelo Natal",
      "fonte": "BPMoney",
@@ -394,6 +401,13 @@
      "sinal": 0
     },
     {
+     "t": "BC corta pela metade a previsão de crescimento do PIB em 2027",
+     "fonte": "CartaCapital",
+     "data": "2026-12-17T17:02+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbE1zeWJCSVhYOVNGbnRTNFI0TUMwYndJaFZ3Z2xzN3RGTGZOdS1tUVNfMWdIVzhEd1dzZ01jYmljYWNIQ0xZc0ZCNUV2RUNUS1R3SU1LUmNVRVJVYnZQLTRSamh5ZXhHa0xxUzdXREhXRnFWOFZrZWFNblVFbDBzMENFZ2ZpNFlLMGQwT3F3WE9SZ1JFcDB4aFdHa0djdVhRRmlycERn?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Cenário de eventual descumprimento da meta de inflação é diferente dos anteriores, diz presidente do BC",
      "fonte": "Valor Econômico",
      "data": "2026-12-17T16:32+00:00",
@@ -553,28 +567,14 @@
      "data": "2026-12-17T12:11+00:00",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1RnQzFzRlBxclFMYWdkTk9hWEotUG9iajZHMFpZbjdsUFdOa3BKVFRuSWF2dEtMZ3l1SkozOFBxcUpOWDVEU0o2eHZXanB5NHpXUEI3U2ROcHRRSWVIeWprSFEzNzluZXFiazAxRWFNOGFfM3ZHUXh3ZXlsMEpXMURmVWYwZXdlN01EZjV1MHFKZVdjaXRWS1NoYmFYSjFHWk5xYU9xR0pzVjluR2w5WjlfYmc0dzQ?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "IPCA deve bater 6,05% em 12 meses em fevereiro",
-     "fonte": "ativovirtual.com.br",
-     "data": "2026-12-17T12:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVWRJM1M0ODE3YVlDcjFtdngxT3VtZ1oxTGh6ejQ3TnZSNGh6NnlieTVrWlZUU3Ewenh2cGM3ZlUzaExvRXFId2l4Mzl2Ylk3SlVNaEc3QUViSkx2dU0wQ3RDY2ZSSE1ReXg5ZEtiY3VQOG1va3h2bUE0TmdkRGNWYTdseFJvcjFrdS13d3hHSDhMRVFKTnc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Banco Central reduz estimativas de crescimento do PIB e eleva inflação",
-     "fonte": "boca.com.br",
-     "data": "2026-12-17T12:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzYyTkM4MlZFSm50Z2dvUnEyMmdGLVNYR3hIUGNPQW1lbUZLdWN2cHVrZ3B3NlBBWVV6cDZTUTNGZWY3VmExZ1FEY2I1QkRFem50aXd2dFB1M1F5WF9VNXJZOUZnTnVWUFNDSlZFNURyMThBNU9RSzNJbk5sOVdlMXRn?oc=5",
-     "sinal": 0
     }
    ]
   },
   "selic": {
-   "indice": -0.009,
+   "indice": -0.023,
    "n": 80,
    "alta": 3,
-   "baixa": 4,
+   "baixa": 5,
    "itens": [
     {
      "t": "Selic em 2027: Focus vê 13% e IPCA acima do teto",
@@ -687,6 +687,13 @@
      "data": "2026-12-18T09:15+00:00",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1VfTm04REVXQ2dNTGY2QnMtYW51Nkw1NlpIS2tCUndlN1VaZEtoOXBMOTAydFU0dXNNZzBWMDJ6UlJTUEJwWjN6TTVWUUNNbkVPcHZIZGFxc2xLclUwMThPWVdZWGlUNFYyQXBKV3BqZHN4MlV1dlVHSUNFbEpPcGF6MzZQUnBWUHQxSzVHOHBRY1JLMC04a3pNQk5YbGlWSEVkVUpRdTVyQ0IyTVU3NFhUd2rSAboBQVVfeXFMUEJXOE5lSzBPLWZpUnJRT1NKdmZKdXdLbHFyR3M2dTVqOENMSTdta00yYzFvUG55eVRILTJOc3JiZ0Rqa0Q0TkRZRjVFeHdhSndUTzVCNXhnVk9MVGlRYl9wd21XdmJwZVpaQ0tSWmhuUndrOFJ0NE1RdGVMUEc3QWRmNE5pRjFBQjRxd19CUVVhVE9RQ1k1V2w4d2NQREJjSXFpczg2X05kZUs4a0VHUzFBVzduc010dmZ3?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Selic segue em 13,75% e XP vê corte em junho de 2027",
+     "fonte": "ativovirtual.com.br",
+     "data": "2026-12-18T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVTY2R3R6RlBNaHUtaVhzdGg0amoyRjRwSFJXMVJSaEVOcDVOVG1ubHBwb2VEUW1ad1BwdXM3NUJ5dlRSM3YwTjk5VEJnTzVoalZYRnNqeVBUZXZkb055Vk5jSmtyR3EwUXFON2gxNUNHNFhqbWpXRGRGdUpkTi1iYzN3djh6eU9EWV9UQlBndUR1M0pab3RhM0J2cVZ1QQ?oc=5",
+     "sinal": -1
     },
     {
      "t": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
@@ -1128,21 +1135,14 @@
      "data": "2026-12-17T12:47+00:00",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWtHZEdCZERkQlV3dVd4c2RsdnduODBMcmNDckEwZjBzWlA4OFlTbnUzb1U0Y21Vb2p0MmpnQjdodlhVbjl4NkFWekVyUzk5aV9pV1Z0elltUDUyMjJNYzRucUgtaFh2OFM3QXp3MzFOZnhRcXdjUk9hblpialRFU1Atdmdrc0FKSDQ2U2d3aDk4OUlaZ0E?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Juros futuros caem após BC reduzir projeções de crescimento da economia",
-     "fonte": "VEJA",
-     "data": "2026-12-17T12:27+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEd0UEhCUXFpa3JmRHEyYzJjaklmdnlpdElzSmFXZWk3dURGRE9DYTZGUWd1TGM0c1RMdktYVnl1cG5fNUhFNzZtSWlUV3NwWVNRNnpzVU92X1FfTVlkMWNGeFRTR1JadE9oZU9lMm9BQ3YwUEdGdk5mdW1SeUNLc2xQejhSMUd1YkNYWHk5dGlCRWpXb285RXpyWHkwUHMtaERvOU1pLXVTOHl4dnN1WHBxanhUM1E1bTFueDhsdTBkZw?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": -0.273,
+   "indice": -0.29,
    "n": 80,
-   "alta": 11,
-   "baixa": 27,
+   "alta": 10,
+   "baixa": 28,
    "itens": [
     {
      "t": "Adolfo Sachsida projeta impactos econômicos da escala 5x2 e da reforma tributária em 2027",
@@ -1339,6 +1339,13 @@
      "data": "2026-12-17T15:51+00:00",
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMkY5d05jVGY5UjE1QjVWRl9PbTJCSXd5ajlkTzlrUzRkTmFSNzRiM0owUG5CYVE4aThiZUdRd09YZWZZMVowLV9NVXkwSzZrOGYxbVVFYjZqYmNDSmd1RUJIZWRiTmlibVZNRE42R2NRNmVJamJWZ091Y3dtU3ROWFpSdG1xZUFKTnhKWDVLdXY4Q2MteW1GMUQtaTd2SzRIa1MxRFRPNDNiTThaa2JsSUpzclNCMExXWFpXbFNoTkFTNXJrU3c0X2lVeF9MQWY3STJF?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Estagflação em 2027? Risco de queda do PIB sobe a 33% e IPCA pressiona Selic",
+     "fonte": "InfoMoney",
+     "data": "2026-12-17T15:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjBGQUNMbFZXUkYteDF3cUNDeFgybTUyUW5MNEw5eUJaRGQzUVFsRzhzblJKQ0NIMEtHUFJ6RUFFQXJuUTY5R0xCY2N1NHpCVGVUT0daY2VZcU91VHI3TjFWcERMTk5GZng2QU1XTVF4bGE1UHZkemdHYVpQZXkwenNhSFBmOG91VWQ00gGQAUFVX3lxTFBFVnR2VzFWLVJQYTVtY01oWVdCVEY0SE9kaVMxRTFsTTE5Q2U5R1pyaUhGTFJ3d0dDRzVRR1c2UjNzeWt5MXhxd2dMUmRSeUxGVEplaVpFSi0wSGxTRUpIT1pOTE45cHhhNlg0TXVobWZKMk1jRFpIQ3g0a2lWNXpOazRRQUViSnNSemU5NTBpeg?oc=5",
+     "sinal": -1
     },
     {
      "t": "Banco Central reduz para 0,7% previsão do PIB em 2027",
@@ -1696,13 +1703,6 @@
      "data": "2026-12-15T16:36+00:00",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdVV4aG5lM1pNRnprMW1hZnZzQ3BRNU96S3ppTkJ5ME1qZTF1dWdqRWJtczMzMUdTX1JwU0pJZEFnYW1jM2ozN0swMXVHMjlLamFsWC1FVzdjVEl2ZC1aOFBYaU8td1B1SHcyOThadnVheXE3eUw0bXJvUk5vcWhHUzRpVzItMTExVkE?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "A economia brasileira deve crescer apenas 0,5% em 2027, segundo projeção divulgada pela Confederação Nacional da Indústria (CNI). Se confirmada, será a menor expansão do PIB em sete anos. A previsão aponta estagnação da indústria e queda de 1,3",
-     "fonte": "Instagram",
-     "data": "2026-12-15T15:36+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LcHdWX3FmRXJCRmxaVXJZVEI2bnNaQUZqVFd4Y0hjMHd0Q0V4TXpYbVlDUTZZa21VOFVmaW91d0YxcDBrVGtMellGdzlIVG4yUkE?oc=5",
-     "sinal": 1
     }
    ]
   },
@@ -2618,6 +2618,13 @@
    "baixa": 0,
    "itens": [
     {
+     "t": "Preço do ouro estável, investidores aguardam dados da inflação dos EUA esta semana",
+     "fonte": "IDNFinancials",
+     "data": "2026-12-21T04:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTFLN1RvX3JMMnYxN3hZVlRoMmV5WU1DOGRTXzFpRGQzdHZiZmh3Qnp0M3kySGROVDVzdGhmTTVxNUd4RlVIVmJFYzhGRnBRb08yZFF1bGltNmFFSmhreGJBYWlCZ01OMDlIdTgxQ1FhcVVqWEw3c0stcUNETmdMcHNUVlBDVERMZi1wSUN3Zk82djNFNHVwUHByZEQxSE9OZkhrU0RSVWxRUkc3d3FnSkNpWEVqVkdOMk41N0o3NHpkTTY3eGd3cUR6WVdvQlhRdkhEOXcwZEJHMldaVGc?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "ALICE FERRAZ | O ano que vem, o primeiro do quarto mandato do presidente Luiz Inácio Lula da Silva (PT), será ruim na visão de David Beker. O executivo diz ainda que o Brasil vai continuar aproveitando pouco o crescimento da inteligência artificial, mas p",
      "fonte": "Instagram",
      "data": "2026-12-20T19:11+00:00",
@@ -2881,13 +2888,6 @@
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-12-14T09:47+00:00",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWEg4U041MV83Wl9xRU1FV2cxNlkxOEdpcTFlTWVPSmZZSkN3dm1oUDliMzNvODN6ZlVwNXpYNUNBYnYwRmlHQTdXMXFkOUdveElld3BoazNvZjVycEJsT2ZnNzdYOGx4aENya1pLMWRja28wSHJhNE5VeWFUQ2tGMlRGTFRVZVFTeFFyeDdpSHIwbWlsZWpqeXVlZXBZU3AzVVd6Mm9qbERYRElERVdFVGdtVzE0eHphUWVydVhRNmZXSXZfQm5yelZIMNIB3wFBVV95cUxPU1dWYlhrX3FfR3NEUUNXLXlJQTR1Nk1EWXB6MWxPUWw3N2c3S0ZfUUlKUWw1REZweEx6NTZjYTZDYmFHWV9BbE5pMTBFMGpOQ0wxd3VZM0JsanVxZE9QTzltWS1JRzhLUktUWmJFd3F0UU52LUdXUjZQZGQ4ZTlmc25JcVE2X01PT3RzVy1UWlVRNmR6RnBnRDBmQVpVTjRyTE1oaXdjQldJdllFOFFaUUdlNkYtbkF2WnQ2VmNid0I5YzkxS2pkS3lkRzc3b1Z1dTJEbE83N3V3LUFSVXVF?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ações globais ensaiam recuperação no início de semana com Oracle, inflação dos EUA e G20",
-     "fonte": "Bloomberg Línea Brasil",
-     "data": "2026-12-14T04:47+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPU1dWYlhrX3FfR3NEUUNXLXlJQTR1Nk1EWXB6MWxPUWw3N2c3S0ZfUUlKUWw1REZweEx6NTZjYTZDYmFHWV9BbE5pMTBFMGpOQ0wxd3VZM0JsanVxZE9QTzltWS1JRzhLUktUWmJFd3F0UU52LUdXUjZQZGQ4ZTlmc25JcVE2X01PT3RzVy1UWlVRNmR6RnBnRDBmQVpVTjRyTE1oaXdjQldJdllFOFFaUUdlNkYtbkF2WnQ2VmNid0I5YzkxS2pkS3lkRzc3b1Z1dTJEbE83N3V3LUFSVXVF0gHfAUFVX3lxTE9TV1ZiWGtfcV9Hc0RRQ1cteUlBNHU2TURZcHoxbE9RbDc3ZzdLRl9RSUpRbDVERnB4THo1NmNhNkNiYUdZX0FsTmkxMEUwak5DTDF3dVkzQmxqdXFkT1BPOW1ZLUlHOEtSS1RaYkV3cXRRTnYtR1dSNlBkZDhlOWZzbklxUTZfTU9PdHNXLVRaVVE2ZHpGcGdEMGZBWlVONHJMTWhpd2NCV0l2WUU4UVpRR2U2Ri1uQXZadDZWY2J3QjljOTFLamRLeWRHNzdvVnV1MkRsTzc3dXctQVJVdUU?oc=5",
      "sinal": 0
     }
    ]
