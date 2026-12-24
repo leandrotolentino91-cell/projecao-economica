@@ -1,13 +1,27 @@
 {
- "atualizado": "2026-12-23T22:52+00:00",
+ "atualizado": "2026-12-24T03:13+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.496,
+   "indice": 0.445,
    "n": 80,
-   "alta": 41,
+   "alta": 37,
    "baixa": 1,
    "itens": [
+    {
+     "t": "Prévia da inflação do ano dá pistas de como ficarão os preços em 2027, dizem economistas",
+     "fonte": "O GLOBO",
+     "data": "2026-12-24T03:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYm9JWjI0WGFCcWdMZGt4cWc0UGkwMUZMWTRVU2htbnpNTTVlenJoZ3N2M2tlaEJsLXQ0ZHVHTWdtbEZveDFBbWZ4c3h0YzQydVEzYUxDLW54ZWFva3g2RVNvYmdVc0VIMTlyWDlDdnF0b2pYVmhYdzBSRGFiNnUyRVJBZGV4cGp3cGlEMjlqT0dWQVJlUUNOblJzOWM2anAzSlhMUFRTaVdBWlVxWHJiUzFTdVlscWtqd0RmNWlTVVhKblZmV2pUeDNSM1Rqa0JtampmN0o3RDZ4YTdZXzBJ0gHuAUFVX3lxTFA5bmZVMnAxVE02SDJPOVVsSzMwOTdfRUctQnkzdDZnTnRlMTMyR241aTJJUVB3Vl93cXk0TFpRY2ZRdVV2TkNReFZwa1VwdEh6dWFKZVFEZ2VGT053am1UbUhsR1lrTVlmYlZxV081QnU2OE92bFQzd2lBTmV0R3JTSnluUnRhLWNVZU5RMmctOEFKMjgteE16dkRXR0xpQkluZWhjNFBOZklTTDhlYndEQTg4WlpSOGxoTVdiMjVzY21IU2V2am5qZWFhQWdhcmV5WFh0R3AwZ2FPMWEwSDFqQV9sdDVpYzZWb2p0OGc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Alimentos contam a história da inflação do ano. Confira e veja as perspectivas para 2027",
+     "fonte": "O GLOBO",
+     "data": "2026-12-23T23:14+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSURFYkp3WWJYakdZVmc5N0dVTU9FN09kTk93V25IRDZSV3NvZ0trLVVMVGU4WXZ3OC1xSENNOEFuQ2Nyb04tT2xIQktETFFnaFBxcGpnWTNVVXdaQS1EZ0pyc01IZjItcGZJNU1DOHYyYlBDUEYzTElURGhNNG1UVm1PdkxrLVNKekZ1TThNay1KWG1rOGxfUFNNUUxjRVNmMHoyNHB1VWZzd1V3XzM5U2Npc0hHTllJTkJXa1lWd3dCTFNqaHRMREFyWXYxc3JtZGFhaE9jRUxHUXNrM0RkOEJPQ2tBd9IB9AFBVV95cUxNOUsydTFXbjVtM3VPcHNwOVZzZXdXdXVWaGUxTURvSGpjVjU4M2hPSGp0YUJnTXE5N3pMdk1WckhfOVIxM3dHWkdFc2NVWG9zdzNZaWxGaXJaaTRZdkd0UEpvbGN4SEpOWFBYdVdqaDFsbWVIMVVvNjljeGNMQXVPeFJ0bTFpejc4UVFpNDNfeXJ2OGFRaFJvRjZNS0hOdFVUelJJV0ZidE5OWjJrTlprMk5JSnpVNU9yMEpJMGxBc01jZDg2cllxalI5TU1OT1N4Mk9lTkFBN2pTQzdROHY4TzlTT2VnZ2h2NjVGSEd4bEJBcDF2?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Goiânia lidera prévia da inflação em 2026, e alta dos alimentos compromete renda das famílias mais pobres",
      "fonte": "Jornal Opção",
@@ -30,10 +44,24 @@
      "sinal": 1
     },
     {
+     "t": "Tesouro recua e paga 13,75% ao ano e IPCA + 7,37%; veja as taxas antes do Natal",
+     "fonte": "Estadão",
+     "data": "2026-12-23T21:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOXzF1Y0k3YUdEbWFNTzBVQXdqcU1QZGVrcEpjU2N2MjQxc0lVLXVCRU5pOXFxUUxwZTdwTGNKSGRFUzRRQklJQkZPME1KNGN2bnVJZFV5ZVlOSnBPYTEtWVVkMXdSX3ZiY2Znd0UtRDAtdXk3MENrMURoWW5YdGtSeXptSW4zcTJaRVVocWRZZkdMVnJXaUhqamhZX3lZdTRTV2lkT1BGSXNqeTlJOXpIa1IzU3cxdk1VQmZFQ1FYcnk4djl2UFJNT9IBzgFBVV95cUxQSkF0RS11TFRyT3VaMTM4VlVkQWZ3TVlJSnpRSDBtdVlucnBCMm5nQVFMV2tHdl9OZE1hb05QVXZzVzdSczNERl85eS03S2UteEUxaVJtTjhhUXZLRGIwU2hiT2tGNlJrblFVRHNOR1VnZDNSXzhBaF9fdHBkOWMtTjN1eVp3cmVQV290UVRkVHNOblhtRGpBeDFnR2J4LW9sVEZka09zWVk0ckpDdV9kZGprcHIzdVY5TGpBZlFEZ3FFVjdlMl9BNEV0Y2hjdw?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Região Metropolitana de Salvador registra a terceira maior inflação do país com alta do tomate, da cebola e do gás de cozinha",
      "fonte": "G1",
      "data": "2026-12-23T21:41+00:00",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVEwelVUTndMSnliNlU1SjhGM2RLU3NRakxneXVOZld1V1hkTWZEZFlUQTc2cUdXd1RSc3Z5ZFQzUW1CSjIxek10X0FUNEJhemhDTlVMYk9uNG14NHd5Rlp1R3BNaEU4Y21PWnZGZFhaUTRxbktEeUlVYnZUMkxuR0dIYXVjbW81R2tvOUJmRE41bmJtQk1WbkNJSFhYTER6NkhHTkdvT21weTlEMlpWMDRJZ3FOam1wZGpZc245LUlyVFI1Y2F5MWdB0gHYAUFVX3lxTE9YZGtlY2lKOFRQM2lKT3hqR3h4OVNhSnpWeUtBQTNYU3Z4cHRJVFVmVkh2ODBVeWJfM1VtZzUwcnJKd25GS3ExQkNGMkV1VzVDVEdOSnZPZVR3WlNIb21CZnMyd0JLSjlmU0NaUF9qcTdUOUNMeXN5VzE1WWh3SkJRRlBuUlBFTUxJaFpDT3M4cEh1RXc1d0RWU2xodnNvWDJwX3lZd210S2tEdkM5cDhFOHU1TjlIZjQ4YnREMkNQVTVJNkNCb3d1S05rNWJhbTdjZHFtWlJTaw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Ibovespa vira o jogo e encosta nos 167 mil pontos após Trabuco anunciar equipe econômica",
+     "fonte": "Estadão",
+     "data": "2026-12-23T21:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaEt5NWRkQngzc19ENFhlWGp1UmtfT3FiU2hCNkxXUUpWa2NJRnVGWkV1LUdETU15YnJGOEdXSUZPZ3djeWY0RXVGLXhGX19ITWhCSzh0dDlZR29ocEpVZHRPLXZ6SUQ2czJWLUJuYXlxdGFzVVZvalgxeHFOUEF4UFJiOTFPV1BPVXEyaHdhd2drQy1XUHFQdWRta21hMDFLMTJ2M3IxbGI1OGJaUFZZa0NHeF9iajR0QzZKdUVadUxWNXgwYjF3aEM0SC1mTXlfY2M0cG8tS3Iwd9IB3wFBVV95cUxNV05zQVJSd0k4RXAwWFNIM0k1MG9aUktoOU10VnZMZThuTnh6S0c0Rzh5dlZ6RWE3Qmptc2RmQy16WlpPTEFqQ1JIaWhzc014YzRiaTZlakk5OEhiUERXWHd3ZnYwd0xMT2xnbThfSThmZmF3MDZUbWo1YzdSN1AwQXAwb2lMNHE5QmNPUGdoamNBeWxhdVFkRWFld2M1OGVIS1JKbk9YM3NmM2MtT083bkpXWnk0eTlZR3BPdUxzeWhrdnhleUZmenU3QUZVSWJjMkhXUFBNU3ZtTnF3SEU4?oc=5",
      "sinal": 0
     },
     {
@@ -55,6 +83,13 @@
      "fonte": "InfoMoney",
      "data": "2026-12-23T20:24+00:00",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNmJKbmZwYmN4R0oxMUxoMFprWWJFUWtRWWo3NXNhSi1lSEJ4Q2lQLWc3UHp6aklaczRDX29FdTlPTFpTTDF5OHlSckJzMjRON3VlNVgycjdoVjVmUGlyQlFqSzhucDlaLUtybHYyM2tHNl9zVWlZYUtBQmdRXzRlSWdna01nZHVyWUduVVhKUkk3YU5yNnZHVWhCeHNzN3lu0gGmAUFVX3lxTE5udEo1cV9qYjZ3My04azJ1T2tIMmhXU2JMNGozcE4xcXB3TkQzdVNSQWlUTmFnQ3ZheUxWQWctbUdkY0tONkxjRDJPS29rdEdFbFl2WWhRVjE3Q1lXM2hPU3FGd1RuQWRGZTJlMWIxeXBGQTJxOTZ2bng4bHU3ZW13akctaEI3NmlaSkpJczc2bGt3cF9RencyRmpEZll6alRfc09hTmc?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "Prévia da inflação sobe 0,67% em dezembro e fecha o ano em 5,08%",
+     "fonte": "Blog Edmar Lyra",
+     "data": "2026-12-23T20:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemx0XzYtd3ppOWZWNTRSbElOU2FXS2p3ckw2S0I1SmI4QW14OWJZQVVaaUJoOWNyeG1rTzFYaXFiOTRaclJYY3dMWU5WcUw4YTBldDdUOUFucWp0N1F5WXZDdW9ObkxlVnNReHhtMWhkdV9nSHVHT3FuUEFGdDZKYlY0YW55OWU5elF3Y09yUEQ?oc=5",
      "sinal": 1
     },
     {
@@ -97,6 +132,20 @@
      "fonte": "Metrópoles",
      "data": "2026-12-23T16:50+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "IPCA-15 sobe 0,67% em dezembro e fecha ano acima do teto da meta de inflação",
+     "fonte": "www.radio96fmns.com.br",
+     "data": "2026-12-23T16:26+00:00",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmpOVllvd2tNa3BfRWZ6cHZHNkZWZWUyRWtZVFBpdkVhNzBVdm9CUGMzZmREZklXZ3pDWGZfelpWd01EaVg5ZFVRdkFlNm83MlhublhSX1BVRHBITXVnZEMyd3I2UkZVRjJtZFFCTUpGVzUxS2tpc0tHb3c4WTdSMUV6ZFptN1BvOW1hWGFzLWlXY0ZSdkFrN3VYQTlwX2ZLQlpULTBhM2w5a1N5RXZUMEFtVFZEcl9DSW10d29R?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "Alimentação acelerou inflação em 2026; tomate é maior vilão: 188% mais caro",
+     "fonte": "Metrópoles",
+     "data": "2026-12-23T16:12+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFp2eEdLajZJSmktd09hcVBTcW5EdDFWZlVzejIteGplcmh4Q0xMQ0w0UktmTS1Ga0Q3bEoxVEJqZVdzX1RjR2piNkR6Yk9MLTFHeGFELVhGUEI3Y2M2dlotLXB2TENjaE9tZGF5MTZfb2hpZnZ4YXM1alNVc0J0SHVfaDhvY2tWWkJoYjBsUE9HUnMtZFl0S2R3NjRXM2Nrd0JzaTNIcVZCdw?oc=5",
      "sinal": 0
     },
     {
@@ -175,6 +224,13 @@
      "data": "2026-12-23T14:34+00:00",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd2FDMW9NbmpVNDRYanc2Z3FNRVFydDZLaTZMQjJMZFhnNDNTZ3ZxX1JZRW11TGN0QkhSdEo3d1RvLXQ1NnVCWEFqOGhMeWNwYTRjTU5PVFh2RUlXTU05UXFkeHk2UkVVVm5HcG9UZDNkc3FKal9uMldGTUw0NEV6a2xGakpYc28?oc=5",
      "sinal": 1
+    },
+    {
+     "t": "Petrobras amplia prazo para cumprir política de preços até 2027",
+     "fonte": "Jornal da Cidade Online",
+     "data": "2026-12-23T14:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOXU0ZTBTOXJoUTFFekxGVTZ4ZEN3UU9aV1BRYURXcHBJZkZRcGU2eThmSm9yQ0dVRG5DSUpYdTVaRjBxMTE1UlRFNXp3TlNrdmNuYWR0a05BN0pCWGhUNnloVFBDRWRRcTdjQThXTUJmQ3YyczRjYlR4TDlmemllYmZLTzVHaW1wMFNIUE1YRWVtVnJWRGhzeXlOVERXVUJHMVF0elM2ZXVEcFV6S01lS0JWR3ZBbi01blHSAb8BQVVfeXFMTVRrcGNmLU5lQnVwRUFJc2ZlY2UwM1djaFNsRjVqVTRlYXcyUHdnZnJNWnFyX2xVTU81TXd2N0duMWE4d2EzYWY4T0tmaFpmSktNRklJVDRLN3piZlZKVms5U0lmVEx1Q3F2ZnNPMVRIaE16eWh3bmV1RzZtY2R4VXZIWmJSQUF1UkhzdFdYRmEwdE1kMy0tRVY4OUs3R2d4SWpyY0g0NmMxM1lhR0Z4TEtIaTJXYlNaUDRJelBQLVk?oc=5",
+     "sinal": 0
     },
     {
      "t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, pressionado pela alta dos alimentos e combustíveis",
@@ -443,6 +499,13 @@
      "sinal": 0
     },
     {
+     "t": "Juros futuros rondam os ajustes com IPCA-15 e exterior no radar",
+     "fonte": "Valor Econômico",
+     "data": "2026-12-23T12:31+00:00",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMTljRzJMUVJ5SHFMSTAyVlN0TGx2MEQ4X3lGZ2VTU0F6WU1HUXJxaGg4YzMtMkY1MUo0azVTY2VUT19OMlQ5VkY2eFNMMHUtcEd1N2pnbi0waE5DQjJRWGpnUDJZUEFKU2tBVjZIOXpVR1JsLWZjdElPRVltMVUyMVlSZ00wUTBHQkswUVlQRWRmOEcyZ1I1X2FsTFBmSFRfaFp4Q3F6NFJDVWRoZk9BRVJ2X3lpbUp5bEFzQTRzVGY1NWJVWHpUM2tKNFRDeFHSAd4BQVVfeXFMTkNmamlwZE9VcWdTanRaOEtZNXhYNE5zWk9xRWdpalVVZ2h2TFdRLW8wcUt6UVZWUXNtMEhiWmc2WEpIZk5VdXJ6RFlWUktRQ3BlZE9rQTVOZk5icEE4YkwtUXJ0cmNOckdRMUdRZWpNMnBHZ1hLRUk0ZDlHWUdwcVdzcUtxbHVhTnUyN29XUENweENUZzk0aHRIVjBkcWxoTkxKYldHZ19BdGh4Q3hpd3piRkY4Z2dTcVVXVEJyckJUTWdEbzJrdkZQemVDMl9rdVYySjdQdzAtWUVfSTBn?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro",
      "fonte": "Times Brasil | CNBC",
      "data": "2026-12-23T12:30+00:00",
@@ -504,69 +567,6 @@
      "data": "2026-12-23T12:15+00:00",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1JRZ2NITEFsN21haUJKakdSRkdLdGpyTGdHNFRhTHJYRnhhMlFySWppMld6N3h6SVJKNWFVanR3MjBweEhUVVRvNzI4Zm1pczFVdmU5SFZ3ZEtRU0Q2alFkREN5U0NDOGRRUklwNklfbjVPTGhRdXZtWmMweEhXRHFtN29lUWFodzNYelVkUEJ0TFA2YXBjOUVPZEwyV1VqcTd5MmlLMk55dTBteVhYUHJR0gG3AUFVX3lxTFAxMFViVzhxLVc3NHNvWjNJNjEtaVRJNkk5QnZtNVdUVW1VTS1TZy1NbTVsMUptdGRXM0REeTZNNVlGUFM3ZnBWVXBIdkswcGxIZjlsMHR6M1VadXFDTzhhbHFPQjAwNDl0Qk5JdUUwak9XX3pDQjR4LV94ZTRyQzB1eEZMUUJvZ2l5R3VYUFFrXzFKVF9nOEpBajdmZTlMR2pNbGVnS2hmR1J6SW42ZElsX2szMkIzYw?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "IPCA-15 sobe 0,67% em dezembro ante alta de 0,22% em novembro",
-     "fonte": "Money Times",
-     "data": "2026-12-23T12:14+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0dsN2huSTZZMTdwckM3Q1F6QlVRSjJwLXFSRzd6VV9GNFFkaEVZekpvZ2tPOGlaaG9yVzZodU1RTTYyTVZwWFdudjN5REk2SG5IcHl4RE9JdWZZWUhCamIxZ0xoZzA5c2FMOFBaajlaUjJIdURiRGxvNF9fc3FDbEtZZU9ENjlpZWlDeHhkY3JDdEx1VFdqOQ?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "IPCA-15: prévia da inflação fecha 2026 em 5,08% e fica acima do teto da meta",
-     "fonte": "CBN",
-     "data": "2026-12-23T12:13+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGw4bXdCUHRSdU5nSE9OaENmQXhYeHVkdkxadk1ORnZiWW9EeDBZNnphRVNaX2k3NDl2ZjUyN3ZTdWVvNXVCenc5Y0JkbVg0bUhfYWFKbkM3NW1sMVhsS0hzNGhfaW9Fc2lUT2RwSDlHYlBPeEhqYWRvbjU3STFkZnFPT1hwWmszQWc5eU00Z0ZHNTBVUmJOX0ZMZm9leHNWXzVDWENqaEhORVJ3TU4wdVV2VVgwZXBCRDJIdnBfU3FSQl9RT0Z0cjF0TjJJUUtrS0HSAeABQVVfeXFMTnQ1TXhOTjl1MFVLMm1Hc2VZTWplTnhsLU9FbUdQaVRjMGk1eHoybU1YcDFHY1Y0cEVFLUxvLWtSM1dibXczZ3pZdlJKeHE1RU9KanR4TVZGSmFyR250VUNOSVdCRVk5bGxzVW9ObFdSMXI0ZjZpMGdaNWRpMUJscWtwZktBcWFFVEt0TXF5dlVfMVU4R3lvUTRBOWNDT0xZRnRQMXhxX3NvLWtpT0N6U3dVbEEzZjRPbzdKeWFBUFhnRkdhODd5WFlCb0d5V3dzRHhHejVCaTNwekR1S1RqTFA?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro, aponta IBGE",
-     "fonte": "Sim Notícias",
-     "data": "2026-12-23T12:13+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb3BnU25zYTNybTlaRTF3NnJLUEZWRkZ0dVhBNXR4Q0RJRW85VzN4THZxMll6LVRTZ18wTEdSclE0Qm5RUWFLc1daSEFsb0lrTEJMbGdkbWVsOFpVVDdaVlJWNi1FRjhuaUgxVnJrbmdzdTQzZUJFcGhiUGlwWXBkQmpyUmViZ1pNS3g4U0VBRjJNUktFWHNLUTJMZTNkT3NhVmZQRU1CSlU?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Prévia da inflação sobe 0,67% em dezembro e fecha 2026 com 5,08% de variação",
-     "fonte": "BandNews",
-     "data": "2026-12-23T12:12+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUZydnByMldXN250OWhBNGlmQWMyQ1lldEVRZGN1OTJnQTlfLVhyenlCNTV0MmxEd2xiVGxOZFBwNjNUZVp0M21ndi1GSGNmYjhRUmkzNlBQQVVfaWRUdDltXy1PVUY5eFJzVjlGY1k0ZDBFX0s0elFlNTRKQlV1NzNmUGtNUTBvM3oxZzhLVGpEVmFDZk9Bcm1IZWJaMVlIN3BMUG40ei11Snlh?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar",
-     "fonte": "Bora Investir",
-     "data": "2026-12-23T12:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG5jVUtjYk5Ibm1QNDJoYkpMZndwcGdiVW43WGJISWVwVjQ1NEN3VTZkNnJYckFMc3ZTS2pkWjJ6Vk1VRm5yS3ZTYUlLNzhTNHpJcHFUZ2RjZk5KMHJXR3pIVUl6ZlJyakZGenI5bjNqaXd0X185UVRpbFFsZkd3WGI3LWJGUnJ0OVJ3Qks3WkZBck5iSnBwNGMxSWdzNFp5aEowMHk5b0o3UkhyM1lweTNlT3k?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "IPCA-15: prévia da inflação acelera para 0,67% em dezembro",
-     "fonte": "Exame",
-     "data": "2026-12-23T12:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmJ4Z0V4a05yNXNBbllYLUh1VnlOYmFadExSMTZZTXE2cTBsdVV2OWZPdTVnRWVCX3UxQ29PWFJLQlNPYlZIendjU2hQSTRyb1VpQmx3U245T0kzc2taRUMzTVVoTnI3aWVfNXVtbUFtYThOc24wOExfc2VjT01SLUN4SkV0T3V0?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Dólar sobe a R$ 5,66 e Bolsa oscila com IPCA-15 e equipe econômica",
-     "fonte": "UOL Economia",
-     "data": "2026-12-23T12:07+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDRaSzExTVVGRGJoTWttNVRMNDQtbUJvOHRoZV9UY1E3SXhzQWlIR3BPcUVydnFvek9RNlRDUUpfNnVYeHhlWjY3OTFkUllCOTBtWnBxbzYxbjJnVlg4VVNnNUNsX3oybEdEdGlHY2RGc0lCWUlGY1Nrc2tKUWVUQmhuNUx3Z184M3JyTUZPTjVjQzVCM09GQjlGaHJUUE9hMG1reVJHYmE2c2NObFdjUXhCNUU?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022",
-     "fonte": "Folha de S.Paulo",
-     "data": "2026-12-23T12:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRThVcmZKOU4tejlSWXhKQ0JrZmdSNmdWcDlhNjItd2VFZ2RKeEhlY192VTQ4ZDNhTmZpYndfa2xzeVpPQ0FfMVlCdEU4QkxGS0EyemlCMC1WaXpuVmtFZUZvZE9rbU5KWURJNVhBMmZfOFltalJQM0NQNi1WUEFGb0dITk1vbHE1eEJiSEZtaWRDcFZmbEQ2YTJwd3hYSjEzazFTZ0M2eU9faXZGS1hobzd2SV9YeW1hR2M2V1RCR3NDaFp4c0E?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "IPCA-15: \"Prévia da inflação\" tem alta de 0,67% em dezembro e sobe 5,08% no ano, aponta IBGE",
-     "fonte": "CNN Brasil",
-     "data": "2026-12-23T12:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVHVZWnIxaVlYNVV3aGg2UlF5YXlNVTM2cWpyLTJQWTJxRW1xR0JneHBYS0Z1T1VVM3V0UlhUY2ZLdk1wMkh3a1hZUzdWQl9ueXl0R2otOW5HWUJGSDVGbHEwTXNCeTFyNDduZlAzNFRYU2VEWnVsWS1heFE0SUJRYzFuQnJULV9zTDZlYm5kVjNhU3BTaENrVC1RczRmWXRI?oc=5",
-     "sinal": 1
     }
    ]
   },
@@ -576,6 +576,13 @@
    "alta": 5,
    "baixa": 4,
    "itens": [
+    {
+     "t": "Tesouro recua e paga 13,75% ao ano e IPCA + 7,37%; veja as taxas antes do Natal",
+     "fonte": "Estadão",
+     "data": "2026-12-23T21:45+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOXzF1Y0k3YUdEbWFNTzBVQXdqcU1QZGVrcEpjU2N2MjQxc0lVLXVCRU5pOXFxUUxwZTdwTGNKSGRFUzRRQklJQkZPME1KNGN2bnVJZFV5ZVlOSnBPYTEtWVVkMXdSX3ZiY2Znd0UtRDAtdXk3MENrMURoWW5YdGtSeXptSW4zcTJaRVVocWRZZkdMVnJXaUhqamhZX3lZdTRTV2lkT1BGSXNqeTlJOXpIa1IzU3cxdk1VQmZFQ1FYcnk4djl2UFJNT9IBzgFBVV95cUxQSkF0RS11TFRyT3VaMTM4VlVkQWZ3TVlJSnpRSDBtdVlucnBCMm5nQVFMV2tHdl9OZE1hb05QVXZzVzdSczNERl85eS03S2UteEUxaVJtTjhhUXZLRGIwU2hiT2tGNlJrblFVRHNOR1VnZDNSXzhBaF9fdHBkOWMtTjN1eVp3cmVQV290UVRkVHNOblhtRGpBeDFnR2J4LW9sVEZka09zWVk0ckpDdV9kZGprcHIzdVY5TGpBZlFEZ3FFVjdlMl9BNEV0Y2hjdw?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Selic fica em 13,75% e mantém juros altos até 2027",
      "fonte": "Guia do Investidor",
@@ -1128,18 +1135,11 @@
      "data": "2026-12-18T11:20+00:00",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVlh1VDl5blFfWmZLVlk5dlJNUHNXeWRyMldIQVJVLXFYSUN3U1RBOUo2Y1A3djdhVWYwVndoQ29SMGZ0R2JyNC0xLV9oakduUWxiejFFTFFpM1REM3pLcXZVc29FbERyMHFqZUhDV0VhbnBNMUFnZ3VPNUpFb3MwVlBQa2VEVG9PTTNrNTFhcGFGa0k5dnIya21MV0xlLVV4NDBsSVlYdw?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Galípolo diz que subir juros não fará Trump abrir Ormuz nem resolve El Niño",
-     "fonte": "O Cafezinho",
-     "data": "2026-12-18T09:15+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1VfTm04REVXQ2dNTGY2QnMtYW51Nkw1NlpIS2tCUndlN1VaZEtoOXBMOTAydFU0dXNNZzBWMDJ6UlJTUEJwWjN6TTVWUUNNbkVPcHZIZGFxc2xLclUwMThPWVdZWGlUNFYyQXBKV3BqZHN4MlV1dlVHSUNFbEpPcGF6MzZQUnBWUHQxSzVHOHBRY1JLMC04a3pNQk5YbGlWSEVkVUpRdTVyQ0IyTVU3NFhUd2rSAboBQVVfeXFMUEJXOE5lSzBPLWZpUnJRT1NKdmZKdXdLbHFyR3M2dTVqOENMSTdta00yYzFvUG55eVRILTJOc3JiZ0Rqa0Q0TkRZRjVFeHdhSndUTzVCNXhnVk9MVGlRYl9wd21XdmJwZVpaQ0tSWmhuUndrOFJ0NE1RdGVMUEc3QWRmNE5pRjFBQjRxd19CUVVhVE9RQ1k1V2w4d2NQREJjSXFpczg2X05kZUs4a0VHUzFBVzduc010dmZ3?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": -0.08,
+   "indice": -0.077,
    "n": 80,
    "alta": 8,
    "baixa": 24,
@@ -1150,6 +1150,13 @@
      "data": "2026-12-23T14:44+00:00",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNam5tbFFOZ0dHbFZHYWhOOEtoYlFaVHQ2RzB1NVJTWmhmdkVkRnp5OHM3VWtPcVlPa3ZhSm02Zk8tQWh5dmxLWXVDSkZnOXVmNzBzcHo1ak1rY0xEdFJJeXhsU1plandSeWtnM3BaUV84ZXRPNEhoS2pmcG50T2o1RExHempXOUR4bmphNExucE1KWThlRjQwQ1ZGcjNUMzNzbzRzNFNR?oc=5",
      "sinal": 1
+    },
+    {
+     "t": "PIB dos EUA sobe 4,3% no 3º trimestre, com resiliência dos consumidores e investimentos em IA",
+     "fonte": "CNN Brasil",
+     "data": "2026-12-23T14:09+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXZoUUx1Y3hVRnR3LUlSYXFMVDJ6TFdGb1VNRkNtc1RKd3hGM0gtMThnNkZITldtMnFDVnFqRDloNVhfOWlJLWlGaG1pTU4yYWpfejVncjVBdmVmUzlWdkpCNE1DVXdLaDNHOWNSLUhwOVNJTElVT2ljSFhlNGp2ZUJlUXo3d19iVC1QenBOUjRZN1FjNVBMeG5NZGZPV0dfcXNJTTRWeEZNZWNUWHBhekk3R2sxYXBMTjU3dnlPUkN4dw?oc=5",
+     "sinal": 0
     },
     {
      "t": "PIB brasileiro deve crescer de forma moderada em 2027, com juros altos e endividamento limitando a economia, avalia professor da FECAP",
@@ -1696,22 +1703,29 @@
      "data": "2026-12-17T12:11+00:00",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd1RnQzFzRlBxclFMYWdkTk9hWEotUG9iajZHMFpZbjdsUFdOa3BKVFRuSWF2dEtMZ3l1SkozOFBxcUpOWDVEU0o2eHZXanB5NHpXUEI3U2ROcHRRSWVIeWprSFEzNzluZXFiazAxRWFNOGFfM3ZHUXh3ZXlsMEpXMURmVWYwZXdlN01EZjV1MHFKZVdjaXRWS1NoYmFYSjFHWk5xYU9xR0pzVjluR2w5WjlfYmc0dzQ?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Banco Central corta projeção de crescimento do PIB de 2027 pela metade",
-     "fonte": "SBT News",
-     "data": "2026-12-17T11:12+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTJ5RWJiLWY3LVc1Y1pMUXUzYjkzU0xzN0h4c04xQ3oyLXhrcGw2RERSWVdGYl9OQUljOVRLdlJ5bllkYnBSYWtULVVhcVZZYjJLMmtZTWxWZmJuV0o5WVY1MWd3aG5ZcVZxVXBmYklQZEJXTmdVQUZGTV95aWFFb3pjdGVMZ0NWdlh6X1E4MHNFVUtJdWhvdWVOdkRUdWpMOGZNTGVvbXg3NWstMWhjZzNjRjg?oc=5",
-     "sinal": 0
     }
    ]
   },
   "cambio": {
-   "indice": -0.163,
+   "indice": -0.196,
    "n": 80,
    "alta": 3,
-   "baixa": 15,
+   "baixa": 16,
    "itens": [
+    {
+     "t": "Dólar recua a R$ 5,65 no último pregão antes do feriado de Natal",
+     "fonte": "Campo Grande News",
+     "data": "2026-12-23T23:21+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZG5Sbm9NSzFRVG5meVhwR1N0dXFNNlhnMk5UbldlOXluOWVPVnhyTy0taEE2Q1A2ZmRIN1RhSmE0Y2pVaG9oN2hiVHpNVk93ZExiZS0wZy1McWJ1cVVVTXpBcms4RkU4OTZZakhZaEZhRlJrSDIxWng4SnRZUThXbE5RTDBLQlFvMWRpWkVWTzlwWHppTXNLVWp0MzgtbU9WYUEyX2M2MzVWQk0?oc=5",
+     "sinal": -1
+    },
+    {
+     "t": "DÓLAR FECHA EM LEVE QUEDA A R$ 5,64 APÓS DADOS DE INFLAÇÃO",
+     "fonte": "Bahia Econômica",
+     "data": "2026-12-23T23:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDE3YzFxMWlsNjhqcWRJZ0x6YnpmSGpWRUxHM01XS0RaVGVreE8yaHZLR1JIOEc5b0pJZzAyVURLUnJuNFQ0WHNYU3JoUEtVRXNYb3dzRHJpLXloM2tvb0FUV0RRbk94ei1PeWJFaGU4MExmZlhkS19zMXRKUjlWQXBDUTdoN21BVHBDVWNnM1l5d3lqYTVPcGtxdElUblFKa2pNcUMxeUhxLTNXQTg2ZkJzVQ?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Dólar fecha em queda e Ibovespa sobe após anúncio da equipe econômica de Trabuco",
      "fonte": "Vero Notícias",
@@ -1755,6 +1769,20 @@
      "sinal": -1
     },
     {
+     "t": "Ibovespa sobe com equipe de Trabuco e chega ao Natal perto dos 167 mil pontos",
+     "fonte": "InfoMoney",
+     "data": "2026-12-23T21:34+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVh3LWpEUTVGWUdfZUpCcUZ3eWNnSXpZN09lTFVwSEdiS2o3c1ZpSHlkT21WSFB0QmdBd2FidDdJTHh5T19xT1dCNlBTY3k0THQ2Sy1jWHNqNWlxMDhNZGkzekQ1bl9mS0dWU3lNcER3MjNKZXVKSHpMcWxXVHZwY3Frc3g3cHNjWW1QX241aw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar fecha em queda de 0,26% a R$ 5,6453 nesta quarta-feira (23/12)",
+     "fonte": "Jovem Pan",
+     "data": "2026-12-23T21:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rMl9kRV9aSUw2VGdJSHA5M2NaNVBYbWs2em83QzFUUXhiY3Q5TWk1VWJjanVRaXJmUkFHVklmZFFONGlnZmV5RmpNUm9CTHVsTjlLZkRZcWpmV2RYRnBBN21QdTVlRWs?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "Dólar fecha a R$ 5,648 com leve queda, e Ibovespa sobe 0,63% com otimismo sobre equipe econômica",
      "fonte": "OREPORTER.COM",
      "data": "2026-12-23T21:30+00:00",
@@ -1769,11 +1797,25 @@
      "sinal": 0
     },
     {
+     "t": "Dólar fecha em queda e encerra último pregão antes do Natal a R$ 5,648",
+     "fonte": "Diário de São Paulo",
+     "data": "2026-12-23T21:12+00:00",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPazJRbHJBQVZrUDBSRDVVSmFzMEJaZE84enFlY3ljSGxYeTgwZ2tDRmtZWWVyb09DSzg4ZldTT2cwN0RvRTQ5V0JHR3V5eGZFTzFmdEFZYVc4U2w4QzdoNUJNa3FIejI3cVFTcWtaQ3p1eEswT0ZldFdXSU5YQlR4LTN2eEFnTElUQ3NXODl6RmxZV0tvbktTV2dYLUtEV21JdmFiZUNmRzl3R2pXUFV1LWJn0gG3AUFVX3lxTE9DYWdIeFhQRHUtRl9ERU9VZHFsVFduVkpmWW41eDc5VzdnLXN0QV9RZmNzNGQ5cnI4YkhZcktqTXJoYXpRMmRwa0V0dFlYbXBiWTBLRmlxX1gzNE1UR0lYMDJNUFJXU0VqN1RfTG9pemxjX3NnWV90TllqN3FPbEhkZkUwcmppazMxMnBBVHZzcUNDMGxpVUg2X3hOb0oyd3BtRzN4aTRMUW1XX0hqcTFNcGliYmJrOA?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "Dólar recua a R$ 5,64 após Trabuco confirmar nomes da equipe econômica de 2027",
      "fonte": "BPMoney",
      "data": "2026-12-23T20:43+00:00",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3lKSHVhVVJmYlRVS2dyLV8wMW9TY2dybjI5WXBOZkYyR21FVXBkdlNVdzN6ZURxN2FKTEpLU1FVZDJfMk9OZk9qT3Ffc0tFYVJHT1E2dmQ0WmxNdy1qQUJGZUx4NFN4elpyV29IM3dTa1ZPRTgxclpCM014SThSZ2NYX3M?oc=5",
      "sinal": -1
+    },
+    {
+     "t": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica",
+     "fonte": "InfoMoney",
+     "data": "2026-12-23T20:32+00:00",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHB5V1FUWmwyRm4yQTdzcXVCQ2toZWF3T3JGLU9FMFVfTTRJMXFjSXNPSjd5QkRNX0VFWm0zbkFwakNIT2R4R0NoZmhKT0ZIVHhEbnM3RmJ5aEZwZ0NHTjlSWXhaQTVta2ZGeHFKTDcwNExwTE9MTThtVUZWc1RSRFJvTDRZMDkwcnoySHc5SjRfdE9qVU1jX3ROZS3SAaIBQVVfeXFMTmZGaEtoMF9rbWM5blpiMlRkbGdhVlp6Ry1tc0RTSF9tWFBRUERvQS1HRGJuRjhTSHhFenBBTGU0OVBoQV9LMC15UTN2b1RFbGxVc2dsalFPUk9BZVFRMzVSZHFRRVdzZ2hDNnp3bVdkLW9hdkQ0bkNuRGJVMGZtV01MejdpUmRzMHNZU0wzdjFqMExkTklhXzRkVG5jSzRIMnhR?oc=5",
+     "sinal": 0
     },
     {
      "t": "Dólar fecha em queda de 0,13% após Lula anunciar ministros",
@@ -1839,6 +1881,13 @@
      "sinal": 0
     },
     {
+     "t": "Bolsa fecha em alta após anúncio da equipe econômica de Trabuco; dólar cai a R$ 5,65",
+     "fonte": "Folha de S.Paulo",
+     "data": "2026-12-23T12:43+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1pVQ1gzd0tVVG1TZ25OYjFCd3UwMmVhLV9UOHlVUmVCeWhBckE3ZHczSFBPNHUxYWZEaU8teGFUMTZnRjZSUDQ3QUQxZjMwMEplcXkwcEdBMkphTTZ5ODE5amo3a3R0NVZTSnVCZlc5SXltdFZ0cmhZZ1l1R0c4WkdsVXhDSGJ0YlB2TEd2dkF2RmFPcDVVNXd3RVliMTFmNE5kS002RHBXekVqN21lY0VlREl4QW9Da3pLemVhdUxtdnczSGlFNzc2UldLR01rX2lhbFdsQTZ6Q0JhYkE?oc=5",
+     "sinal": -1
+    },
+    {
      "t": "Ibovespa fecha em alta após anúncio de novos nomes na Fazenda; dólar fecha a R$ 5,64",
      "fonte": "CNN Brasil",
      "data": "2026-12-23T12:31+00:00",
@@ -1858,6 +1907,13 @@
      "data": "2026-12-23T12:02+00:00",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTXpyRHFvbm1adFUxb3c1eDhOUVM3WUx6cjJROFRiMmNER0thSDc1aGNRUzdWM3Q1RHYtUHFydTRRQktWQkprOTBMcDB5anU1ejRsQjV5bklLWldJcnU4OVdMc3FSQQ?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Dólar fecha em queda de 0,10%, a R$ 5,6476, após anúncio de nova equipe econômica de Trabuco; Ibovespa sobe 0,63%",
+     "fonte": "G1",
+     "data": "2026-12-23T12:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwbkllamFDMXNxV01fQWthTTBPdHd2T0JGLV9OMEJvbmxOcGQzTjU1RXBZbnV5elhIRnRERU1UM0FIZUhMb3lpb01MbWlJZl9kTUFTR3laSUVOWGttTnNYSUgtY01yUktyclJIMnpoR3FGOFkyZm5HcdIBhwFBVV95cUxPSzVMSjNHdENHWEQyYXJJRndHXzNzRTcySlFmM2lfakZJcWJJLXBmNEhoSTh3d01JeExaamtIQVV4U2VoTXVfa3FtMTZBb0pJdExLb0RHdDZmZTZLV2RMMThFOFNLd0FnQ3l6UHVZbk9RbGFYa0VYaDdrTnN4djlWcExidDFqbGc?oc=5",
+     "sinal": -1
     },
     {
      "t": "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
@@ -1885,6 +1941,20 @@
      "fonte": "TV Sim Brasil",
      "data": "2026-12-23T06:37+00:00",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMkNKLXpSYjltNkYxdGtJUXA2Qm41UFVydVZZcG1XSzB1WGhSTzVpVnN1VlhvdjNWc1EtZS1PYTJ2SVJJQ19yZ1JQRDhmUU5oNnV6Y3ZiLWNoMjFSNk9hU2NWUm9CMEFpeEVldEo2ek1GZ0VRc2E5X0NZRDY1dmhpaEZpeTdNMGRsWWEyMlE1dGhGTEdfd2lqZ1htdFh0dGc?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "QI para AUD: Converta Quantum Inu em Dólar australiano | Preço ao vivo de QI em AUD",
+     "fonte": "MEXC",
+     "data": "2026-12-23T00:06+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NX3V6MXVrRF9iajhVdl9JSmF2S1E0cFk1SVMyY2lWZzM1aHFWWE9LVjJjWEJDUFRxaG1LQzVxVGJhTmhqN3V4Z01XS0xZU0Zv?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Converter 1000 USD (Dolar dos Estados Unidos) em BTC (Bitcoin)",
+     "fonte": "Bybit",
+     "data": "2026-12-23T00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XVGNQXzRXb2lJVWgtcmR1SzJzYzVDdVlXdWlWSWhQaVFucXRSSEVybEpVQXJQNzhCTzd4a0Y4aGxhT01GbDlLVDhiNmxIbkxVRFhPUDYtLUJMb3VqeFVxcl93?oc=5",
      "sinal": 0
     },
     {
@@ -2201,76 +2271,6 @@
      "data": "2026-12-22T00:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8teXp0eHdyMkQzTW9kRzZDSWVnY2Z1ZDd2SGNkWkJOamNqc3MtcWRlV2JfWFJ2V0NwSnFvQUNjNFNKR3VpQnBsbTkyYV9wcnVSY3NLSGxzVlVvbFk0aVk4?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Dólar fecha a R$ 5,656, e Ibovespa dispara 1,41% puxado por Petrobras e bancos",
-     "fonte": "OREPORTER.COM",
-     "data": "2026-12-21T23:55+00:00",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmZRWF95cnViQ3dqWndXNTNXTjJZV3F6T0lDaHQzSi1wZ1E4aFhSWUNhSE05R01TT0pxR0pBUUZEaGxMNUxibXZTMzZFRWVmaE9QdmNnS3RTekJtRUdKWExwbE85aEIycWNTY2Z2NDk3NjlfV1RHZm54bmk1UDRXZTlVRkh3LVdQaHdqWUlBSWxkSFlfN1Q5NkJPWmQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar comercial fecha a R$ 5,66 com adiamento da reforma tributária",
-     "fonte": "Campo Grande News",
-     "data": "2026-12-21T23:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc09kOHdfTFRVdms1VUtwV3Y5V2lhUzA1WmU2X3Q1Y0RkQkNnNjl1Y191czc3dUNJTXlZOWFYd3B3Tk5PVEZuUVQ0WGZyNmZiazlZV29WWk5GMUpBRWZIY0FxbzV1RlNfM2xIU3BhX3hPM1JjQWxpV3VldThEbXhPb3VJMHI3QzJJRHlDMXJEWkNqb2o4anpuZnBMaDZtMG9vRDlHd1dxVWdFTDNEenZj?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Ibovespa sobe acompanhando exterior; dólar fecha estável em dia de liquidez reduzida",
-     "fonte": "TradingView",
-     "data": "2026-12-21T22:57+00:00",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GRElPNFZhVTVHWkx2dmpwOEdMczZKZ21na3l5RGkwRTBnX2RJUGpxa3l4SnJVQm50dUxlUzRMRENVcmVtaklsQ3dHQ3E3QzBRaktjdktsODR0Y0pTN0dGWTYtYWtkcGFkN3QyQW1WdV82Ql9iYlBv?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar fecha em leve queda a R$ 5,65 e Ibovespa avança 1,41%",
-     "fonte": "Vero Notícias",
-     "data": "2026-12-21T22:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUzJvTTByY3VYanNTSmVmc283aHY1V29XRnBHLUczOVg0YW1zaWJuSDhsX25IMEY0S3RUaVFnYkRXeXdzODVkZHJyWFVfWnRoNGhES3F2MlZMSXpfWldRS2RjUDRZOXlueW51emItaUtLMGJ2MWZ4cm5RazZaVjAwTEVrejNoNW04TElvWHNXU3hoY3Bt?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar recua a R$ 5,65 com menor liquidez no mercado antes do Natal",
-     "fonte": "Brasil 247",
-     "data": "2026-12-21T22:32+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb1ZYUF9rdkhYeUo3MkZOT0g0RnZWb0ZCTWNVUWdTQnVVUU9hV3dfOTk3aFFKVTlWcGdIb0dpTENBTk5OM0ZuSzAxR0VNNFZSUmZDRjZYamJuZEhwSkhYbDdXTFdmTVFrYlNBNFBDQ0JHZGZHQkc1OWNEc0RPQk1kTDJ1c1VzMWpEcTJFczIwUTJJZVpSVHhpVnR3VnlfUlR1WGc?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Ibovespa sobe com apoio da Petrobras e bolsas no exterior; dólar fecha a R$ 5,65",
-     "fonte": "Vanguarda do Norte",
-     "data": "2026-12-21T22:31+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEpseHpFaUNRaDJoZnVZSFNPSEFTUF9wTEJ0NllhVmZ6alFoN1cyZjhfZlY0VmpUck56MUpvSmFwSGNyWTlycG1RT010ZnRvTFZPZjhpbkZiUXp2RmV2QjNHNDRRLXBMZDBFREdSM200YTVrSnlKTmVqWGxFVWFnUHpLclAwS2dLRnlQODFBN1d6d1ROejh3c1BQaU80MjRWMnM4LUs5ZWRPVjdNNmt6a3lnX0xrLWxvZENV?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Bitcoin hoje: criptomoeda cai em 24 horas e fica no patamar dos US$ 44 mil",
-     "fonte": "Revista Fórum",
-     "data": "2026-12-21T22:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBobmd6WjNGQmZVMlZtQW0yUnlpc3dWMmY0bG4teHF5Y1NSZUM5bmt1LTVPQU8yWm5PbVp1RjlWTUx1eVZ5SlRJaTJpaVVieERSQWRndU9jZE92VFJSeHRCajFEenVhTFdQNHRuazZadXNoVXlPcVE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar fecha em queda a R$ 5,65 com influência externa e bancos",
-     "fonte": "Correio do Povo",
-     "data": "2026-12-21T22:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRm1wNFBoZWVsQk9KR2s1QXBtQWlBMVdqWmZ6M2FtajI3Y0lWR1VieEdwU2RfWmtPd0M3d2hIT09fUjlWb2VkLUs2YVd1aUwzdHNxa054UFNIb2ZHSml5U2w0WEhpRzlOdGlmOHpNM3loMGNIQU12Qm1Ya2JRVDlqTy04MGV3NnRwUkpweERXTmxfd21oZ2xxT3R3MkpOZUkzb255QjhrZVBFZGU3SEt5eFhGNUY2amlrb3g0UmR0S09Sak1E?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Ibovespa fecha em alta de 1,41% com otimismo no exterior; dólar cai a R$ 5,65",
-     "fonte": "Exame",
-     "data": "2026-12-21T21:41+00:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82X1pFbFQ4XzF6N2pPR1Bubk1GQURJelBaSVd4WnpVUUJMZUwzNENGM1dIOFVucnpRRE5uYWtZXzNqdnBwUVRJQnphWUcxME5uRHRvQk8tV050WHBfR1o0azRrR1RDNnJmaF9J?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Dólar fecha em queda de 0,58% a R$ 5,6451 nesta segunda-feira (21/12)",
-     "fonte": "Jovem Pan",
-     "data": "2026-12-21T21:32+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DeFZpZ2tUZDJLOWtORE9mMkYwZlhoREk4NWVDTFV3RHN4VzlzMkRJbjZDZV9sbm9ueWoxRVRLQXFVWkhtbV9tcW9HdUtqc1g5dmxqdG9pRkdVSU1DNXN1UUI1aExxMWc?oc=5",
-     "sinal": -1
     }
    ]
   },
