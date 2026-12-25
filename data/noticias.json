@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-25T05:51+00:00",
+ "atualizado": "2026-12-25T13:37+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.44,
+   "indice": 0.428,
    "n": 80,
-   "alta": 37,
+   "alta": 36,
    "baixa": 1,
    "itens": [
     {
@@ -394,6 +394,13 @@
      "sinal": 1
     },
     {
+     "t": "Petrobras estica até 30 de junho a avaliação dos preços da gasolina e do diesel de 2026",
+     "fonte": "Petrosolgas",
+     "data": "2026-12-23T13:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sS1hqUEdJTzdhWE1yQ1hHSy00aVlZTW90ejdudFREZTRCRFF1UEJuQ2RsaFJncjdab0tzNW5fMGdheFBrRXY2ek0xZ3pSYk54aHdDYmtzVlV3MUx4WVc3cDkwN3I1dkhXSDFib0xNWVZPcnM?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta",
      "fonte": "Brasil de Fato",
      "data": "2026-12-23T13:47+00:00",
@@ -560,22 +567,36 @@
      "data": "2026-12-23T12:43+00:00",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc1pVQ1gzd0tVVG1TZ25OYjFCd3UwMmVhLV9UOHlVUmVCeWhBckE3ZHczSFBPNHUxYWZEaU8teGFUMTZnRjZSUDQ3QUQxZjMwMEplcXkwcEdBMkphTTZ5ODE5amo3a3R0NVZTSnVCZlc5SXltdFZ0cmhZZ1l1R0c4WkdsVXhDSGJ0YlB2TEd2dkF2RmFPcDVVNXd3RVliMTFmNE5kS002RHBXekVqN21lY0VlREl4QW9Da3pLemVhdUxtdnczSGlFNzc2UldLR01rX2lhbFdsQTZ6Q0JhYkE?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Prévia da Inflação Acelera para 0,67% em Dezembro e Fecha 2026 em 5,08%",
-     "fonte": "Forbes Brasil",
-     "data": "2026-12-23T12:40+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1pEbVZvVElBYm1VM25jNXVWb0JhZmlLZXQtYndWdnVSaTROdElpT3Nna1Zva0NjZlUwRFZUcUM1enJhNEdSQXFTOFJRRV96VF96LXJJemc0WDJCSVE3cnVoN1R6ZzRzUWNiVFc5VER3M1VQdDAtN1dyYWxSZVozOWZGOEZSeUJYeTB4OVp4cUVDX1FlNXZQX1BiS0s5a3NQT194MnAtZw?oc=5",
-     "sinal": 1
     }
    ]
   },
   "selic": {
-   "indice": -0.025,
+   "indice": -0.023,
    "n": 80,
    "alta": 2,
    "baixa": 3,
    "itens": [
+    {
+     "t": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027?",
+     "fonte": "InfoMoney",
+     "data": "2026-12-25T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaW9qbldYQl9nY254RGd0QjAzYmhhZ1AwanlsZkY3VTFkb1BHQUVMSzl3YzBjX1NzSXdvUmNfNjZjVXBvcEcyYWpOcWRyXzdsb1h4dVJNRzlqeU5DbEtjYzhpR0Itam1VcEx6WXdpVWJDYjg3anVUN3poc1VEUEU3UWNKTEtOZDM5MGxVdFNFeENpbFpUS0ZrY1lMcEZ3eWxFV2tGdkRSQ0HSAa4BQVVfeXFMTlJRem5KRVFVV0l4d3NzeVpaa2hWUVp2OHdaaVlBN012emVvc3hEQnYtblBRVmJySldaeW9LWXZsZl9mTzBtNk9rV0xVUFFGdno5TzVRX1haR1J0R3IxWGpyZy1YY3RMaHMydDVGY0FrMnJkQ3RZbHBxMS1udl9zUjF1WkkxYnNIbm1VSHpPZEY3Tk0zeWZKTmw4dnJ3ZzFRX3FDRUpjX2pEbXl2TzlB?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Juro real acumulado em 12 meses (+8,90% a.a.)",
+     "fonte": "PIRANOT",
+     "data": "2026-12-25T07:34+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxMkxfNmxrM1pWdWVZVjFNa3FfRnF5TTlibGJhakpfREF6WW5fOU1qek9fTXJRYVgzd0lJOG5qdFhmNnhYWmh5bnhtZWFXVG9TWnlkWGdJTnZzWVRoOEgyNF9faWhGMU1i?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Treasuries fecham mistos com foco em alta de juros do Fed em 2027",
+     "fonte": "Agora Litoral",
+     "data": "2026-12-25T00:35+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmhkck8tQy1wNjZtSnVqcGZwRmVfLWpUNnBrWVltUzBTVFBjTklfYXpkQUp4VzliRUZmN2NmRm11MW9pSFRtTjBiTWEwYlRDTS0zTWo4YS1TTlFyUkdqNlI2Z0FGV3IzUERnNnE2QmlHRUhsa3VWY044ZmNTNldGTmNXZzJISTV2Njc0N1dSMmhJWDdrenRWZ1Vxc3VYSWhVTE1zSmlPMEhObkNHVmVMel9lenFQVVM2eTZhRUhjZEw3UQ?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Copom corta Selic para 14,75% e inicia ciclo de queda - BNT",
      "fonte": "BNT - Boca no Trombone",
@@ -777,6 +798,13 @@
      "fonte": "TV Sim Brasil",
      "data": "2026-12-21T22:59+00:00",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUktDbXBkZHA1VFJwRmVJRWJLRV9aR1FHYmRTLUVWV0wwQm5YX1ZsbDFZWG1YSnhrOExaNVo0VWlKcnBPMGNOc3F3dVdRUWtndjNQaGh0SXdScjFfdGxDWHFqbHRXNDFEYVZ5ODVTMnV1ZFhWczVoZk5iQWpjSkthNHpTMERTUDF5XzFmVjE0bWxwRnB2TnhiaS1uR1lRV3lyOE9aVlFNRkRYYWR6SVNvLUdJWEl2QQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Juros futuros encerram dia perto da estabilidade com liquidez reduzida",
+     "fonte": "boca.com.br",
+     "data": "2026-12-21T21:51+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTMwNmFzc0pBbk5Jd21xejU1Z1lVd1k4SEt6a2l1dGJmcEFyUThvWWxJTV9PSWdSYkIyNEpKQ3ZZRW01WkdfbHZvd09VbnBTMU1DLTZnWS1OcVM3UnUxQURmYk1TNXB6dXBtMHprMDQ2OVdvd3luUVEyRlBSM0dWb3BDRQ?oc=5",
      "sinal": 0
     },
     {
@@ -1107,43 +1135,22 @@
      "data": "2026-12-21T06:26+00:00",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUFhVX1JEaWFFYUYzQmJGX3NjX2FrTkEyZUlCenZhVDJoZ1dEeEdXLWJyWUhHY2NXN0ZxNFc5enlVTTdramZlLTVXOW1jT0dfQnlmLUhFU3E4Q2NPTy1LRUhWemRnb1NkREZybFhtNUdVSWs5Qk9nVGZtVnZOSXY2NVN6Zl8?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Haddad admite possível recessão técnica no 4º mandato de Lula e critica juros",
-     "fonte": "sentidohorario.com.br",
-     "data": "2026-12-20T23:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVYzOUMxNTk4S1ZfaEYwclRGNXZVLUoxTF9XemQ5cHAxSjlZNmtIX19BNXkyNjJsOTR5R1VQbFZoa3NTUHNJZmVfRFNlNUNYcHptUFB2VWNxbWUxMXZfZl8zaVFPTi1ZbmFoLUhaZS0yU3FJbWVsSWxRcTlZSEFjd0pidXZNNTk3MzBHWFNJRl8zS1lFYk81dFBldkpyUXVld2c3NXNDbk9QX1h1?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Juros brasileiros recuam em meio a risco econômico",
-     "fonte": "Claudio Dantas",
-     "data": "2026-12-20T14:54+00:00",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1scFVUTV9yckNKbnQ4QWVpbGVsNnMtaVZpRHR0a3RHRFQtQl9jUXBXQjhkZ3I3UDBxMXdXMzdFem5fTUVVYUtidm5PaURMTmpuaTZQSzJ4TVJpUXBOQUNXeVhQZER6M3NUZ2NDeUJhNEg?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Em entrevista à Folha, Haddad deixa claro que está na pista para 2030",
-     "fonte": "Revista Fórum",
-     "data": "2026-12-20T10:44+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSFludVpEMUNfZ3VfTHJZYVkwbVhvMmREaG9NRHdkb3R1RWRMbWZCWHFXb2xKc2JBRWVZQlNBakRGcFVwb1BodWlvVVpLVllCT3FfaVM5S2dRSWtLU0pzVnhvNnJLdHRKRWdFcnEwczA5c2tpMGlUVmQzS1lVTEFmc0k5dWhsd05rdVlGUm9sME5vZ3RQZ2lvbW5GYWRPMFl5c21GSEJHTFRxQQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "BC sinaliza que os bancos continuarão sendo privilegiados no governo Lula 4",
-     "fonte": "Tribuna da Internet",
-     "data": "2026-12-20T10:01+00:00",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYnJ5b0twY3JWM1pETmszQU53N2V0cU96ZG9JcGc5T3F0NHZUbDVLUVBKSkhwb2xtRnZub3RCNVJEY3hBandBLWd0bzJ5b3hjVmliRXI1dXFEZEJhX3FqN25qSTc0Y0ZhMl9hVU1MSHl6R0lmWnVuZjBjQlZoaW1xMGlRU2xMWVFYczltaXhldzNJODAycTljbmEwVWVldGQ4T3dWVHlMYU5sR2JTRXJWYmlERWZZb29OT0lzdQ?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": -0.044,
-   "n": 77,
-   "alta": 11,
-   "baixa": 20,
+   "indice": -0.04,
+   "n": 74,
+   "alta": 10,
+   "baixa": 19,
    "itens": [
+    {
+     "t": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
+     "fonte": "Valor Econômico",
+     "data": "2026-12-25T11:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS09MaWdMMllva2tTVk9xQndXa0lkTy12RTZ6UEZXdmlPNmtRRVpJZ014d0ZTYTluREZvMXlKUlpLNmZtRjZERk5EcFRWTktYRnBwZ2dWSkF2cXE5bWkyNFVRb0VBc1FvNXhFTVAwMXpLNDluNzJ2MXdUYzBNR2xYMVl5UzVnVDRiVHhJRzhpdndlNG1Wdy1TSXVaQmFqQWZ0Q2JfNzRhN2pwaG1ybjZBeTFDWksxcFVxOE9QNVZJbkw3NmtvelNCVklrVm5BMll3NG5Bd2puLXJ3QWFSNVMwSER30gHwAUFVX3lxTE5DZkNOTVBNQzFGT29lY2M3VDdmVlI5THdTVVFCYlc4aFEwM2pRUlZHSnVQXzEwUUxneVNDeERDMURobHllODNNR2dqb3VkbHNvLVVBdW8tbVR4VHROcndqSFBLUk5IZkJZWFJGOFpuYjFicHhrT1dPaXFUXzd4OGQ1WWRTUUdnLUxIMlkxWmhEMUJaVUJYZTdhYnRrSDMtN3pxeTd1aGFBVE5uMWhOaFpBcWg5cmVjSW5XSDdoTUcxeFF1OUkweUZtc3o5cFhTcmNqX3NGRVV1RmdYWmVjNzNOUUZ2UjdpWHliTmc0OVlnUA?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Economia em 2027: mercado prevê inflação alta e risco de recessão",
      "fonte": "NCNews",
@@ -1215,6 +1222,13 @@
      "sinal": 0
     },
     {
+     "t": "Resenha Regional",
+     "fonte": "InvesTalk",
+     "data": "2026-12-23T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4LTFSdkNJeDdpUUxHdUxkVENSdzltaDZISVhWVDJZR2k4Yi00ZXVUVE5FYjdIbGI1M0x4TVhSN3lPVzc0Ny1QV1FPS3JJaXl4REhvdVZSdUc1UVZMOW5oNVZJbmFzYkRCUFM0TTdlQQ?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7%",
      "fonte": "Portal do Agronegócio",
      "data": "2026-12-22T20:30+00:00",
@@ -1233,6 +1247,13 @@
      "fonte": "radiocidadesc.com.br",
      "data": "2026-12-22T16:28+00:00",
      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYnE2WW9WbktDM3hINjNlNlhZWHF5MUdfR3ZjOWlLaUpYQmRwUDFsOGY5OFR5c2xDc3ZEWmtSa3RyQmJiV0puZnJUUFJIU0NMUzgteEQ1Sm50WWY2UXNOSzZWSUJlbWl4NWFGYldwdDA3ajAtTV8tWUI3WGNTNElsUnVQNVRCbWRpUEo0djNBb0c1T0RZX2R1OUlqR0Q0WDloSTZpQWxWTTNIbXh0bHdCbFVPTllWb2VKWG1uZjVFakFtRjRUZFBzeWtYX3ZGb0hMWFRzcw?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Banco Central corta projeção do PIB de 2027 para 0,7%, prevê inflação acima da meta",
+     "fonte": "cenarium",
+     "data": "2026-12-22T16:06+00:00",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJqLXg3R28yNEVlQXZBSVdFOHBlUm1qWEc2MFZyTUZrcm1ZUHUzQU43MV9wUTZHdkdialR1QnNYWnFRMHZXbjdsWXNCRzc5ZlZCNmRHVV9HcGdyX0JwbFpZZzJtaGZfV3RnMTFDSGxkbGJRNFEwTFN5czZVR2hnQkQ5QkdVbTMwOHlyOU9WSGk2bEc2d3h5UERYX1RmNlh0dTIzQUhuNFNiZHh2X3o3Wkhn?oc=5",
      "sinal": 0
     },
     {
@@ -1283,6 +1304,13 @@
      "data": "2026-12-21T22:54+00:00",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXRxcXNBRjNWZEgzNS1CTnNVN1JoREpWcEJSWGVBSDlPRUpEc0VaYUFpTzFfSEFZTklSQ0hWck5PUWNiN3BNaFlMb2tYc0hDNFlldFUySTRMY1UxMDNxTkZlQXVaMUZ3UU9JbXpjOHZEZXBsdnlxZ2QwdTRObVBacUlVbTJpTk9FSUF0Z09YUHc4eE1qSENTNEgxekhUWUZBVm1kWUJIdXdsSlpQSFlQeDdONWE?oc=5",
      "sinal": -1
+    },
+    {
+     "t": "Boletim Focus eleva inflação para 2027 e reduz juros e PIB",
+     "fonte": "Agora Litoral",
+     "data": "2026-12-21T21:36+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXo5ZjJSa1pjTm9JQ1NDQng4ZXRIUVdUMG9jcFBBenRaajNNZU5TeXU5UVloU2V3ZkpmNmNaN3dEamwyT1o1S0tvOWRGaGxHX2JmbHZlU3NmVDFubm43YUw5WmdYbndCUjlqZTNLcGVmdFl1ODdLVWRfeHFNMU1yZDAtUkFraUUxVVphMWl1OF9sanlxUjRHYnBRRnBmNXdyS1luZkJPYXhBdw?oc=5",
+     "sinal": 0
     },
     {
      "t": "PIB gaúcho fica estável no 3º trimestre de 2026",
@@ -1390,6 +1418,13 @@
      "sinal": 1
     },
     {
+     "t": "Boletim Focus: mercado revisa juros e PIB para 2027, inflação sobe",
+     "fonte": "Rádio Itatiaia",
+     "data": "2026-12-21T12:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORUNnWWpQamFOS29ja2ljYlp4WGZRRHpJQVFzaWJ0aS1OQ3U3a2RiZ1NSZUpIdEZfbWhxWDloSU56M3ZpQlRYQnhGaDBielFnUHVMWjVUVHVSSElJeTdKR0lIRnViTVhsZUdVYTNyOC1aRG9UbVBYd25YLTdxUktCb0VoWTZJUE8tdHgyeGVR?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "MERCADO MONITORA INFLAÇÃO E PIB DOS EUA EM SEMANA DE NATAL",
      "fonte": "Bahia Econômica",
      "data": "2026-12-21T12:47+00:00",
@@ -1408,6 +1443,13 @@
      "fonte": "Brasil 247",
      "data": "2026-12-21T12:06+00:00",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM095ZnpTNzJlNml6ZkdxNkd0dzdOS3FGS0tLdV9YakFidDNSelBCR1RFdGlMVzhzU0JINGdGcGJmN04wSHhJbUNkWVhHZEZwTW9wTHp2M0xxR1hKQ1NPcVczT2VDVm1td2dNdVdzYXBIRy1HalFFQmQ2WDI2VzFyVHppMk40ay1mVXh6cHk4ZVc1OGFFSEszYXVMRTc1U3AzSWVIUXVRU1dQdHNx?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Focus reduz previsão do PIB e eleva inflação para 2027",
+     "fonte": "Correio do Povo Penedo",
+     "data": "2026-12-21T12:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWltbGRrUWg4MEVkMTRlYjh6V2t1cVRXeG9fQjhDTUw0d2l6SzdwcHVjWERRNjNGc3VFanNtVWZDTWl6b2NDbi1BeTBzc0Z4dHBwZkduYUNHNGVMa0tfaXg1VlVReUdqRlZRa09aUU1yVm5ta0VXcHFKTDFEYVlpVWZMOXF2aDNnUnYzVndtWTd3WVFXU0FFUU82ZThsQm1DNV91Yzk0a0Y?oc=5",
      "sinal": 0
     },
     {
@@ -1619,69 +1661,6 @@
      "data": "2026-12-18T14:14+00:00",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOd1BCWDVxNFYweXVGYzUyZEFkMmNtTF9SM0Mxek4tUFZOWEhBdmpWckJFMzdlZUREZzVyQmdZNnF4R1hVVUxabjRPWUJRRUdGUFh1bWlnUFVfSXhWT2U4bm5McEdtel9sN1VJR21xaWI2QmdRS2dlaHY1X1UyYnZQcUdnZE52UHk2bV9Eclp0Q01XM0d4MldEbGN6TU5ITThXR3NGNTRTaUlfWUU3R3E5RDRvUmdRelg2N3RHcjluaDhqYzZ0M3FCM2V3?oc=5",
      "sinal": -1
-    },
-    {
-     "t": "Brasil projeta desaceleração econômica em 20...",
-     "fonte": "BNamericas",
-     "data": "2026-12-18T12:49+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa09NWnlCWWFWaHZKbk5BcUZETERmejNsV3BxbVV5VXdQTHBnREZ3VTFIMFhUZVZXdDdiS19JdGtpZ05NZV9pcWM4bXNXS0NtSjFnRmtVclFPdmdfY2RnMGJuRWFsTlF4dVBuR0FRNXVscHZpZmtielNrakhkMjJCRUJCckVfQjlCTmE0cUdtdGljUHk5Zm9TS0p3b3dybGZCSHVxMjVqSF9PYnp6QWJwOFVNUjViZFpiMTdFeWMtOTlrN1Jfc2dj?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Paraná registra PIB superior a R$ 800 bilhões",
-     "fonte": "Correio do Povo do Paraná",
-     "data": "2026-12-18T12:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeTdDMjUybzJwTEd6anlidThoMkZQQ3dXdXJQQ0xEM2t5cU0tQmZhYno4OFo0bUZETTduSTdzMkF5dHEycmo5RG1fdTg5MlJpZVBsZmc4dVZJY1c4bC1DN2tKcE5PQ1hLNVcyY0FCZ1lWWWxST0dWaDc1MWtvRlR0VU40N3hyQkRTeXFFV0FfUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Presidente da Faesp diz que agronegócio não pode ser o vilão da conta fiscal do Brasil",
-     "fonte": "bra1.com.br",
-     "data": "2026-12-18T10:31+00:00",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMHNJSUZBOExnVk41am94U2dNbHdLb0FhTHhWQ0hEcENMbzN6aE5ta2NYSTF3TnpVdHVsVjE3ajZsWm5GNWpGSE82eVJXRFVYUW9ZVlJFZXNoa0QtdlZ6R3VTME4wYllrOFlMa2hybkNyNUVmY2MzUzZ6VlR2REVhU3BsRmZDUVd5TkZVdk1SV0FHMnlRLXM3bnhXZ1BGSVFQNHJIWjJTMXNFQ3ZmcHluc3JJb3RPYXhfTEFMdzJhVGZ4WW02YzNPdk5EMHg?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Juros elevados e desequilíbrio fiscal ameaçam crescimento da economia em 2027",
-     "fonte": "technibus.com.br",
-     "data": "2026-12-18T09:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZG5zQ2IxbWJPam9qM1VSS3NIVVlISTE4ODNWWUVEdXNCSVNEeGRCbi1RUy03OTdtUk4yTlBycTZZMGdZMXdMRExCd19SQUtXbDBHT1M3QjlZWnl1QTFiMjF4ZDhzSW9kTzNla3hyeTZKUW40UlU2OEJlbGlITl9iYTcxS0MteFFsaC1heGwzT1NKQ0I4eWxWWkN1eURMUUhSOVo0aGZuQ1lZdTgwVEpBemZzdw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Economia da Bahia deve crescer 1,6% em 2027 e superar média nacional, projeta FIEB",
-     "fonte": "Tribuna da Bahia",
-     "data": "2026-12-18T09:15+00:00",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNclktNFh3d19JcjhESnRIMWtuS3VrcUpqMklHV2l3N3EwcEp3LUFudkZFeTZzWWRnMzMtTEM0dDNicEhmeWZ2TzlBM1BUYXlhVGE4TDRUZndmR1U4S1Y5M0FaV3RHdi1UNEZLd09ZV25qSnA5MGFoRTh2bFdQYlAwOG9PUmx2TjdhZ19Fd2JhYllfQkxscjVKNm5NWmtJellzR1VKXzJQVmZGYjE3QlFjT29WVXBDU01xOVBtSQ?oc=5",
-     "sinal": 1
-    },
-    {
-     "t": "Banco Central corta pela metade a projeção de crescimento do PIB para 2027",
-     "fonte": "Jornal Noroeste",
-     "data": "2026-12-18T09:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQ21Qcm9TRlVnZzN4VnF6blcyd0k2ZmlDM1BiQjc1bF9jdXJOd2ZrLU5SSnoyTkJFSktRbTBhUS1aWlUtaVJqTU5xYWlqS04wTWZKMEZ4T2xWaW1lZmJRQldKcHNlWVYxTzZrTGRiSEdrUWZpUDhDWHo3RVQ0Zl9wS2RycHlxb3dBcDNLMFZsUjJBZ296MXg1bXMtUHc1cU1mQTNVMHdrNlZOa3I0VHVaWDFKMm9tM1NTTDNnR0c1RHBRbGpzbnh0RlpB?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Painel Macro",
-     "fonte": "InvesTalk",
-     "data": "2026-12-18T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yejJzQ2Uwb2F1UHpnMGlGQ0xXQWhHbU1vX1VSbjAwSHRHOHU3ODRSYlNyUkJlVndCaEc5Z0t3Z1Bvcl9JWVc1UDlxMjdBUmh6SjBHRUxYOG96Slljd2JwSlVjRFlXVEJ4Qmc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "IBC-Br sobe 0,1% em outubro, dentro do esperado",
-     "fonte": "ativovirtual.com.br",
-     "data": "2026-12-18T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMUxYMjlXWDVOMGVKdFZOWU5abUt0UVNTS1RGQmFSWkhBWEM3WmRKOVlmMHZmbXZId09udE9KRG1nU2djcDhIRnBTVXpmVHNZZzZhcXg5TjQ0U0xEMW4yYm1Cc0ZLV3pGRVJBdl8wY3VaRDNrakktaUs1dUU3XzV4b2pLUWpWYUlVejlLRFhQaGdfYUdMRkE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Market Update | Resumo Semanal dos Mercados",
-     "fonte": "InvesTalk",
-     "data": "2026-12-18T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqOTdnZFN3TUpoU19WY1p6MGJ6VVJMdmt5NzN1U1gtanV1d294azd4S2hKQUQxS2t5Q184dDVNN1dVY0ZHaWc4MkZyWUpyajFnengyVWxwOTBtTU1JZVlic1g0OXk3azBfTjdN?oc=5",
-     "sinal": 0
     }
    ]
   },
@@ -2049,6 +2028,13 @@
      "sinal": 0
     },
     {
+     "t": "Euro para real: converta EUR em BRL com a cotação de hoje",
+     "fonte": "Remessa Online",
+     "data": "2026-12-22T23:17+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54TUszUTRZN2VXZF96bVU3c21OLXdFYmdLbEdwcElneVZyWnIwTXo0RWJKaWRQOUNNelRJSERNRkYzYzNYVVY5b1BuZ3NFLXpJUGxNRUhreFVGbjZadF9DTmZPX2VscWxad0E?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Dólar fecha a R$ 5,65 com mercado à espera de dados de inflação no Brasil e nos EUA",
      "fonte": "Canal MyNews",
      "data": "2026-12-22T23:00+00:00",
@@ -2243,21 +2229,14 @@
      "data": "2026-12-22T19:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xWVAwa0RLQkV4ZXM4UENydlVTX3RzeWxBNHlCaWowTm5OcUJMU0JyZWZPSmoyLVRka09xRkdhUVFjU09jZUpfWm0tM09MaFFkWVFfZGZLLUo?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Renda fixa em dólar fecha 2026 bastante atrativa; saiba quais títulos dos EUA pagam mais",
-     "fonte": "Investidor10",
-     "data": "2026-12-22T18:39+00:00",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnlWeGZsSXZjM2pkSTJCOE01bWJVRGpkRUwzR1YzSWZqU012WkFhUDdXajkwWTVfRWFCX0NqV092MEI4WFJXMEMyUmFaTmtIdzRfc1AyMGxVZklpMFR1X0U1aVZHUG1aSXFib1VYRUVkSVJRXy0zbnp1MERVaGliMVRxR3hLcmhpNzhqZnFTbWhrcVlNbkNRREJySDVFMlR2S1BzR3FISkFQWmhFM3V0Q29RcTJQLV9xSE4zS25oQklpdVBzRmlYdVh2LW7SAdIBQVVfeXFMTndPN3NLTmQyRmstS0lFOG1teEVQTVZmZmJMeWZ2dUE2Z0Q2OG50eUpicWpDZVUwZy14OUUyVG5HNDlSWkdFSG5GWFRERF9CdTVLdHlHNnB6V0NpaksycThQLW1Ea3B6bXYxaUFXX0RCQkVNak5jbk85UXBJNEF4Vm5LdGp3dzVIMTlIU0VXV1R0NERraTVsNW5fSE1nWFRtc2hWZEtiS3IxSUpXTERSTll5V21IYWstRC1LcjJiMnNfd0llYWZOekNlOHdtOUp3Z0R3?oc=5",
-     "sinal": 0
     }
    ]
   },
   "fiscal": {
-   "indice": -0.272,
-   "n": 31,
+   "indice": -0.274,
+   "n": 26,
    "alta": 3,
-   "baixa": 10,
+   "baixa": 9,
    "itens": [
     {
      "t": "Reforma tributária e ajuste fiscal: para quem vai o presente de Natal?",
@@ -2344,6 +2323,13 @@
      "sinal": 0
     },
     {
+     "t": "Opinião - Samuel Pessôa: A dívida indexada",
+     "fonte": "Folha de S.Paulo",
+     "data": "2026-12-20T02:10+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjFObnlrTG8yU2c1UW9xbm96M0pMOHZpQTN0ZEVoOFdta2hTSlJlZW43UDkzZ2g4MmM0cEM3LWMtT3E1MnBkTmlCNHI1VktLQzQtOG5nbVdHTnB2enpLT1NJTWlkaEliWEhNTEJibmQwUnRBTlc5RENvVzJWcTZyMTlRV0VjRTljOFE?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Corta de quem tem menos, gasta com quem tem mais: Mais privilégios ao Congresso em meio à discussão de cortes de gastos.",
      "fonte": "Euclides da Cunha",
      "data": "2026-12-19T17:57+00:00",
@@ -2362,6 +2348,13 @@
      "fonte": "Portal Revista Kdea 360",
      "data": "2026-12-18T23:27+00:00",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGlLNFE4b21pVFY2NHVzeXlmMTJKYnF3VjdoaDdhUzJQZ1Q4T0RIX0hySTBhSDhfSFg5aEtWZVVtcDc4RnB3SDlDQkRucEZRRmhmZFFPMW9mcXZBWHlFV1RjQTZ6dkh5VUYtcEhzTXc1VHVqVjNhRVB6cGFsNEdnOENvUjRGMjREaXdQY0tyRXR5NXRJS1FN?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Dólar cai e Ibovespa fecha estável em meio a oscilações do mercado financeiro",
+     "fonte": "Metrô News Jornal",
+     "data": "2026-12-18T23:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQby1lZ3hWdTZ0NUg5aHk1NFFDYjlrdWc5OE1hMi1yY2xiVWFBNDRQMmtldlU0dTNJVXN1LVc5Z1NXZFdmbm56Q25LaHBUMEdnQmdrZFNhNHhFWHJnRWo1Qkp3TXI0Ti1KWVd5cnpILXhYN1MwQkctSWZRanI3TlNtVlM4bUVYOWhETEFLYVlqODZhRHV1dkJVN2JJUHFOcHVMWHp2QU5n?oc=5",
      "sinal": 0
     },
     {
@@ -2425,55 +2418,6 @@
      "fonte": "InfoMoney",
      "data": "2026-12-18T14:30+00:00",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXJ3SlV6c0ozLUlBakZ3YjZKZDVuRkFLUjdQeHN0Vi1UZk5ROWFsTlVzQ1g4cXBfMk5vY1JkUXI0a0NfZ0VEUGNHSVpEbmNUNWY2Vml4UkFqeV9KMm00M2FDVTBLMGlTcXJqTXRjVGdka0l1SlV2clA5WXFzTU9oSG01djhiQlU4YWNZNkFjbHNFRjduU0FXM3NYeDBmNWlJ0gGmAUFVX3lxTE8zMUMxNzBKeWRDUHcxRDg2NGZ5WnBmUEVuMUN5SUhoS3ByWG5TbDR6YW1YTXQ0WjdnUC1yM2RqbXlzaVhRZzNNSUEzd3F5WWJZc3BOZy1oQ2tnSVFaZldtMWcwdkpyTVYwSXJoMURFc29LUWtuQXFsNFoyZWN1cDQ5QTZ3Rm53dXVxNVBpSUlrRjVXQWFVVnJyZjAyUElobG5XSURnLVE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Orçamento bilionário: emendas parlamentares chegam a R$ 68,7 bilhões em 2027; veja onde o dinheiro será ap...",
-     "fonte": "BNews RN",
-     "data": "2026-12-18T11:43+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVWxzVFM0Z2Q3RDlxT0xKMS0xeUprN25KZzk2RHFMUFh6Nkk5VGl0VFEyWUx1X25EamdFZDI2MWJPZEg0eFlUSlNVMHhlRDFuaF9ZN0EtV2pKZktfRTRoSnZCb1dBcVJITW5BZS1faWxyT1VBYU14QXRCd3ROMTYyRkd3YzB1bnFtRVBET1pKY2lkbDZ5ejB2cWVWa2V3c0VIZ2M5YWtYdnRRQzBLclljbEJGQ2toNzg3X282Rkl0RjlBWjk5cnJXNG1GaWh6QUU4OFFrdC13ZXJGZzlQaFJtNGNqUFBqMUJCaTNhOTc4ONIB9AFBVV95cUxONGZjaDNBZEJLa0plenMtN3F4cmlYcWFqaS1lTGlaLWZfYjJ3WHRPTzEyUTZQVktXcUNUVUZGUDQ4VGNKV3VqQkI4cUdOb25OTFB1eVowQVU1TldlLTE2aFdtNldHcmZKLWRFckZacV9mYkpRZVZGVVZSQlFtbkdzM2pEODNOMEpIb2theXhabVFZS1BZVHNta2w3azdYRmJEUEpiTXRtR2Y2Tlc1Qk1kR3MzX0ppUUtIY1IwWHZKazRpSzNaeGpMdUZGQWZPOVJTMFNHTjd1QUd5YWkyS0VVc0ttTkU3a21ST1VpNDhiU1NSSHB3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Orçamento de 2027 é aprovado com recorde de R$ 68,7 bi em emendas parlamentares",
-     "fonte": "18 Horas | Rádio Mix Manaus",
-     "data": "2026-12-18T11:19+00:00",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajBSaFo3NmpScnlTQlNTWm9WY0pfOUFkRmJrYl9sQ0hPMjhLQUlkT1VhTmxlaWlJUkkwWlM1Qk5hZ25YLUZ2M1lhbmhLWUF4YzVqWGVvMVFEMWlsRHJfVE1fNmV5MTNTZzYzcUFDWThkQVZUN2ZPZUVCdE0yS3BGQ0l2cFdhbHJ6al9sZXZWTzdMZkluaHZjWUsyNkI4UHZuaEFWcFg4OFdZQU12?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Congresso aprova Orçamento de 2027 com recorde em emendas",
-     "fonte": "Pleno.News",
-     "data": "2026-12-18T10:31+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0R3UG9JY1Y5c2t2Wl82UnZMRVpWS3BQOUZTUTlSdWIwd0tSU0lQc1JROU9QdVIzWVV0cnNjeDVnQnpjRlNVM3RQMTM2OFpKV3R0N2NxV09IWXZNVXBhQUp2UFl4aXpVQVl0Q19MNDRuWVJXV3dZOGc4cG81LUpKUGZTYlF0cnRyRjZBRFJEX1ZVOGRWQVptdGdqSTE3V3NLRGdTbzFxV2dMZw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Congresso aprova Orçamento de 2027 com quase R$ 69 bilhões em emendas parlamentares",
-     "fonte": "InfoMoney",
-     "data": "2026-12-18T10:23+00:00",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT1o0VjBHaW8wYlYyV0ZFN2dibjFDbFJ5dGUyczI1Skgtamd2dEFzNlh5LXh4QTJ0UmVxMVVkMjNRTkc5bVotQ1JWMGRjSlB2UWl3aF9NRVlZUWNlc0NpSW5aTV9ha2JUQmc2SEZiVExvQ1o0WktTUERhMjRBUFNfbzNUaEFxcXpIcW5kNlozczdNelQxQzFoUzNIcTdSLVF3S0hJWmpRTi1oUF9nOGNDVVdRNEVNMTdWOW8ydDV30gHDAUFVX3lxTFA1Z0JGei1nc25YV1owX0VfVFo3SUpTdXlfQUlMLVJieXU4cEpqTnJlWV9XSFlWRVJ0VGNFa3k1Unp0NFRjRnl3ZDViVUExanZXWWRKM1RIa0RkSjNJOXBteHI1c2VPbUYyS1BWWDBfV1RndWZwcy0wbW1ycFBycHh4eVc2Q19DaDQxdmVHUzd1TmFYTnNSNnFVTDZEc2xieWxKeFRaZHBfekR6SnFuYmpPV1VybWN4UkZidVZGWWR4RHdCdw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "LDO: Congresso blinda fundo partidário, preserva emendas e flexibiliza ajuste fiscal",
-     "fonte": "UOL Economia",
-     "data": "2026-12-18T10:09+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUHlWWV9hbW5vczdZQkJpdWsyNjczcHFOWDF4Uzdyb3JqeFE0NHF4UjYwbjdvQ05Ec1R6SS1qUmZVbG5VdEdITk5YcG5RZnUzdkxhNFd6c1RQSVZuQ3Y0WkFTYlY3NWhSMDBfQnFhNDZyZVFHdzdLZUl2T21PZ05lOUlvODR5SnhwTVNlSml4TkVLU2gzY1VBLV8wbkEzSjFCMkRmWHY3Wk5UV25TYnlHVTBOODNBZ3JFWlVnbUxvcXdrMHRsME1maDFsbDI5bUN0SkZoSU1xUHFBT0RsSnlrTmhYLW1odw?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Congresso aprova Orçamento para 2027 com R$ 69 bi em emendas; texto vai à sanção",
-     "fonte": "Tribuna do Sertão",
-     "data": "2026-12-18T10:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdlZWcm9zS0wxV3lkcTNYOHBNdGRGNXVONW1zR1FOV2RZRm5BUlhUMGhZa3lISW1nTTJKLUUxUnJXVWstQmlwUWNuM2xoTmpYNjBFaVZxbXp3RjdqRDZRT3hOU3BxMGJCOGVYRzFFQXZuazJYVDJ1TmlRdlFaWjVjREJqcExrNVlmYXU0aXNWS0Uyd2FxaFpMWlo2di1PX2ttYkIwc1VXMWxNOWtPQUZJdWpLcmQ0ZE1WZGVpczFvbTRWQ0xJQ0pxckxyWjU3cjRWQmNLUQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas parlamentares",
-     "fonte": "Portal 98 FM Natal",
-     "data": "2026-12-18T09:42+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUDRrQ0RRZV9HMkV4bHR5UG5pWU8tSC01X1l0dFNnc243TUNjdGd5V2dTVlByZzZNLUhXVlNwZ3ZlcEdpSTNJaXdpU0l5QmtaVDhHOVF5TllhSXAtWHlJWktKbnktTWZnS0FpN29RcTBsemdQb2pMMFdWZmlJTzV3MFhjblZZN0ZnYkVPSGcyX21kNGpDZHlRWDZaR2xRaWFDdlpjeDZn?oc=5",
      "sinal": 0
     }
    ]
