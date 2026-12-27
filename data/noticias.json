@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-27T01:28+00:00",
+ "atualizado": "2026-12-27T08:44+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
-   "indice": 0.257,
+   "indice": 0.244,
    "n": 80,
-   "alta": 28,
+   "alta": 27,
    "baixa": 2,
    "itens": [
     {
@@ -55,6 +55,13 @@
      "fonte": "MSN",
      "data": "2026-12-26T09:04+00:00",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPLTZvcnZvaWh6b056dWZFZTNFNV9ONWNLZGd0OV9vSGJHcXR0QU1ZUjZ4YjA1YjZtdGdpOHhCS2JCQmZEVXd1MzI3NS1POHV2QTAzazctYm01eG41REFqdWZKTVZkZEI2bE5UbldZWldqM1NhYjAyRXppQW05X1ZDTl85RGxHcWZWbzhGV3JSYmlOTzFyYkc0M1RKOS00MkdIa3oyLWEtaXJDT3NQcXd6TjNzSUZTbTJjX0dGU3dmVzFGS3BLWUhWM2RjS2x2d0hoaFhBcXl4LXI3RTgtNHdfU2p3OA?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Paraguai projeta crescer 5%, ante 1,7% do Brasil",
+     "fonte": "Real News",
+     "data": "2026-12-26T04:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1ek84X3BpZjJnR09DZFFXb0tKR2JvT2JFUE1YVVRSOGJDMGVPUUhKNXhOMmk4cXhRdkhkbmN4Z3Nhd0VQeE5HQXlLLWIwdnBrUC1aR2tnUXpxSFllbHA5MVoxWm5FekRLRnc?oc=5",
      "sinal": 0
     },
     {
@@ -560,22 +567,29 @@
      "data": "2026-12-23T13:32+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Cinco das nove classes de despesas do IPCA-15 aceleraram em dezembro",
-     "fonte": "Valor Econômico",
-     "data": "2026-12-23T13:30+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYVNxbm91aVRMWk4yR2hnOFdMQkljX3JIeVBTallnYkNSWEx4WFY5Y2VGd2FlR2RYaHpQcktrb0hWQmdodGpYYS10N0d5anBvMGFNSEJ1ZkxJTW12ZXFPSTg0SUVUbklGMjdEMGJkOEN5clFnMDNXWlR6VjFSdWR0d1daQndhbXdGb19Lam4zX1lwT09oZngyMkhFQkRvNW5HdDNzSmMwUTZkanZJcHFSUXZkUXFHQzl0Qk83cjlKdGVYQdIB0AFBVV95cUxOY3JOZDFlRHZGN1dHWFIxOFVMSnBmTTdTQ3JaZzRZbXBGNlU5TlhGdEcyS2poS2w3d21UV0xtWDc5Nmstbm5SbUw4MTRQN1pQTE5iWk5aUEx4c3g2M3AyekRIazNkVlJKVDdGNTR3djNObDRDNUFmOEF4eFhDMUZ6aU82TVgxSkJrRUtQaEZUOGJVMlA4SzhCcWxBLWxORVJJeExVb1lxLXNUcnA2SEZydXA4RkR2SHVCbWNDZUpuS2M0R2l4OUI3M3MzLTRnS2RL?oc=5",
-     "sinal": 1
     }
    ]
   },
   "selic": {
-   "indice": 0.012,
+   "indice": 0.014,
    "n": 80,
-   "alta": 3,
-   "baixa": 4,
+   "alta": 4,
+   "baixa": 5,
    "itens": [
+    {
+     "t": "IPCA de serviços sobe e Copom mantém Selic em 13,75% - BNT",
+     "fonte": "BNT - Boca no Trombone",
+     "data": "2026-12-27T07:39+00:00",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeUdxODlveHBMYkU1QjhVOFdJQVI1NGVXZ0xuVE1MdENuRVhrNUgxWERFVk9tdmZQZS00REpzNEdCTEtaMHpNRTJXdmlZVWVsSzJRazBncmh5VDNuN0JMaV80YmgtV00zRVI3UTN4cmdpNFRFQ3UwUEFqTnB5WkticQ?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "Inflação persistente pode adiar corte da Selic em 2027 - BNT",
+     "fonte": "BNT - Boca no Trombone",
+     "data": "2026-12-27T03:04+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPem54WG00MnRZd04ybktXZ19WSjNMWGlaSmwyMDhuOVhKUF9XaEVRRTdtT1JBUC1vRTJfVWd6ZjFjMGhhQl9TNEczbVpZTUlnbFU0UmJseVg4Q1BsUkJtU05kRGxlNEE5MUMwR21KNXJGZEFWckY4dXZYR2ozWmF5SVRLMG53clk?oc=5",
+     "sinal": -1
+    },
     {
      "t": "Trabuco assume Fazenda em 2027 com dívida em 83,7% do PIB",
      "fonte": "Guia do Investidor",
@@ -826,6 +840,13 @@
      "fonte": "Bom Dia Mercado",
      "data": "2026-12-23T08:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVDh2REZEcXZsaEMydEN2dFAta00xdnJEOXo3WHVLQzl3TUV2MDRzeTFDUm1iSUkya19wdHprS3lteUk2ZXNYWXpEVm5GQV82NzJYVkNENXctcjl5T05sNTMyUmlWbmIzVlUxNUhMSjJYOGMwdjZfdkNyN3JwdHZoSmVOOGNweGJDX2MyUWUta3JSSHc2SFQtWQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "IBOV sobe 1,39%: o que mudou com a Selic?",
+     "fonte": "Acionista.com.br",
+     "data": "2026-12-23T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6bEJWTnJOTzhjVUEwdURvdVQ1Q3lOS3NzSzFreWFhZXdwVWJwaWktdXhyWjc2NmtWUTRZR3dJOTlCbWdmaGZqczFMTllwSnRBUnF6dFhoVGRDYjc0dnVFaHhpSnBlLVowYWZILTU1czM?oc=5",
      "sinal": 0
     },
     {
@@ -1081,6 +1102,13 @@
      "sinal": 0
     },
     {
+     "t": "Mercado prevê inflação maior e juros menores em 2027",
+     "fonte": "Amazonas1",
+     "data": "2026-12-21T14:50+00:00",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQm81SlhTMTgzZFBqNkdiSkRvZU9sZTBZaGMwYmtqWXprQ0tRejlmNm05ZExObGFjLXAwLWwxMzBxdWVEU1Z2UHRWa0hpQXhueW1wX01FUDEtcF91S2xYdmktbzViNGc2eUZKZDg3NW5oMThtLVpNWm1hNkoyMEpOYk9jVTc?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Mercado eleva projeção de inflação para 2027 e reduz estimativa da Selic",
      "fonte": "83 Agora",
      "data": "2026-12-21T14:37+00:00",
@@ -1107,45 +1135,38 @@
      "data": "2026-12-21T14:10+00:00",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGdIZ29pQjd1eENXenJ1S1dnZGV0LUFldGx1LW8yZHFUUXdSSWlYYWZGN2hMOVMtVWgtek90ZUJZMkNpbXdIODhEcVhoZWs5eFJwLTZBd2RXTC02QUpmLWFwQ2NFVjA2M0VESXFGZXYwQkhpdEN3N1lyM0hGbFRRQ2wwU21naEVDNFZtZF8zeUhmanN2ODQ5MFRLVmQzMlVqUlNvU1ZyYjBWYW1G?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Mercado eleva projeção de inflação para 2027 e reduz previsão da Selic",
-     "fonte": "Tribuna do Sertão",
-     "data": "2026-12-21T13:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc09YWnNlYmJsNWI4MG1XSDlBNE9CNXVRblc5VWprT0xQWUtSOTJCZzJtRGZmNllEaXdqWjlDWTJjYmwtckRNM0ZrQ1RLbDVTTlZYc2YwOWRhVXNOWFhTbU5HUXJPbzdNLXFPUEZqUDFHOFJTQkthdE5iTFdIVU5NZzF6M2hJQy1aeHdUOTZBQmpWRmF0cFJJNXhnZnJ3YVkwbHZOVThGVGZSY0steXJmVGE1VkNDQnA0Z05IbU5HS1pvaGdnN2RkX2d3?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-     "fonte": "Agência Brasil",
-     "data": "2026-12-21T13:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS2NtU1gyeGhSRmx2OC1DSGJaanlkMmtkMmZfYXFyaGRaSUdIcWt2Nm5udlExTTNBQ3NSQkZtNnM2Y1JQWVVpZFIwUm9TaHdXRGVKVlhNRzNvVC11blBtM2I5am9TYk95Yjk4bmw3ZXk4ZEUyZmJmV0lqNGZtVGxUQS1McXZUcnBScWJMMlFkSnBveFNtNExfTXN0VnJzUEs2X3BaVEY5WjA4YWI0Nnlvb05obkNPbGNHRVdOdXQxaWd5QQ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Por que emprestar dinheiro ao brasil no longo prazo custa tão caro?",
-     "fonte": "Imirante.com",
-     "data": "2026-12-21T12:58+00:00",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUpoVWl0cmZQRnVCVjRpQUJKdFBTU01HcFRoVXd0TTJ3dF94aXI3eDNMOVV2MlByODF4Ym1QLXVyVDdjejFIUW55TFVaZnQ1dFVsbUtKbkQ3NU02bWVDWjdjTXRiVFAwQnBYamdtd0d3YXVKaFhaUWVGYVVqSjJ5RWQ5WVhDMkY5UE9fbjZwblhWemJKNlRyTE9LRVN1Mi1EX1F4QtIBqgFBVV95cUxOdTZKNmxnLWd2ekptbXdsOTZWWVZxRl9JR055RENhWDdpeVFLTkdtVkdaMkxBMV9sUEFlOTI0dERaQjNEdnhkS1hpX2xTd3FQcmxCYlV6Vkl0clo4TDVpMUVlallLNHhhczdSSWV4TDY5M0ZMNHJRSW0yRjdWSzQtSmRubXUzQTVQYUd0WEdReWFiNjluU3ZBU2o5OUFQSWdZNk5fUW5XOTVMZw?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Focus: Mercado Reduz Previsão da Selic para 12,75% em 2027",
-     "fonte": "Forbes Brasil",
-     "data": "2026-12-21T12:56+00:00",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeHdlYzhOOE9FYkJjRFdNczBKSFNFd0ZPZ1liQlpQSkpGM2s0MWNIcG8xVWl2bFFpSWk1aUptRUgwX2hjVkVJVmRKdVd6SmVIWDhDYTkyZTZDZjRxRmRiNE5jaUhCNzRUR0pDUlhYR3JUalNtZFFOVURmMlRTbW00N2dCOWExSkZfQ1V1V284cTdOUE8zUGR5ZHo3RnFWazct?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": 0.095,
-   "n": 75,
-   "alta": 12,
+   "indice": 0.147,
+   "n": 79,
+   "alta": 14,
    "baixa": 11,
    "itens": [
     {
+     "t": "Lula quer elevar taxa de investimento do Brasil a 21% do PIB para acelerar crescimento econômico",
+     "fonte": "Gazeta Mercantil",
+     "data": "2026-12-27T08:26+00:00",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1bkNrS0dpeEo3R3Z6RkJ4akNSU094SXpTc29fWXFCUWFLbk90Nmx2ODAwMTh0Slh6aWJVbDJWWWhZenhuUl9IekV2S3RHRHZwZzBFcVlQMnhpaXptemxidG8zN2lCU1ZhQjBLMy1wZDZqSGxISEU0S1BwTG1kT0U?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Lula defende ampliação dos investimentos para 21% do PIB brasileiro - Portal IN",
+     "fonte": "Portal IN - Pompeu Vasconcelos",
+     "data": "2026-12-27T03:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWVZUb0p5N01SUDREb1FqV21HYktubjJ6UFh4V21pUnlrbVV2aVcwc3pqVi12QkJaVXpDWVl1RHdfeUtVQmliQ1NPd25TT0xmS2ZrSGMyMHd1R0tIVkhscEJhZGxaMWJKdW94UWYtMmtYeDI2UlNOWlVkMFdPOG50bktLdk1HWXJsSXh5QXhPTndPcG5udGJMRC1tUFhKakpITWQxZ2REVQ?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "China promete política fiscal “mais proativa e eficaz” para crescer em 2027",
+     "fonte": "Brasil 247",
+     "data": "2026-12-26T22:24+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQci1DRG54SUl6ZFFCRENWV3lXcVhHNVloOFgxQ1hOU0Y3cGw0ZW13ZVJDcjc2LWhMY0JsRGxPeF9WN2N6WWlRd0I1Vy1MRzVmRHlQNW1qY3k2bjJEa2ZKenhVb0xIUjdzdnRsWEtXa05zbVhDSURoMkxJNXBMQWlZOU5yNC1zSFVkbFRSSGMyZzhpMDBZNk9OMzNtS2dyR3JPNlJfNGJwYkVfdw?oc=5",
+     "sinal": 1
+    },
+    {
+     "t": "China promete política fiscal “proativa e eficaz” para crescer em 2027",
      "fonte": "Brasil 247",
      "data": "2026-12-26T22:24+00:00",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQci1DRG54SUl6ZFFCRENWV3lXcVhHNVloOFgxQ1hOU0Y3cGw0ZW13ZVJDcjc2LWhMY0JsRGxPeF9WN2N6WWlRd0I1Vy1MRzVmRHlQNW1qY3k2bjJEa2ZKenhVb0xIUjdzdnRsWEtXa05zbVhDSURoMkxJNXBMQWlZOU5yNC1zSFVkbFRSSGMyZzhpMDBZNk9OMzNtS2dyR3JPNlJfNGJwYkVfdw?oc=5",
@@ -1185,6 +1206,13 @@
      "data": "2026-12-26T10:58+00:00",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR3ltcE9TYlhEck1tNnFHVWZDRlJGUXZ0aFh5WEpSTXkxRm40SkZnaU5abXhwU09QdDcxSlRXYXlaRGZsS0x0YzVSTGptSVV0cjZFWEJvUUpHUElOTXlGSzRPdEE5QXYxS3ltRERpZklvNzNWT2hqd3BlOTZGVEV0aFo0bHVacjNnS0ExLUJVQW1uV2xqVER3V3MzN3ZKOXFKemd3empQbmMzWDFuZzZKUXhVNGE?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Paraguai projeta crescer 5%, ante 1,7% do Brasil",
+     "fonte": "Real News",
+     "data": "2026-12-26T04:25+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1ek84X3BpZjJnR09DZFFXb0tKR2JvT2JFUE1YVVRSOGJDMGVPUUhKNXhOMmk4cXhRdkhkbmN4Z3Nhd0VQeE5HQXlLLWIwdnBrUC1aR2tnUXpxSFllbHA5MVoxWm5FekRLRnc?oc=5",
+     "sinal": 1
     },
     {
      "t": "Brasil fica a cerca de US$ 12 bilhões de alcançar a nona maior economia do mundo",
@@ -1672,11 +1700,25 @@
    ]
   },
   "cambio": {
-   "indice": -0.293,
+   "indice": -0.277,
    "n": 80,
    "alta": 0,
    "baixa": 26,
    "itens": [
+    {
+     "t": "A ilusão da proteção cambial: como investir em dólar para salvar o patrimônio da inflação",
+     "fonte": "Estadão",
+     "data": "2026-12-27T08:30+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORUNDYm9EUUFOeTZGcUJmam9FT2pGei1yODFzX2ZYdTZKNGdBd29Ub29lU3RfeWhJQ3hMX2xVWUluMlp1SEdBNC04M3ppRm45Rko1bXZPY1hyc1ozaURyLThZM2VPeWFZYVFNUkd0a0ttNHVHcTVrU0s0YThxdHpVZmViV19WQmc4VVNQYkNOcFpwdm9JMzc4Y2xUS2RRaWtXU3ZfR2dUdFNja3BPLXpnclFsMXY5SjNIV0lSa2dUbUd1U2RpaFlnaEFjOGlzSHNiSDFpWXJ3ak15c08wVlN6ZUxpa0dEcm_SAewBQVVfeXFMTnF6TzJlYTVUX0VRd0pZY2ZobGlXaVkxbjFlS1JJb3g5MzdiWUNYNll3c1NwRFcyQ3JmWTVWQXNRNWhwNVZMV0M4dkVlUlg3Yk5iWVlQRGpKekdiM3Nlb2FoczVhX1Zjcjh4cXhkenBIVVVLTVZDcER1UlZpYUpBTFdWYzFpZGtxT0d6eDlQMm4xTmVTLVBrcVg3ZjRNaXdtcVNjLWZHaE96MzNLemktVG95R25DUkZyLWdPdWdWc1ZBU3NKMFYzVDNETXltcVFiYldjZGZVdm5Nak5zMVV4cHNqdGxSMG8xakxSWXU?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "$1 Trillion Dollar ($1T) - R$ 0,005285",
+     "fonte": "Bleap",
+     "data": "2026-12-27T01:38+00:00",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhX2ZZTGZQWV9ZQTBTcF9ETzREZE5uVDFtQzRwNGIySjNrN1lKVUdKaXNaSVJGMERvRzR2QWdpS0xEd0N3ODhSNHdUaWxxV21DN0wzQ1FyaXA5QnBmWEdVVjkxODR1ZHEzMnBlTEduV0VLdlNvbHRKVWtDRQ?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Dólar fecha a R$ 5,6492 antes do fim de semana - BNT",
      "fonte": "BNT - Boca no Trombone",
@@ -1735,6 +1777,13 @@
     },
     {
      "t": "Getnet vê pagamento em moeda estrangeira crescer cerca de 200%",
+     "fonte": "Live Marketing News",
+     "data": "2026-12-25T03:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHREWW9waEpMYl80U0RMRkhQeE1rbW5ieFhYNHk1VUVIbnJBeF9meXRzX25JaVhzbWRKNk9tWF9hYTlVNDN3M19ES2xiYjVFRTg4aGwzbzR4UGIweUhOM2xPTFJUVTNCSEJWTkRQMi1jNFItc3FjZ05MakhuYzAwSElwaXIwUUQtWkE?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Conversão de moedas cresce 200% na Getnet em 2026",
      "fonte": "Live Marketing News",
      "data": "2026-12-25T03:01+00:00",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSHREWW9waEpMYl80U0RMRkhQeE1rbW5ieFhYNHk1VUVIbnJBeF9meXRzX25JaVhzbWRKNk9tWF9hYTlVNDN3M19ES2xiYjVFRTg4aGwzbzR4UGIweUhOM2xPTFJUVTNCSEJWTkRQMi1jNFItc3FjZ05MakhuYzAwSElwaXIwUUQtWkE?oc=5",
@@ -2215,33 +2264,12 @@
      "data": "2026-12-23T11:20+00:00",
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQelptTElRd1ItRDBuZ0F0d1o5N0dhOHNZQVcyVGh3aU96QWFTTmxiWV9TMlpLM3VETzUzZ3pTam5wQk1iYWREMkpqLVY4Wjk2SkJIb0duZjJiLW1BaURpWXVhbzU1Nkp5SVJNSTBCV2gwOW5pYVZWWWIzUnpWdHdQRVlrbUl1Z2NzSGlWRU82ZkJzamdCVk9WRmtoZ1JGd0Z4bWg0em10SkFudmxrblpIdEFLa1NBLW53TXBIM2hld2p0NDBpdmVqZWNpM0ZfNEdvRkVEenJVa2tDNG1GZ1p4V2gyaUNkMWVHa19TS0JISE1TNm5kUHRhZWc5VnFyYS1ra0E?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Dólar hoje: cotação do dólar em tempo real",
-     "fonte": "Remessa Online",
-     "data": "2026-12-23T09:50+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jOTJvOVl5emRVbGhYY3NqQ1ZOeGliV0dBb1pCUGFjX2d5S2xNbWUtT2lFUlpVaE1SS1RGNHlXX3NHazJBTklPdkRGSmkyOU4xUFFqZGh5N2tqQ2ljcjJiUnYtVlI?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Informações Financeiras - Enfoque",
-     "fonte": "Enfoque - Informações Financeiras",
-     "data": "2026-12-23T08:47+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxPV0xGYTViR0xjZTJJM0FMa0lhWGZBemFHWXYyZmxFODlDNEZSeVVuUUNJZjJyVGhDRjZKSTAtdEhCYlU4UHYtRVNDMzFJS3RwcVlTd1ZhRFVFd2Q3VTd0SWdvbnF2eVliYll2RF9COVUyS1d3U2UzOFhEOXN2eHJWTE1ncHJWRUpGU3NuTUFfcHVDeXM2bXZjTEppSjFpdE1sSVBlUzlHRjBkUDJnRFZsU2tmeE1iT3RTY3B6ekIyYlVHWjJ3V1plRXJINFFYX2FSWHgzaEVFaC1XcTJ5NjRGYWpLSTM5YTBRcEE0ZFN0NnJUdGxmMXhxamY5Q1dCWEFLVkpONl9MWVR2TkgxUnRNMDJCeS01bWlRLVRSOFYzMWM0NXlWNENhaHRRUlNZUzl0OUNza3RfZFh0RXVzMDNpN0RheVNFd3RFaEZvNHFtQzRTeklxVHhVbVVhUzM2cXRZZXZJbGpHZUdONFlBNE1HWmxTazRDSklLaENWZmxyTnJiN0ZDbGF6R3lQOGJST0ZZXzNWN2w1aGNJWFJXTDE4Wm9xVFRMRlBudGJweERMV25yNEVUeXEyLW5OamhIZmNySUxQb08xaXRmbzY1dmNLQVVIYWZwN0s1ZHBVVXFSeEhZRG1odHY2NDdZeVJ5c2FwNUdfVWQ3QXJsRHY5MEE?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Aposta em juros altos nos EUA fortalece dólar global e impacta real em 2027",
-     "fonte": "UOL Economia",
-     "data": "2026-12-23T08:45+00:00",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjl5UGtlSnNVVnRVaVo4aGlVdzV4THcxSVEyS25XYlpFaVZTVzdfV3hfTHVFck0xWHhRSkhuYkFmXy04dlJBRl8xN3h4bXRCODRtbHE4bkRKSlhIcS1rRmdHUXNSb1N5UWtROVg3MHVyT0lKekJuTy1DdUVYMTRsSUtNanpCeWxoMmM5Tjl6YVphUnBkTnRuLUpXYw?oc=5",
-     "sinal": 0
     }
    ]
   },
   "fiscal": {
-   "indice": -0.07,
-   "n": 14,
+   "indice": -0.072,
+   "n": 13,
    "alta": 2,
    "baixa": 5,
    "itens": [
@@ -2334,13 +2362,6 @@
      "fonte": "Instagram",
      "data": "2026-12-20T12:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44SjRqS2h3dV9BbGl3ZmdmeXNPT3RHMEJlekM0YmVjbEF4SDg4NlRNNHNRUHRpMTc0eEZIM1k3amZaNUZJSjNZTFBwTkRFZHRoeExwZllB?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Opinião - Samuel Pessôa: A dívida indexada",
-     "fonte": "Folha de S.Paulo",
-     "data": "2026-12-20T02:10+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjFObnlrTG8yU2c1UW9xbm96M0pMOHZpQTN0ZEVoOFdta2hTSlJlZW43UDkzZ2g4MmM0cEM3LWMtT3E1MnBkTmlCNHI1VktLQzQtOG5nbVdHTnB2enpLT1NJTWlkaEliWEhNTEJibmQwUnRBTlc5RENvVzJWcTZyMTlRV0VjRTljOFE?oc=5",
      "sinal": 0
     }
    ]
