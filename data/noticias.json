@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T16:04+00:00",
+ "atualizado": "2026-12-27T20:38+00:00",
  "fonte": "Google News (RSS), últimos 7 dias",
  "indicadores": {
   "ipca": {
@@ -571,11 +571,18 @@
    ]
   },
   "selic": {
-   "indice": -0.029,
+   "indice": -0.028,
    "n": 80,
    "alta": 4,
    "baixa": 6,
    "itens": [
+    {
+     "t": "O quarto governo Lula e a difícil (e necessária) arte de governar, por Daniel Costa",
+     "fonte": "Jornal GGN",
+     "data": "2026-12-27T17:40+00:00",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczJ4eG9RV3phSUJfRXEtUjJrSXM1OWl1SEF0MF9WcWFLaVNHdlhSWjFPTU82b05QeVBZbXQwaTFhZ00wTC1UeHVBbTVKc2p0ejNucFE3TFlUczIxVzZwRUlWYkxub0VVQWFCam5jd0gySXJaaGJKaFFmMTJVQjRpWWE4VllLaHBVb2l5S2E4dEZlODRuS3QtZHlxWWlpaHh3?oc=5",
+     "sinal": 0
+    },
     {
      "t": "Inflação dos serviços resiste e dificulta novos cortes da Selic",
      "fonte": "O Cafezinho",
@@ -1128,22 +1135,22 @@
      "data": "2026-12-21T15:08+00:00",
      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZTNsTTJfNjZGbXZ5MjNiWnlOV3ZTN2kwVFVkazVsMXdQUHFzX1U2eEFDNndFbVRQM0Rpc0FLMWJKbnJNbFVEOVhFXy1oVTNrdU56dkdSV3c3aWxZMmRfZS1ZTDJISlJvaVdUNXlEc1FWY1BZMlF5MXlnWkNNUzBtbEFhWGhJOWNfWjF4OUhzOUhWak5fTzZUZGlKVmJrTFR4SHBlZlV4Q1FwUF9uREJXbUpBYlA4cUV3M3BRRW9CeHVfSVVEamVSRlJmbzR4SmdrbU5CZW5QNHNXNXRBbmVlRm54S21IaXlrYUVVWHlVeTluUTZwRDFxQ3VjTXYwaXUwTGRzcEFRTC04aknSAZoCQVVfeXFMT2ZDUVFpbkh4RFUteWJtclB3VWZRRWhGaWlhUHN6eUFyQ1lwTkduWTJsTFRWdWx6OE5pTG9DZE12bHpmSnN6ZXl4UTNhaFBBMmVHV2ZKQ2gybWstSlpSWFY4VGtKbFNTMkpPMjlNWXVtakYwMEZhT1JScGpjUGh3a3hwWEVoSHRBQUJOQXJfM3FwVnEwc2lENXFOSVBfN3JkSmVDZG5Ud0lMdWJXdDhMeVhYS05LNXREZFd6SDBUbzRRWGVDc2dfYnlrdVV0YWs1X2g4SnYxa083bE9heEhnbFNqM3Y3dHRXay1yYU80anRfRUFXRDhhU3BpOWFhR2ZTSUNISXBDYlRKSmo1a0VSR0RBZHVlb1FuYmNn?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Boletim Focus eleva projeção da inflação para 2027 e reduz estimativa para juros",
-     "fonte": "Araraquara News",
-     "data": "2026-12-21T14:51+00:00",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGJXc3VDMHFoOUQ2OGMxYkhWLWRDRElpcW51eDZYdjJVbnlVQy1hN0pIUHBObkFSazFGYlV1SFNGVU9QcTJKQW5mdGFXbU9TbmVBZm94NS1jUkNyY0stVFFZV2NhR21TazVWTDAxc0lSejJfWGpDb1ZSUlVmOU9jRWMtT0VkeE42TDlqaGJzWGRCNmZ3OGVrNXRZRkdYdmh6MThVeEdvWm9uRDVxMmplS3RNSkNxV21vSnVtWW1MQQ?oc=5",
-     "sinal": 0
     }
    ]
   },
   "pib": {
-   "indice": 0.041,
+   "indice": -0.001,
    "n": 80,
-   "alta": 13,
-   "baixa": 14,
+   "alta": 14,
+   "baixa": 15,
    "itens": [
+    {
+     "t": "Em recessão, Argentina registra estagnação econômica em outubro; comércio e indústria despencaram",
+     "fonte": "Três Passos News",
+     "data": "2026-12-27T17:03+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONUNtbUxmTGxMc2U2NVEyQi1XUl9CcHV6ZGY5S1JjNnRDbzV4NVNGWW5WWDVkazIxd3NrRk1SWWZiUWR3SzRKQ0YtRUIyaVhZQWlDeU9sVGRmTldfYnJjNEc4NE0yY0VvRC1wclB1QmprZFB6X0VhcGppclNqN3hkOVNzcGtzYnhiUFd3MW01UjlPblZpYWNWcmdvdUlHU3c0d3NnQ1RJWWJJMUtJVndRc1B2SWhzWTlQU3FFTWstSi1PS25vNmYzN19NbVIxdGV2Y3d5Y3Zkaw?oc=5",
+     "sinal": -1
+    },
     {
      "t": "O QUE ESPERAR DA ECONOMIA BRASILEIRA PARA 2027?",
      "fonte": "Portal North News",
@@ -1388,6 +1395,13 @@
      "data": "2026-12-23T08:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4LTFSdkNJeDdpUUxHdUxkVENSdzltaDZISVhWVDJZR2k4Yi00ZXVUVE5FYjdIbGI1M0x4TVhSN3lPVzc0Ny1QV1FPS3JJaXl4REhvdVZSdUc1UVZMOW5oNVZJbmFzYkRCUFM0TTdlQQ?oc=5",
      "sinal": 0
+    },
+    {
+     "t": "Economia brasileira 2027: Focus vê PIB fraco e inflação alta",
+     "fonte": "Acionista.com.br",
+     "data": "2026-12-23T08:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DcFdfd1FfanNwczhvR2t0SUd1OXVZN0hsTE9ydTlHM1ZxOWdSWjVEVUhqbXBpXzlqb25sa2tQVTl1ekFQUXNSR0lHZ2Jtc0lKZUxZRDBNbnpkbFI0amtTNTA5SFNuVFk?oc=5",
+     "sinal": -1
     },
     {
      "t": "Juros devem permanecer elevados por mais tempo, e Banco Central reduz previsão de crescimento do PIB de 2027 para 0,7%",
@@ -1642,6 +1656,13 @@
      "sinal": 0
     },
     {
+     "t": "Setor industrial projeta que o PIB deve crescer 0,5% em 2027",
+     "fonte": "Grupo AMANHÃ",
+     "data": "2026-12-21T12:49+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3ZtZUI1ZGNFYTdMMUNKUTB1Qm9yck1uRnl2Ul9DWHp0WlFINkJocEE0b2JvOExOT2hRM0h3WGtKTEhrelhNcmtOaHBNdnZPWi1mMVpkQ0RWVXhtN0VybFNRbW1kSkNoY1JFcTd3QjdCaHE3UUg3LVE4THRMMTdOTzZ6LTBqQzY4Y1E?oc=5",
+     "sinal": 1
+    },
+    {
      "t": "MERCADO MONITORA INFLAÇÃO E PIB DOS EUA EM SEMANA DE NATAL",
      "fonte": "Bahia Econômica",
      "data": "2026-12-21T12:47+00:00",
@@ -1682,32 +1703,11 @@
      "data": "2026-12-21T11:08+00:00",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDQ4aWZrU2xWMUJ0QnoxZWpqbWZja3B0MjU4MENLUTBuUDFSQTlWZjRWS20yQ0xZT3BmNHpNMGZZYmFxTDFMbnd1MTZTZ2lORmZPU2Z0a3B5VlE5bExmTUYxeW9pd2tpVHliYU01SGdsX0V0VmpFNTJLeXlGLVlUYVpVQXNHT0k5c0ZiZ0tPRHBCQjVUZklKY1lZaEp5TzBJOENXS3RGQnp0aTNmdEg3Nl9B?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Economia desacelera com força e retração do PIB em 2027 entra no radar",
-     "fonte": "Valor Econômico",
-     "data": "2026-12-21T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOTlOZnRLeVJvdDR2SDJ5UDZka0lSaVZIdWI0TmNZOFBqRTZJUW1weVZPSkRTRHR5dC1PbjRyMjVzeVJBa3JTRHdXcVRXSmVTbWJYN1NfbE80VGFCRkdPV3FsdEZINGxPWW1tQVRHc2JoVFN0eGZRNE5uMnBUWHRVVmdJbEUwRGU4M05aUG9iSWtLTjB0Snp4X3RnSUw5VGVPWDJzTWZNNjJPTGdBSm9FbE9YVW3SAcMBQVVfeXFMUEhQMWx2eGV4UG5nRW9PbXBEVkZ2bHF4dmNlalpwS09TZ3NuQ3hyTzl0dmZXMlpNUkh2ME1veXJaaWJ3QkZVRkh4emktMVhCbkYxSm9Pd3pkMFBqSVoyLVlPVmN3aWxTX3NpS29YNkV0U0ppOFZ1MG50eXF2bjJER3RrbE1DNnBnTEZhUEJqNkdXQWVVZFNrS0lXUkFOOHU3ZHFQS1FIaFE0dU9EVU9ubF9PQXdybXE4Yk9VdS1JWVhHcHJv?oc=5",
-     "sinal": -1
-    },
-    {
-     "t": "Focus - Relatório de Mercado",
-     "fonte": "Banco Central do Brasil",
-     "data": "2026-12-21T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNHZHNHRJV2lLSC1xR3FKb1BhbjN5dmZlN21NTGQzY2ZxSWpVWFJTQkk4blNhUWtPU1E3cGd1Mm5kWGl1UEdCVS15eVlCbFotU2c?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Banco do Brasil (BBAS3) pode subir cerca de 100% ou cair 45% após eleição, dependendo do cenário fiscal, diz Safra",
-     "fonte": "Money Times",
-     "data": "2026-12-21T08:00+00:00",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORHR0OUIwX3ZaSTM0ZmpnSXRzMDVwZ25NdFFvM3hULXRNbjIyOGJJeVlrRmNfRm1INkZMWTVuNkp6RVVCY0d6dUx6aHNkMnc2cjREZ1JVN20tOWtTdk1wbUktR25zMVI3SFBocl95a0dqdHdaQ3Y5SkU4RVRiTlp1NkpzZ1J2TGNqYU11ZWJ0Q0NHRGxlX1EycGYtenV2TXhkazV3Vm1WVWE4M1piZVhxOERHVTB3emR4cWd6XzFGSGprcS1aZUlsaDAtNldZbkE3?oc=5",
-     "sinal": 0
     }
    ]
   },
   "cambio": {
-   "indice": -0.254,
+   "indice": -0.246,
    "n": 80,
    "alta": 0,
    "baixa": 24,
@@ -1724,6 +1724,13 @@
      "fonte": "Bleap",
      "data": "2026-12-27T01:38+00:00",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhX2ZZTGZQWV9ZQTBTcF9ETzREZE5uVDFtQzRwNGIySjNrN1lKVUdKaXNaSVJGMERvRzR2QWdpS0xEd0N3ODhSNHdUaWxxV21DN0wzQ1FyaXA5QnBmWEdVVjkxODR1ZHEzMnBlTEduV0VLdlNvbHRKVWtDRQ?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Converter 1 BCH (Bitcoin Cash) em USD (Dolar dos Estados Unidos)",
+     "fonte": "Bybit",
+     "data": "2026-12-27T00:00+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DSDRmdk5LdktHUzFIaXAtZzMyS3pWU3UyYXpncS1WbXhlUjZyMkJUYkE1VktSQm5ZS0VxSGV4eTlmUkZrOGhfNC0wdElhNTFaLUhDSDNRWW5ZZ0NTbkE?oc=5",
      "sinal": 0
     },
     {
@@ -1766,6 +1773,13 @@
      "fonte": "Bybit",
      "data": "2026-12-26T00:00+00:00",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DRWJiVWZLUEdCWFU4ZC1YclNQcGNELW8zQzJOZ3J4RzVvLXFDclVCb21Qb3JwWU9Ib2N4SlgzQWJrTGhGMVBaNlktT1kybVlxa25JQnEteU4yelc5d2I4?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Libra esterlina hoje: cotação da libra esterlina em tempo real",
+     "fonte": "Remessa Online",
+     "data": "2026-12-25T22:01+00:00",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEeUJUSWFyTDMwWVBmd2JaeEcwLWlPdjdpeGRDaVlYRW5FejE3QWVDRlBZWDFPUDl2NjFSWEJBV1RCTGkzQXZnWDFTVkZ3bWM1MnRLMVlnam45SndBSFRFelh6SktDLXdrZm5wdHhTaFBFZw?oc=5",
      "sinal": 0
     },
     {
@@ -2257,20 +2271,6 @@
      "data": "2026-12-23T12:31+00:00",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclN6RV9xMjQ2MXlnZ1Z5TzJKQllCY0JWRmVKTjN4ZGVnTDVfTExsMmJUNlJQaU5PNjRCekR3RkZBUTVaMHh0VVAwNUlpeGMwd2UzeVhlZzhvRWk2WG9jWlpkYXl2N3llUVZMbzNJZUJ3NjMtaGI0UzJfRXpCbFkxR2pfbWVvckx6bWxEaFNoZFVvMjdSTzZYbEhVaVZHdk1yMFVwOVRB?oc=5",
      "sinal": 0
-    },
-    {
-     "t": "Ibovespa cai 0,86% e dólar fecha a R$ 5,65",
-     "fonte": "Portal Terra da Luz",
-     "data": "2026-12-23T12:19+00:00",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGd6X2owZXR0NXl4XzBFRndqNHZIR1dXY2kyRENGc3F6U3JlZ1J4alAxR2ZNYXBDQ0NkQnJxOHpqOVlmZ1hfZG10N0xHRWF1WUhuM21wczNQRXRsSUxqVURILXpRLUxScGFRb2tBbjlVMmN3bUw0SzNGQm1tWDE0U1g5TDNOcHp0M2JoSnd6M0JNRlNZ?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Dólar abre em queda de 0,06% e é cotado a R$ 5,6568 nesta quarta-feira (23/12)",
-     "fonte": "Jovem Pan",
-     "data": "2026-12-23T12:02+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTXpyRHFvbm1adFUxb3c1eDhOUVM3WUx6cjJROFRiMmNER0thSDc1aGNRUzdWM3Q1RHYtUHFydTRRQktWQkprOTBMcDB5anU1ejRsQjV5bklLWldJcnU4OVdMc3FSQQ?oc=5",
-     "sinal": 0
     }
    ]
   },
@@ -2361,7 +2361,7 @@
   },
   "bloomberg": {
    "indice": 0.0,
-   "n": 23,
+   "n": 22,
    "alta": 0,
    "baixa": 0,
    "itens": [
@@ -2485,6 +2485,20 @@
      "sinal": 0
     },
     {
+     "t": "Nova regra ambiental da UE impulsiona importações de soja e desafia o agro brasileiro",
+     "fonte": "Bloomberg Línea Brasil",
+     "data": "2026-12-21T12:07+00:00",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTJya01udkhnWlVpY0pSTnZ5cFFYbDdhTTVmZ3RlVlRWcWpuTUVleFZ1cjBLeTNBaHd6R3lOWnlLcHJ5R2wtSE9CbGIxa1Vaak95MkNZVExBRnlBQUdHSFY1cUM2UXhaell3RjA4M1hiMGVoaGQ5MFlydDFuU0xTb3N1THg0UEkxS1BUV0tfb0l2UjRONzZFV0VVc1pEeEhXeXFEMUdNRXV2RVp6MVU4dnNXUDNBUEgwandjVzZQcnZoMFHSAdcBQVVfeXFMUHNzdE0yN0IwN0NrM0FGM2ttX29wbWcxd0M3a05neE5DbS1VNkZzY2k4YkdydGZEeExLVXNGeEZVd2F4NWhGWWJEa3Jzcm83M1YzRmlxMTFGNkwxN25yNjh2Sm5mZ21CZktncHRrYUx4eWVUbFJHSnFUWjFDV3c1M0dfZmpncTl2QmxZUWhOTmpUNHVlWmFUanlPc05jMk5sMFVBX3ZlSjBMazhRMlB6Ui1kTGUxQktLQUdOUUROYmlONHlsVHltTUpBa0ZQcUdMQzdOd3hkMU0?oc=5",
+     "sinal": 0
+    },
+    {
+     "t": "Mais impostos, menos Estado: Colômbia aprova reforma fiscal e amplia poder do presidente",
+     "fonte": "Bloomberg Línea Brasil",
+     "data": "2026-12-21T11:57+00:00",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV2xTVEdHZUdyZnNBcEVsZW94cnBISjhSaGVBTkJ2RlJnLV9zNmFsVVBFdFRGcU1rcU9yTGg4UDFPcEVUU3Z3aFROTnFGT3o5QlQxU1kzb0JKRDZjZGh2aTZWMzFPLURtVXBBUzJQeE5PcmlIQnpPUzNsaV9pWUdZaUlqbzcwRkRxVG1oWW04NzU3eVBmWGZkN0ViQlZLZE5zSkJCcVcta0I3aDBfN2lPZVBQTnlmZUdJVE9LUS1zMXZ0Z0ZqbzVxRVRnZjJNdzZi0gHkAUFVX3lxTE0yV0J4MFhGYkhZZFktUEpWX0lFQ0RrS0RXdjJPUEl4MnczOHVWNDd6SzFpekdRb19XdmoxX1RuVFNOeVlGc3ZINUlsT3VNOXdoeHY3bEF6d0VpWm9yZ3ZiMmo0ck9IVjZWeUxJa0IzNU1FR0Qxd1FiT2ZESGxNVmo1MFJ4ODdkRjd4Y3RyZ2RtQmpEaUlfOE5nbVVqSVllNFhmcnJMNVhVa0Yyd0pRUE5TbHE4d0NTRTdIOXo2aHhYUWViaWVLbVVxaG9JS3FOR1dVbXktLXMzd3RtNmxvUmpjTlluUg?oc=5",
+     "sinal": 0
+    },
+    {
      "t": "Da Pimco à BlackRock: gestoras adotam cautela com emergentes em 2027 com Brasil no radar",
      "fonte": "Bloomberg Línea Brasil",
      "data": "2026-12-21T10:06+00:00",
@@ -2503,27 +2517,6 @@
      "fonte": "IDNFinancials",
      "data": "2026-12-21T04:40+00:00",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUTFLN1RvX3JMMnYxN3hZVlRoMmV5WU1DOGRTXzFpRGQzdHZiZmh3Qnp0M3kySGROVDVzdGhmTTVxNUd4RlVIVmJFYzhGRnBRb08yZFF1bGltNmFFSmhreGJBYWlCZ01OMDlIdTgxQ1FhcVVqWEw3c0stcUNETmdMcHNUVlBDVERMZi1wSUN3Zk82djNFNHVwUHByZEQxSE9OZkhrU0RSVWxRUkc3d3FnSkNpWEVqVkdOMk41N0o3NHpkTTY3eGd3cUR6WVdvQlhRdkhEOXcwZEJHMldaVGc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "ALICE FERRAZ | O ano que vem, o primeiro do quarto mandato do presidente Luiz Inácio Lula da Silva (PT), será ruim na visão de David Beker. O executivo diz ainda que o Brasil vai continuar aproveitando pouco o crescimento da inteligência artificial, mas p",
-     "fonte": "Instagram",
-     "data": "2026-12-20T19:11+00:00",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1sOEpFWmhaT0VaRmJIdEJ4aHNkZ2swU050alMxVWxHc1JPay00bnZaX28xd3hKZ0VkRmIzWUtBc0VfdTI3M0Q1ZTBJTWRVczdYWGc?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Pimco inclui títulos do Brasil entre suas principais apostas para 2027",
-     "fonte": "Terra Brasil Notícias",
-     "data": "2026-12-20T18:48+00:00",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcU5kMmNvYzFuWi05SlFVS2xLOXhkTzNJQmZZM0szdGVIdVhWbzB0UjRLY3dMV21GdDNwX29ocUREUUVBd3JCNnJCYUJfczRva2QwakJrc0hrUU5wZUNoOXVuQWlteVpWLV9RbmhfX2FsOVlBNnptTDhiU1l2MWxoQTg3WDRDb2dfU3duNUxTWmdfRjdxc3BlTUNkeV9EczJWcmdDQmhHNk1XY2FFdlFSVA?oc=5",
-     "sinal": 0
-    },
-    {
-     "t": "Da Pimco à BlackRock, as principais apostas em emergentes para 2027, incluindo Brasil",
-     "fonte": "InfoMoney",
-     "data": "2026-12-20T18:03+00:00",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORXl5UFRrZFg0YmJBdzlWaFZLbEYtNDFPVm9zNUZ3WTVLN3d0Q3R4VmQtNC1IZjZIYWJramhXY2VHeThHUWxwOGUxd3BKNk42ZC1aMEFDc1FlbnR4eUluUF9SU3RyNmpQSVFQcUh6NU1DM3FWdjhvMU1uZElZekE0SU9yMlk4Uy03akpacnVUX3U4VUJuclk3V2Z6MXFXa0JjNEdZTVl3VEJqdkhHNmVSUjVseGxRNHYzWTd2ZnpEQjlFVXBGNWfSAcsBQVVfeXFMTTZrSmhRZXZFNGE2QlFrUFV1TlUtOUFLVGpYZXBXc2FPeU5xOFRDOFY4ZnF1bmRKVnBtdGxrQVh0Uk50OFZGeG5BQ0VzeEpQdG9VRDFHbzNCR1ZsZlRkdG92ckVxaDA3TVlZSkE5bWh5LVFrQ3R0TVo2eHZtQWljWlVzUDhjMGRfLXNBTktFcm1VejBfdjNyeHpKcGtIQTIyUDRPT0xObjBYZHl1cTJ0Yl9mU09ERUZGOVNKc3VwbGI1ZGVVelZ2ZkJnaTA?oc=5",
      "sinal": 0
     }
    ]
